@@ -1,0 +1,923 @@
+{
+  "lido_em": "2026-12-24",
+  "licoes": [
+    {
+      "tema": "Só mirar não segura minutos seguidos",
+      "evidencia": "René Habermann, de Dome Keeper, fez da mineração a atividade principal porque a batalha nunca teria complexidade para divertir por minutos seguidos; ela dá motivo e prazo à mineração. Falava só do próprio jogo (Game Developer, março de 2023).",
+      "regra_para_nos": "O facho precisa de mais de uma pergunta ao mesmo tempo: achar, chamar, desconfiar e largar. Se for só mirar, a noite tem de encolher.",
+      "numero_sugerido": "Régua nossa: dez pessoas jogam três noites; se menos de seis pedirem outra, o jogo para ali.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Game Developer",
+          "titulo": "How Dome Keeper focuses on systems that feed into one another",
+          "url": "https://www.gamedeveloper.com/road-to-igf-2023/how-dome-keeper-focuses-on-systems-that-feed-into-one-another",
+          "data": "2023-03-13",
+          "diz": "A mineração é a atividade principal porque a batalha não seria complexa o bastante para agradar por minutos seguidos."
+        }
+      ]
+    },
+    {
+      "tema": "Passar a luz não pode bastar",
+      "evidencia": "Em LightHouse, de demacedius, um toque de luz salva navios, e o autor aconselha varrer: o verbo vira girar. Lighthouse, de ixelia, e Noray exigem luz parada; Beamward dá um anel que se esgota (24/12/2026).",
+      "regra_para_nos": "Passar a luz acha; parar a luz chama. A volta inteira tem de demorar mais que a memória do barco, com qualquer melhoria.",
+      "numero_sugerido": "Facho de 14°, 1,0 s de luz parada e memória de 8 s: a volta leva 26 s. No código: (360 ÷ ângulo) × luz ≥ 1,5 × memória. Conta nossa.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "itch.io",
+          "titulo": "LightHouse, de demacedius",
+          "url": "https://demacedius.itch.io/lighthouse",
+          "data": "2026-12-24",
+          "diz": "Navio iluminado entende o perigo e desvia sozinho. A dica da página é varrer aberto e iluminar cedo."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "Beamward, de antonbakinowsky",
+          "url": "https://antonbakinowsky.itch.io/beamward",
+          "data": "2026-12-24",
+          "diz": "Cada navio tocado enche um anel de luz e ruma ao porto enquanto o anel dura. Se ele seca, o navio vai às cegas para o recife."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "The Last Light, de deadpyxel",
+          "url": "https://deadpyxel.itch.io/the-last-light",
+          "data": "2026-12-24",
+          "diz": "Um botão só: segurar gira o facho, soltar para e ilumina."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "Noray, de SolmoStudio",
+          "url": "https://solmostudio.itch.io/noray",
+          "data": "2026-12-24",
+          "diz": "Move-se a luz com o mouse; mantida em um navio, ele vem para o cais."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "Lighthouse, de ixelia",
+          "url": "https://ixelia.itch.io/lighthouse",
+          "data": "2026-12-24",
+          "diz": "É preciso segurar o facho no barco por tempo bastante, e a orientação some fora da luz."
+        }
+      ]
+    },
+    {
+      "tema": "Quanto tempo de luz até o barco obedecer",
+      "evidencia": "Quem escreve com o olhar também dispara tudo que olha. Em um estudo de abril de 2009, novatos passaram de 876 milissegundos de olhar parado por letra para 282 na décima sessão, e os erros caíram de 1,28% para 0,36%.",
+      "regra_para_nos": "Comece pedindo um segundo de luz parada e venda a pressa como melhoria. Curto demais, passar a luz já vira ordem.",
+      "numero_sugerido": "1,0 s na noite 1, perto dos novatos; 0,6 s com o Pavio no nível 3.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "OpenAlex",
+          "titulo": "Fast gaze typing with an adjustable dwell time, de Majaranta, Ahola e Špakov (resumo)",
+          "url": "https://api.openalex.org/works/doi:10.1145/1518701.1518758?select=title,publication_date,abstract_inverted_index",
+          "data": "2009-04-04",
+          "diz": "O tempo de olhar parado caiu de 876 para 282 ms, e os erros, de 1,28% para 0,36%, da primeira à décima sessão."
+        }
+      ]
+    },
+    {
+      "tema": "O barco precisa responder na hora",
+      "evidencia": "Jakob Nielsen resume décadas de teste em três limites: até 0,1 segundo parece imediato; até 1 segundo a pessoa nota a espera, mas não perde o fio; passados 10 segundos, a atenção vai embora. O texto de 1993 foi atualizado em 2024.",
+      "regra_para_nos": "A luz tocou, o barco responde na hora com a cor. Enquanto ela dá corda, a chave gira.",
+      "numero_sugerido": "Cor em 0,1 s; corda dada em 1,0 s, com a chave girando à vista. Em 8 s ela para, e o barco apita.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "Nielsen Norman Group",
+          "titulo": "Response Times: The 3 Important Limits",
+          "url": "https://www.nngroup.com/articles/response-times-3-important-limits/",
+          "data": "1993-01-01",
+          "diz": "0,1 s parece instantâneo; 1 s mantém o fio do pensamento; 10 s é o limite da atenção."
+        }
+      ]
+    },
+    {
+      "tema": "Quantos barcos antes de virar sorte",
+      "evidencia": "Em laboratório, em 2007, as pessoas seguiram até 8 objetos lentos por vez, mas só 1 rápido. Em Flight Control, passados 50 ou 60 pontos, nem quem joga bem vence a tela cheia, diz a crítica de 2009.",
+      "regra_para_nos": "Conte a carga da mão, não só os barcos: cada um pede luz e giro antes de esquecer. Barco rápido, um por vez.",
+      "numero_sugerido": "Carga = barcos × (1,0 s de luz + 0,5 s de giro) ÷ 8 s. Cinco dão 94%: teto da primeira lua; nas outras, seis a nove.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "OpenAlex",
+          "titulo": "How many objects can you track?, de Alvarez e Franconeri (resumo)",
+          "url": "https://api.openalex.org/works/doi:10.1167/7.13.14?select=title,publication_date,abstract_inverted_index",
+          "data": "2007",
+          "diz": "Em velocidade baixa dá para seguir até 8 objetos; em velocidade alta, só um."
+        },
+        {
+          "quem": "Pocket Gamer",
+          "titulo": "Flight Control Review",
+          "url": "https://www.pocketgamer.com/flight-control/review/",
+          "data": "2009-03-31",
+          "diz": "Acima de 50 ou 60 pontos, a tela fica tão cheia que nem o melhor controlador dá conta."
+        }
+      ]
+    },
+    {
+      "tema": "Em que noite as pessoas param",
+      "evidencia": "Em Static Dread: The Lighthouse, 85,9% dos jogadores fecharam o dia 1, 70,0% o 3, 50,6% o 7, 47,6% o 8 e 29,8% o 15 (conquistas da Steam, 24/12/2026).",
+      "regra_para_nos": "Na primeira lua, cada noite até a 7 traz uma novidade. O melhor truque, a mariposa, aparece na noite 2, antes de as pessoas saírem.",
+      "numero_sugerido": "Três luas de 8 noites é escolha nossa: lá, a queda é maior do dia 1 ao 3 e não tem degrau no 8.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Comunidade Steam",
+          "titulo": "Conquistas globais de Static Dread: The Lighthouse",
+          "url": "https://steamcommunity.com/stats/3298940/achievements/",
+          "data": "2026-12-24",
+          "diz": "Dia 1: 85,9%. Dia 2: 77,5%. Dia 3: 70,0%. Dia 6: 54,7%. Dia 7: 50,6%. Dia 8: 47,6%. Dia 15: 29,8%."
+        },
+        {
+          "quem": "CGMagazine",
+          "titulo": "Static Dread: The Lighthouse (PC) Review",
+          "url": "https://www.cgmagonline.com/review/game/static-dread-the-lighthouse-pc/",
+          "data": "2025-08",
+          "diz": "As mensagens do rádio começam a se repetir bem depressa e perdem o efeito."
+        }
+      ]
+    },
+    {
+      "tema": "Em mapa maior, menos gente termina",
+      "evidencia": "Em Dome Keeper, 79,4% dos jogadores completaram a caça no mapa pequeno, 55,9% no médio e 38,1% no grande; só 19,1% venceram 10 partidas (Steam, 24/12/2026). Não prova que o tamanho seja a causa: pode ser a dificuldade.",
+      "regra_para_nos": "Noite mais comprida não é prêmio. O que muda de uma noite para outra é a regra do mar, e a duração sobe devagar.",
+      "numero_sugerido": "Primeira lua: 85, 130, 155, 190, 200, 215, 240 e 270 s. As outras duas: 110, 150, 180, 210, 225, 240, 260 e 290 s.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Comunidade Steam",
+          "titulo": "Conquistas globais de Dome Keeper",
+          "url": "https://steamcommunity.com/stats/1637320/achievements/",
+          "data": "2026-12-24",
+          "diz": "Mapa pequeno: 79,4%. Médio: 55,9%. Grande: 38,1%. Vencer 10 partidas: 19,1%."
+        },
+        {
+          "quem": "Shacknews",
+          "titulo": "Dome Keeper review: Dig Dug it",
+          "url": "https://www.shacknews.com/article/132448/dome-keeper-review",
+          "data": "2022-09-27",
+          "diz": "Ótimo para uma dose rápida; jogado por muito tempo, tem fôlego curto."
+        }
+      ]
+    },
+    {
+      "tema": "Quanto dura uma noite que funciona",
+      "evidencia": "Brotato começa com ondas de 20 segundos, sobe 5 por onda até 60 e fecha com 90: 20 ondas, 17 minutos e meio. Light in the Dark, jogo de guiar barcos, dá 7 noites em uns 30 minutos de demo (24/12/2026).",
+      "regra_para_nos": "A primeira noite dura menos de um terço da última. Quem perde repete a noite na hora.",
+      "numero_sugerido": "Noite 1 com 85 s, noite 5 com 200 s e noite 8 com 270 s. As três primeiras, com duas manhãs, dão uns 8 minutos. Conta nossa.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Wiki do Brotato",
+          "titulo": "Waves",
+          "url": "https://brotato.wiki.spellsandguns.com/Waves",
+          "data": "2026-12-24",
+          "diz": "A primeira onda dura 20 s; cada uma ganha 5 s até chegar a 60 s; a de número 20 dura 90 s."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "Light in the Dark, de Revsad",
+          "url": "https://revsad.itch.io/light-in-the-dark",
+          "data": "2026-12-24",
+          "diz": "A demo é o ato 1: as primeiras 7 noites, cerca de 30 minutos."
+        }
+      ]
+    },
+    {
+      "tema": "Pico curto, depois descanso",
+      "evidencia": "Para Mike Booth, da Valve, combate sem pausa cansa e calmaria longa entedia. Left 4 Dead segura o pico por 3 a 5 segundos, dá de 30 a 45 de folga e manda hordas a cada 90 a 180 segundos (slides, cópia de 2013).",
+      "regra_para_nos": "Cada noite tem picos separados por mar calmo. No calmo chega só um barco, e dá para ouvir a chuva.",
+      "numero_sugerido": "Grupos de três a cinco barcos na primeira lua, de seis a nove nas outras, com um solto entre eles: o solto é a folga.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "Valve, no Slideshare",
+          "titulo": "The AI Systems of Left 4 Dead, slides de Mike Booth",
+          "url": "https://www.slideshare.net/slideshow/ai-left-4-dead/19893053",
+          "data": "2013-04-24",
+          "diz": "Pico mantido por 3 a 5 s, folga de 30 a 45 s, hordas a cada 90 a 180 s na dificuldade normal."
+        }
+      ]
+    },
+    {
+      "tema": "O que a mão faz entre barcos",
+      "evidencia": "Em Five Nights at Freddy's 2, uma caixa de música pede corda o tempo todo; esquecer é derrota na hora. A PC Gamer, em novembro de 2014, elogia a mão ocupada e avisa da dificuldade que castiga.",
+      "regra_para_nos": "A mão nunca sai da luz: entre dois barcos, ela procura o próximo pelo som. Manivela só depois que a onda ou a mariposa apaga a lâmpada.",
+      "numero_sugerido": "4 s de manivela, com o mouse se mexendo ou um botão apertado.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "PC Gamer",
+          "titulo": "Five Nights at Freddy's 2 review",
+          "url": "https://www.pcgamer.com/five-nights-at-freddys-2-review/",
+          "data": "2014-11-25",
+          "diz": "A caixa de música precisa de corda contínua; deixar parar é fim de jogo. O veredito avisa da dificuldade que castiga."
+        },
+        {
+          "quem": "Polygon",
+          "titulo": "The creation of Missile Command and the haunting of its creator, Dave Theurer",
+          "url": "https://www.polygon.com/features/2013/8/15/4528228/missile-command-dave-theurer/",
+          "data": "2013-08-15",
+          "diz": "As ferrovias que levavam mísseis às bases saíram por serem complicadas demais."
+        }
+      ]
+    },
+    {
+      "tema": "O mar não pode ficar todo preto",
+      "evidencia": "Missile Command, da Atari, quase teve um radar com um braço que varria a tela e mostrava só um pedaço por vez. Dave Theurer cortou a ideia para simplificar. A matéria não diz que a tela escura era o problema (Polygon, agosto de 2013).",
+      "regra_para_nos": "Barco fora da luz continua achável: três luzinhas, apito do lado certo e vulto. A luz dá a cor e a corda, não a existência.",
+      "numero_sugerido": "Três luzes sempre acesas: verde, vermelha e branca. Fora do facho, a cor do barco cai a 6%.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Polygon",
+          "titulo": "The creation of Missile Command and the haunting of its creator, Dave Theurer",
+          "url": "https://www.polygon.com/features/2013/8/15/4528228/missile-command-dave-theurer/",
+          "data": "2013-08-15",
+          "diz": "Entre as peças cortadas estava um radar cujo braço varria a tela e revelava só uma parte de cada vez."
+        }
+      ]
+    },
+    {
+      "tema": "A luz de verdade é sem graça",
+      "evidencia": "O primeiro facho da lanterna de Alan Wake copiava uma lanterna real, no alcance e no jeito. Não era divertido. A Remedy trocou por um facho exagerado, quase farol de carro, e ficou com ele. Matias Myllyrinne contou isso em janeiro de 2012.",
+      "regra_para_nos": "O facho é desenho, não física: miolo nítido, alcance fixo e a mão sempre sabendo quem está dentro.",
+      "numero_sugerido": "14° de largura e 2° de beirada mole; alcance de 30 u, dez barcos de pesca; gira até 160° por segundo.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Game Developer",
+          "titulo": "Alan Wake developer: choose 'playability and intuitiveness' over realism",
+          "url": "https://www.gamedeveloper.com/design/-i-alan-wake-i-developer-choose-playability-and-intuitiveness-over-realism",
+          "data": "2012-01-30",
+          "diz": "A primeira lanterna era fiel à real e não era divertida; a final é muito exagerada, quase farol de carro."
+        }
+      ]
+    },
+    {
+      "tema": "Um tempo só, dois usos",
+      "evidencia": "Em Luigi's Mansion: Dark Moon, a luz ganhou carga: segura-se o clarão até os fantasmas se juntarem e solta-se na hora certa para atordoar todos. Na entrevista da Nintendo, a equipe resume: importam a hora e a posição.",
+      "regra_para_nos": "O mesmo tempo chama e desconfia: até ele, só se confere a cor; passou dele, o barco vem, e a mariposa também.",
+      "numero_sugerido": "Cor em 0,1 s; corda em 1,0 s. Sobram 0,9 s para ver que é asa e tirar a luz; com o Pavio no nível 3, 0,5 s.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Nintendo",
+          "titulo": "Iwata Asks: Luigi's Mansion: Dark Moon",
+          "url": "https://iwataasks.nintendo.com/interviews/3ds/luigis-mansion-dark-moon/0/4/",
+          "data": "2013",
+          "diz": "Carrega-se o clarão, esperam-se os fantasmas e solta-se na hora certa; tempo e posição importam."
+        }
+      ]
+    },
+    {
+      "tema": "Seguir a luz ou fugir da pedra",
+      "evidencia": "Em LightHouse, o navio iluminado desvia sozinho; em Noray, vem para o cais enquanto a luz fica nele. The Light Stays On junta as duas regras: todos correm para a luz, e pedra apagada ninguém vê a tempo (itch.io, 24/12/2026).",
+      "regra_para_nos": "As duas, com ordem fixa: o barco vem pelo facho e só desvia de pedra acesa. Acender a pedra é largar o barco; aí nasce a confusão.",
+      "numero_sugerido": "Pedra acesa fica conhecida por 3 s; desviar dela ganha de seguir a luz; o barco vira 40° por segundo. Valores iniciais nossos.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "itch.io",
+          "titulo": "The Light Stays On, de Ben Rose",
+          "url": "https://benjrose.itch.io/the-light-stays-on",
+          "data": "2026-12-24",
+          "diz": "Pedra sem luz não é vista a tempo, e os navios correm todos para o farol."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "LightHouse, de demacedius",
+          "url": "https://demacedius.itch.io/lighthouse",
+          "data": "2026-12-24",
+          "diz": "Navio iluminado contorna os obstáculos sozinho."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "Noray, de SolmoStudio",
+          "url": "https://solmostudio.itch.io/noray",
+          "data": "2026-12-24",
+          "diz": "Com a luz mantida nele, o navio vem para o cais."
+        }
+      ]
+    },
+    {
+      "tema": "Uma coisa nova por vez",
+      "evidencia": "George Fan, de Plants vs. Zombies, segura até o dinheiro por 10 fases e mostra no máximo oito palavras por vez (GDC, março de 2012). Nos testes de Papers, Please, o boletim com a regra nova era ignorado quando alguém já falava (Lucas Pope, setembro de 2013).",
+      "regra_para_nos": "A novidade da noite vem primeiro e sozinha. Só a noite 6 traz duas, e uma entra depois da outra.",
+      "numero_sugerido": "Texto na tela: nenhum durante a noite.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "Game Developer",
+          "titulo": "GDC 2012: 10 tutorial tips from Plants vs. Zombies creator George Fan",
+          "url": "https://www.gamedeveloper.com/design/gdc-2012-10-tutorial-tips-from-i-plants-vs-zombies-i-creator-george-fan",
+          "data": "2012-03-09",
+          "diz": "Dinheiro só depois de 10 fases; no máximo oito palavras na tela a cada momento."
+        },
+        {
+          "quem": "Game Developer",
+          "titulo": "Designing the bleak genius of Papers, Please",
+          "url": "https://www.gamedeveloper.com/design/designing-the-bleak-genius-of-i-papers-please-i-",
+          "data": "2013-09-03",
+          "diz": "Nos testes, o boletim com regra nova era ignorado quando havia alguém para conversar logo de manhã."
+        }
+      ]
+    },
+    {
+      "tema": "Ensinar sem janela de texto",
+      "evidencia": "Para George Fan, a pessoa aprende fazendo, e costuma bastar fazer uma vez; a primeira fase de Plants vs. Zombies ensina assim. Em Pharus, jogo de farol do itch.io, um comentário reclama do muro de texto: a pessoa pulou, apagou a luz e não soube reacender.",
+      "regra_para_nos": "O jogo começa com a luz acesa na mão. Cada gesto tem resposta visível, e a primeira batida não afunda ninguém.",
+      "numero_sugerido": "Meta: barco achado aos 5 s, com corda aos 8 s, salvo aos 30 s. O robô: 3, 4 e 28 s.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Game Developer",
+          "titulo": "GDC 2012: 10 tutorial tips from Plants vs. Zombies creator George Fan",
+          "url": "https://www.gamedeveloper.com/design/gdc-2012-10-tutorial-tips-from-i-plants-vs-zombies-i-creator-george-fan",
+          "data": "2012-03-09",
+          "diz": "Melhor fazer que ler, e fazer uma vez costuma bastar."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "Pharus, de Atan599, KrychleMarek e Cattaton",
+          "url": "https://atan599.itch.io/pharus",
+          "data": "2026-12-24",
+          "diz": "Comentário: muro de texto no tutorial não é legal; apagou a luz com F e não conseguiu acender."
+        }
+      ]
+    },
+    {
+      "tema": "Falhar um pouco faz gostar mais",
+      "evidencia": "Jesper Juul testou um jogo com 85 pessoas. Quem perdeu algumas vidas e terminou deu as melhores notas; quem terminou sem perder nada deu nota menor. A diferença ficou perto do corte estatístico, sem passar (p = 0,06). Quem se sentiu responsável pelo próprio erro gostou mais.",
+      "regra_para_nos": "Quase todo mundo perde barcos, e pouca gente perde a noite. Salvar todos é façanha, não o esperado.",
+      "numero_sugerido": "A noite só se repete com mais de um em cada oito perdidos. O robô descuidado salva de 90% a 100%.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Jesper Juul",
+          "titulo": "Fear of Failing? The Many Meanings of Difficulty in Video Games",
+          "url": "https://www.jesperjuul.net/text/fearoffailing/",
+          "data": "2009",
+          "diz": "85 jogadores: as melhores notas vieram de quem falhou um pouco e terminou; terminar sem falhar baixou a nota (p = 0,06)."
+        }
+      ]
+    },
+    {
+      "tema": "A culpa tem de ser do jogador",
+      "evidencia": "Subset Games quis que cada derrota em Into the Breach parecesse culpa do jogador; por isso o inimigo anuncia o golpe (fevereiro de 2018). Em março, Justin Ma contou que cortaram armas interessantes porque não dava para mostrar com clareza o que fariam.",
+      "regra_para_nos": "Todo naufrágio avisa antes e se explica depois: sino de perigo, e a pedra acesa no instante da batida.",
+      "numero_sugerido": "Sino 3 s antes da batida; no cargueiro, 6 s. Um anel marca a pedra.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "Game Developer",
+          "titulo": "Road to the IGF: Subset Games' Into the Breach",
+          "url": "https://www.gamedeveloper.com/game-platforms/road-to-the-igf-subset-games-i-into-the-breach-i-",
+          "data": "2018-02-23",
+          "diz": "Queriam que cada morte parecesse culpa de quem joga; daí o ataque anunciado."
+        },
+        {
+          "quem": "Game Developer",
+          "titulo": "Into the Breach dev on UI design: 'Sacrifice cool ideas for the sake of clarity every time'",
+          "url": "https://www.gamedeveloper.com/design/-i-into-the-breach-i-dev-on-ui-design-sacrifice-cool-ideas-for-the-sake-of-clarity-every-time-",
+          "data": "2018-03-05",
+          "diz": "Cortaram armas e padrões de tiro que os testadores não entendiam."
+        }
+      ]
+    },
+    {
+      "tema": "Ajudar sem humilhar",
+      "evidencia": "Hades não tem modo fácil comum. O Modo Deus corta 20% do dano e soma 2 pontos a cada morte, até 80%: fortalece quem joga, sem enfraquecer o inimigo. Greg Kasavin explicou à Inverse, em agosto de 2021, que pular a dificuldade tiraria a graça de morrer e voltar.",
+      "regra_para_nos": "A cada derrota na mesma noite, a folga cresce sozinha. O mar continua igual, e ninguém precisa pedir ajuda.",
+      "numero_sugerido": "Mais 1 barco de folga por derrota, até 3. A ideia vem do Hades.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "Inverse",
+          "titulo": "'Hades' devs reveal how God Mode solves the worst thing about the genre",
+          "url": "https://www.inverse.com/gaming/hades-god-mode-interview",
+          "data": "2021-08-11",
+          "diz": "20% menos dano, mais 2% a cada morte, com teto de 80%. Um modo fácil comum não serviria."
+        }
+      ]
+    },
+    {
+      "tema": "Melhoria tem de dar para ver",
+      "evidencia": "Em Dome Keeper, René Habermann fez todas as melhorias muito fortes, com mudança na imagem e no som, e cada monstro traz um desafio próprio. O difícil, admite, é manter o desafio depois (março de 2023). A Shacknews, em 2022, considera sete delas obrigatórias.",
+      "regra_para_nos": "Só seis melhorias, nenhuma obrigatória, todas visíveis no facho ou na torre. Se a mudança não aparece em uma foto, ela sai.",
+      "numero_sugerido": "No nível 3: facho de 14° para 18°, giro de 160° para 340° por segundo, luz parada de 1,0 s para 0,6 s.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "Game Developer",
+          "titulo": "How Dome Keeper focuses on systems that feed into one another",
+          "url": "https://www.gamedeveloper.com/road-to-igf-2023/how-dome-keeper-focuses-on-systems-that-feed-into-one-another",
+          "data": "2023-03-13",
+          "diz": "Todas as melhorias são fortes e mudam som e imagem; o desafio é o jogo continuar difícil."
+        },
+        {
+          "quem": "Shacknews",
+          "titulo": "Dome Keeper review: Dig Dug it",
+          "url": "https://www.shacknews.com/article/132448/dome-keeper-review",
+          "data": "2022-09-27",
+          "diz": "Lista como essenciais: relógio da onda, indicador de recursos, força e velocidade da arma, broca, carga e velocidade."
+        }
+      ]
+    },
+    {
+      "tema": "A noite acaba pelo relógio",
+      "evidencia": "Overcooked nasceu com vidas: prato perdido custava uma, e as pessoas atolavam. Depois de ver o jogo em feiras, a equipe trocou as vidas por um relógio (MCV, junho de 2017). A cozinha costuma mudar no meio da fase e quebrar a rotina (Superjump, novembro de 2022).",
+      "regra_para_nos": "A noite sempre chega ao amanhecer, mesmo perdida. O mar muda no meio dela, para a rota decorada não servir até o fim.",
+      "numero_sugerido": "Da noite 4 em diante, as pedras trocam de lugar aos 40% e aos 75% do tempo. Valor inicial nosso.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "MCV/DEVELOP",
+          "titulo": "The Develop Post-Mortem: Overcooked",
+          "url": "https://mcvuk.com/development-news/the-develop-post-mortem-overcooked/",
+          "data": "2017-06-26",
+          "diz": "Perder prato custava vida e as pessoas atolavam; o relógio venceu a ideia das vidas, por causa das feiras."
+        },
+        {
+          "quem": "Superjump",
+          "titulo": "Overcooked: How Design Creates Teamwork",
+          "url": "https://www.superjumpmagazine.com/overcooked-how-design-creates-teamwork/",
+          "data": "2022-11-16",
+          "diz": "A cozinha costuma mudar no meio da fase e obriga a olhar tudo de novo."
+        }
+      ]
+    },
+    {
+      "tema": "A jogada preguiçosa tem de perder",
+      "evidencia": "Em Amnesia: The Bunker, a equipe pegava cada mecânica e perguntava se ainda dava para só se esconder embaixo da mesa. Não dava: o gerador gasta combustível, e um som que parece sempre cair lembra disso. Fredrik Olsson contou à Superjump em julho de 2024.",
+      "regra_para_nos": "Antes de cada versão, três robôs preguiçosos jogam: luz parada, luz girando e luz apagada. Os três têm de perder.",
+      "numero_sugerido": "Em 24 campanhas de cada um, os três perdem todas as noites da segunda em diante.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Superjump",
+          "titulo": "The Making of Amnesia: The Bunker",
+          "url": "https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/",
+          "data": "2024-07-29",
+          "diz": "Cada mecânica era testada contra a saída de só se esconder; o som do gerador avisa que o tempo corre."
+        }
+      ]
+    },
+    {
+      "tema": "A luz que salva também atrai",
+      "evidencia": "No farol de Long Point, no Canadá, morriam em média 393 aves por outono (1960 a 1989), com até 2.000 em uma noite. Em 1989 o facho ficou mais estreito e fraco: a média caiu para 9,6 (1990 a 2002). Não se sabe qual das duas mudanças pesou mais. Jones e Francis, 2003.",
+      "regra_para_nos": "Chamar depressa tem preço: o Pavio que dá corda mais rápido também acorda a mariposa mais rápido.",
+      "numero_sugerido": "Pavio no nível 3: a corda cai de 1,0 s para 0,6 s, e a mariposa acorda junto.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Tethys",
+          "titulo": "The Effects of Light Characteristics on Avian Mortality at Lighthouses",
+          "url": "https://tethys.pnnl.gov/publications/effects-light-characteristics-avian-mortality-lighthouses",
+          "data": "2003-11-26",
+          "diz": "393 aves por outono, até 2.000 em uma noite; com o facho estreito e fraco, 9,6 por outono."
+        }
+      ]
+    },
+    {
+      "tema": "Ameaça que segue a luz já existe",
+      "evidencia": "Pirata que segue o facho já existe em Lighthouse, de xsharpen; monstro, em Pharus. Das 26 páginas de jogos de farol do itch.io lidas em 24/12/2026, só duas falam disso. Brightwatch Bay tem outros perigos: barco-isca, sereia, gaivota e recife que anda.",
+      "regra_para_nos": "A ameaça que segue a luz fica, mas não é o que vende. O que é nosso: a mesma luz que mostra a mariposa já está acordando ela.",
+      "numero_sugerido": "Uma mariposa que cobre a lâmpada apaga 3 lanternas.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "itch.io",
+          "titulo": "Lighthouse, de xsharpen",
+          "url": "https://xsharpen.itch.io/lighthouse",
+          "data": "2026-12-24",
+          "diz": "Navio amigo segue o facho e traz 20 de mantimento; pirata também segue e leva 20. Com a luz apagada, ninguém vem."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "Pharus, de Atan599, KrychleMarek e Cattaton",
+          "url": "https://atan599.itch.io/pharus",
+          "data": "2026-12-24",
+          "diz": "Os navios e alguns dos monstros vão atrás do facho."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "Brightwatch Bay, de Thoughtless Labs",
+          "url": "https://thoughtlesslabs.itch.io/brightwatch-bay",
+          "data": "2026-12-24",
+          "diz": "Gaivotas, sereias, recifes que mudam de lugar e uma missão com barcos-isca. Dez marés e depois sem fim. US$ 4,99."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "Beamward, de antonbakinowsky",
+          "url": "https://antonbakinowsky.itch.io/beamward",
+          "data": "2026-12-24",
+          "diz": "A pedra faz sombra que o facho não atravessa, e a noite de aurora traz navio fantasma."
+        }
+      ]
+    },
+    {
+      "tema": "O que se conta para um amigo",
+      "evidencia": "Em um comentário de Noray, alguém reconta a cozinheira que só salvou uma frigideira, o cachorro e o navio que pisca em Morse. Nenhum número. Wordle cresceu para centenas de milhares de jogadores depois do botão de dividir a grade, em dezembro de 2021.",
+      "regra_para_nos": "Cada barco salvo vira um quadrinho de lata. Cada manhã dá uma imagem que só aquela noite podia dar.",
+      "numero_sugerido": "Uma longa exposição por noite e um quadrinho de lata por barco salvo.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "itch.io",
+          "titulo": "Noray, de SolmoStudio (comentários)",
+          "url": "https://solmostudio.itch.io/noray",
+          "data": "2026-12-24",
+          "diz": "Um comentário conta do Morse, do cachorro e da cozinheira que só salvou uma frigideira do naufrágio."
+        },
+        {
+          "quem": "Know Your Meme",
+          "titulo": "Wordle",
+          "url": "https://knowyourmeme.com/memes/subcultures/wordle",
+          "data": "2022-01-07",
+          "diz": "O botão de dividir a grade, de dezembro de 2021, ajudou o jogo a chegar a centenas de milhares de jogadores."
+        }
+      ]
+    },
+    {
+      "tema": "Primeiro um fim, depois sem fim",
+      "evidencia": "Flight Control não tinha fim. Os primeiros minutos eram fáceis demais, e umas cem partidas revelavam os padrões de entrada (Pocket Gamer, março de 2009). Brightwatch Bay dá dez marés e depois uma vigília que cresce sem fim.",
+      "regra_para_nos": "Campanha com fim primeiro; depois, um modo sem fim que enche o mar até passar do que a mão aguenta.",
+      "numero_sugerido": "24 noites; depois, a tempestade sem fim, com um barco a mais por minuto.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Pocket Gamer",
+          "titulo": "Flight Control Review",
+          "url": "https://www.pocketgamer.com/flight-control/review/",
+          "data": "2009-03-31",
+          "diz": "Primeiros minutos fáceis demais; depois de umas cem partidas, notam-se os padrões de chegada dos aviões."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "Brightwatch Bay, de Thoughtless Labs",
+          "url": "https://thoughtlesslabs.itch.io/brightwatch-bay",
+          "data": "2026-12-24",
+          "diz": "Dez marés de campanha e, depois, uma vigília que cresce sem fim."
+        }
+      ]
+    }
+  ],
+  "progressao": [
+    {
+      "passo": "Noite 1: um gesto só",
+      "quando": "os primeiros 85 segundos",
+      "o_que_muda": "Achar, parar a luz, dar corda. Nenhuma ameaça. A primeira batida não afunda: o barco raspa na pedra, perde tinta e segue.",
+      "numero": "85 s e 4 barcos. Cada barco salvo é 1 lanterna na parede."
+    },
+    {
+      "passo": "Manhã: a noite num quadro",
+      "quando": "toda manhã, uns 40 segundos",
+      "o_que_muda": "A noite vira longa exposição, e cada barco salvo, um quadrinho de lata. Perdeu mais de um em cada oito, repete a noite.",
+      "numero": "Cada derrota dá 1 barco de folga a mais, até 3. Noite perdida também paga."
+    },
+    {
+      "passo": "Bancada: pagar com luz",
+      "quando": "toda manhã, depois do quadro",
+      "o_que_muda": "Três peças sorteadas, leva-se uma. As lanternas saem da parede, e o mar em volta do rochedo escurece na hora.",
+      "numero": "3 das 6 peças por manhã, de 6 a 50 lanternas cada."
+    },
+    {
+      "passo": "Lente, Rolamento e Pavio",
+      "quando": "as três peças da mão",
+      "o_que_muda": "A lente alarga o facho. O rolamento faz a luz chegar antes. O pavio dá corda mais depressa, também na mariposa.",
+      "numero": "No nível 3: 18° de largura, 340° por segundo e 0,6 s de luz parada."
+    },
+    {
+      "passo": "Noite 2: a mariposa",
+      "quando": "noite 2",
+      "o_que_muda": "Duas luzes da mesma cor no escuro. A luz que mostra a asa já está acordando ela.",
+      "numero": "130 s e 8 barcos. A mariposa que cobre a lâmpada apaga 3 lanternas."
+    },
+    {
+      "passo": "Noite 3: a onda",
+      "quando": "noite 3",
+      "o_que_muda": "Avisa e vem de trás do barco mais longe. Quem deixa o vidro virado para ela fica no escuro e roda a manivela.",
+      "numero": "155 s e 11 barcos. Aviso de 3 s, manivela de 4 s."
+    },
+    {
+      "passo": "Vidro, Boia e Bote",
+      "quando": "as três peças do farol",
+      "o_que_muda": "O vidro aguenta ondas, a boia deixa pedras acesas a noite toda, e o bote salva a gente do naufrágio.",
+      "numero": "1, 2 ou 3 por noite, conforme o nível."
+    },
+    {
+      "passo": "Noite 4: o raio",
+      "quando": "noite 4",
+      "o_que_muda": "Três ou quatro pedras mudam de lugar. O clarão as mostra por meio segundo; depois, vale a memória.",
+      "numero": "190 s e 15 barcos. O raio cai aos 40% e aos 75% da noite."
+    },
+    {
+      "passo": "Noite 5: o cargueiro",
+      "quando": "noite 5",
+      "o_que_muda": "Três vezes maior e lento para virar: pede luz cedo, com a curva já pensada.",
+      "numero": "200 s e 18 barcos. O cargueiro vale 3 lanternas e leva 3 s para virar."
+    },
+    {
+      "passo": "Noite 6: o barco-espelho",
+      "quando": "noite 6",
+      "o_que_muda": "Pedra grande passa a esconder o que está atrás dela. O casco polido rebate o facho e acende quem ela esconde.",
+      "numero": "215 s e 21 barcos."
+    },
+    {
+      "passo": "Noite 7: a lancha",
+      "quando": "noite 7",
+      "o_que_muda": "A lancha do correio corre o dobro e lembra da luz metade do tempo.",
+      "numero": "240 s e 24 barcos. A lembrança dela dura 4 s."
+    },
+    {
+      "passo": "Noite 8: tudo junto",
+      "quando": "noite 8",
+      "o_que_muda": "Nada novo para aprender: a oitava cobra tudo de uma vez.",
+      "numero": "270 s e 28 barcos."
+    },
+    {
+      "passo": "Temporal e Nevoeiro",
+      "quando": "noites 9 a 24",
+      "o_que_muda": "As mesmas regras em outro mar. No Temporal, o vento desvia mais; no Nevoeiro, a luz chega menos longe.",
+      "numero": "Memória de 7 s e 5,5 s. No Nevoeiro, o facho alcança 23 u em vez de 30; um barco tem 3."
+    },
+    {
+      "passo": "Tempestade sem fim",
+      "quando": "depois da noite 24",
+      "o_que_muda": "Modo sem fim: o mar vai enchendo até passar do que a mão aguenta.",
+      "numero": "Um barco a mais por minuto."
+    }
+  ],
+  "ameacas": [
+    {
+      "nome": "Mariposa",
+      "faz": "Duas luzes da mesma cor. Acordada, voa para a lâmpada, cobre a luz e apaga 3 lanternas.",
+      "pede": "Tirar a luz antes que abra as asas. Se abriu, virar o facho 60°: ela para e pousa."
+    },
+    {
+      "nome": "Onda",
+      "faz": "Avisa por 3 s, vem de trás do barco mais longe e apaga a lâmpada virada para ela.",
+      "pede": "Virar o vidro para longe. Se apagou, são 4 s de manivela."
+    },
+    {
+      "nome": "Raio",
+      "faz": "Aos 40% e aos 75% da noite, três ou quatro pedras mudam de lugar.",
+      "pede": "Guardar de cabeça o que o clarão mostrou por meio segundo."
+    },
+    {
+      "nome": "Cargueiro",
+      "faz": "Três vezes maior, demora 3 s para virar. Vale 3 lanternas.",
+      "pede": "Acender cedo, com a curva já pensada."
+    },
+    {
+      "nome": "Barco-espelho",
+      "faz": "O casco polido rebate o facho e acende o que está atrás da pedra.",
+      "pede": "Mirar nele para iluminar outro, escondido na sombra."
+    },
+    {
+      "nome": "Lancha do correio",
+      "faz": "Corre o dobro e lembra da luz metade do tempo.",
+      "pede": "Voltar a ela duas vezes, sem largar quem já vem."
+    },
+    {
+      "nome": "Casco encalhado",
+      "faz": "É um barco perdido: vira pedra nas noites seguintes, até 6 deles.",
+      "pede": "Desviar dele ou acender: aceso, serve de boia por 10 s."
+    }
+  ],
+  "diferenciais": [
+    {
+      "titulo": "A cor separa o falso",
+      "ideia": "Barco de lata ganha cor na luz. A mariposa não: é pó e pluma, e a luz que mostra isso já está acordando ela.",
+      "por_que_e_novo": "Nos 26 jogos de farol do itch.io lidos em 24/12/2026, há pirata e monstro que seguem a luz (Lighthouse, Pharus) e barco-isca (Brightwatch Bay). Nenhuma página fala em separar o falso pela cor.",
+      "custo": "Baixo: um interruptor de cor no material e um bicho a mais.",
+      "risco": "Quem não distingue cores pode errar; por isso a asa tem forma de asa. Se aparecer demais, vira rotina.",
+      "fontes": [
+        {
+          "quem": "itch.io",
+          "titulo": "Lighthouse, de xsharpen",
+          "url": "https://xsharpen.itch.io/lighthouse",
+          "data": "2026-12-24",
+          "diz": "Os piratas também seguem a luz. A página não diz como distinguir um do outro."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "Brightwatch Bay, de Thoughtless Labs",
+          "url": "https://thoughtlesslabs.itch.io/brightwatch-bay",
+          "data": "2026-12-24",
+          "diz": "Uma missão pede para separar navios de verdade das iscas de um festival de lanternas."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "Jogos com a etiqueta lighthouse",
+          "url": "https://itch.io/games/tag-lighthouse",
+          "data": "2026-12-24",
+          "diz": "192 resultados na etiqueta; lemos 26 páginas de jogos de farol, parte daqui e parte da busca."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "Pharus, de Atan599, KrychleMarek e Cattaton",
+          "url": "https://atan599.itch.io/pharus",
+          "data": "2026-12-24",
+          "diz": "Os navios e alguns dos monstros vão atrás do facho."
+        }
+      ]
+    },
+    {
+      "titulo": "O naufrágio vira pedra",
+      "ideia": "O barco perdido encalha ali, vira pedra nas noites seguintes e ainda acende a lanterna sob o facho.",
+      "por_que_e_novo": "Nenhuma das 26 páginas cita naufrágio que fica no mapa. Nas que explicam a perda, ela custa vida ou a partida. Aqui o mar das noites seguintes nasce dos erros de cada pessoa.",
+      "custo": "Baixo: guardar a posição e usar o mesmo barco, tombado e enferrujado.",
+      "risco": "Quem erra muito piora o próprio mar. Por isso o casco aceso vira boia por 10 segundos, e, passando de seis, o mais velho se desfaz.",
+      "fontes": [
+        {
+          "quem": "itch.io",
+          "titulo": "Lighthouse Guide 2, de Alex Ascended",
+          "url": "https://alexascended.itch.io/lighthouse-guide-2",
+          "data": "2026-12-24",
+          "diz": "No modo sem fim, a partida acaba quando se juntam pontos vermelhos demais."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "LightHouse, de demacedius",
+          "url": "https://demacedius.itch.io/lighthouse",
+          "data": "2026-12-24",
+          "diz": "Um navio sem luz bate e a partida acaba."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "Lighthouse, de _george",
+          "url": "https://geohan.itch.io/lighthouse-full",
+          "data": "2026-12-24",
+          "diz": "Três vidas para levar os navios ao farol sem bater nas pedras."
+        }
+      ]
+    },
+    {
+      "titulo": "Pagar escurece o mar",
+      "ideia": "A moeda é a luz: lanterna de barco salvo clareia o mar em volta, e pagar melhoria escurece.",
+      "por_que_e_novo": "Nos vizinhos, o barco paga com carga, moeda, madeira ou óleo (Noray, Lighthouse de ixelia). Lanterns in the Storm chama a moeda de luz, mas é jogo de clicar. Em nenhuma das 26 páginas gastar escurece o lugar defendido.",
+      "custo": "Baixo: um número só, mostrado como lanternas na parede e luz no mar.",
+      "risco": "Por medo do escuro, a pessoa pode guardar tudo. As primeiras peças precisam ser baratas e valer o escuro.",
+      "fontes": [
+        {
+          "quem": "itch.io",
+          "titulo": "Noray, de SolmoStudio",
+          "url": "https://solmostudio.itch.io/noray",
+          "data": "2026-12-24",
+          "diz": "Cada navio dá uma coisa: carga para melhorias, óleo para a luz ou cartas para o mapa."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "Lighthouse, de ixelia",
+          "url": "https://ixelia.itch.io/lighthouse",
+          "data": "2026-12-24",
+          "diz": "O barco guiado paga em moeda, madeira e óleo ao amanhecer."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "Lanterns in the storm, de zee67",
+          "url": "https://zee67.itch.io/lanterns-in-the-storm",
+          "data": "2026-12-24",
+          "diz": "Clica-se na lâmpada para fazer Luz e gasta-se Luz em ajudantes."
+        }
+      ]
+    },
+    {
+      "titulo": "A noite vira uma foto",
+      "ideia": "De manhã, a noite vira uma foto de longa exposição: as luzes dos barcos ficam riscadas no mar.",
+      "por_que_e_novo": "Brightwatch Bay salva um cartão-postal da cena e um registro com pontos. Nas outras 25 páginas, não achamos imagem para guardar. Nenhuma desenha a noite inteira, do jeito que cada pessoa jogou.",
+      "custo": "Baixo: somar os riscos em uma textura e salvar em um arquivo.",
+      "risco": "Pode sair um borrão. Precisa de poucas cores, traço fino e teste com noites de verdade. Se não ficar bonita sozinha, ninguém manda para um amigo.",
+      "fontes": [
+        {
+          "quem": "itch.io",
+          "titulo": "Brightwatch Bay, de Thoughtless Labs",
+          "url": "https://thoughtlesslabs.itch.io/brightwatch-bay",
+          "data": "2026-12-24",
+          "diz": "F2 salva um cartão-postal da cena em 1440 × 810; a vigília diária gera um registro para dividir."
+        },
+        {
+          "quem": "Know Your Meme",
+          "titulo": "Wordle",
+          "url": "https://knowyourmeme.com/memes/subcultures/wordle",
+          "data": "2022-01-07",
+          "diz": "A grade que resume a partida, dividida em um clique, ajudou o jogo a crescer."
+        }
+      ]
+    },
+    {
+      "titulo": "O relâmpago é o mapa",
+      "ideia": "O relâmpago mostra o mar inteiro por meio segundo, com as pedras em lugar novo. Até o próximo, guia-se de cabeça.",
+      "por_que_e_novo": "Em Beamward, o raio devolve luz aos navios; em Lightwatcher, mostra o monstro. Brightwatch Bay tem recife que anda. Nenhuma das 26 páginas usa o clarão como única olhada no mapa.",
+      "custo": "Baixo: uma luz forte e três ou quatro pedras que trocam de lugar.",
+      "risco": "Clarão forte pode fazer mal a quem tem epilepsia fotossensível. Ele clareia uma vez, apaga em meio segundo e tem chave de desligar.",
+      "fontes": [
+        {
+          "quem": "itch.io",
+          "titulo": "Beamward, de antonbakinowsky",
+          "url": "https://antonbakinowsky.itch.io/beamward",
+          "data": "2026-12-24",
+          "diz": "A chuva lava a luz dos navios mais depressa, e cada raio devolve um pouco."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "Lightwatcher, de SCP-1633",
+          "url": "https://scp-1633.itch.io/lightwatcher",
+          "data": "2026-12-24",
+          "diz": "O monstro só se vê de relance, no facho ou contra o clarão de um raio."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "Brightwatch Bay, de Thoughtless Labs",
+          "url": "https://thoughtlesslabs.itch.io/brightwatch-bay",
+          "data": "2026-12-24",
+          "diz": "Entre os perigos, recifes que mudam de lugar."
+        }
+      ]
+    },
+    {
+      "titulo": "Um barco que rebate luz",
+      "ideia": "Um dos barcos tem casco polido e rebate o facho: mirar nele acende o que a pedra esconde.",
+      "por_que_e_novo": "Beamward tem pedra que faz sombra no facho, e Signal tower usa boias para marcar caminho. Nenhuma das 26 páginas cita luz que se reflete, nem barco que ilumina outro.",
+      "custo": "Médio: um segundo raio de luz, com uma reflexão só, e mais um barco.",
+      "risco": "É o mais difícil de entender sem texto e só chega na noite 6. Em Static Dread, só 54,7% fecharam o dia 6. Se faltar tempo, sai primeiro.",
+      "fontes": [
+        {
+          "quem": "itch.io",
+          "titulo": "Signal tower, de Tiny Games Studio",
+          "url": "https://tinygamesstudio.itch.io/signal-tower",
+          "data": "2026-12-24",
+          "diz": "Facho que gasta e recarrega, oito sinalizadores por fase para marcar pedra e boias que fazem caminho de luz."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "Beamward, de antonbakinowsky",
+          "url": "https://antonbakinowsky.itch.io/beamward",
+          "data": "2026-12-24",
+          "diz": "A pedra faz sombra que o facho não atravessa."
+        },
+        {
+          "quem": "Comunidade Steam",
+          "titulo": "Conquistas globais de Static Dread: The Lighthouse",
+          "url": "https://steamcommunity.com/stats/3298940/achievements/",
+          "data": "2026-12-24",
+          "diz": "54,7% dos jogadores fecharam o dia 6."
+        }
+      ]
+    }
+  ],
+  "primeiros_5_minutos": [
+    {
+      "segundo": 0,
+      "o_que_acontece": "Chuva na lata, mar preto e um apito ao longe. O facho já está na mão.",
+      "o_que_ensina": "O mouse é a luz."
+    },
+    {
+      "segundo": 5,
+      "o_que_acontece": "O facho passa por um barquinho. Só onde a luz bate ele é vermelho.",
+      "o_que_ensina": "A luz dá a cor."
+    },
+    {
+      "segundo": 8,
+      "o_que_acontece": "A luz fica 1 segundo nele: a chave do casco gira, com estalo de corda, e ele vira para o facho.",
+      "o_que_ensina": "Passar a luz acha; parar a luz chama."
+    },
+    {
+      "segundo": 20,
+      "o_que_acontece": "Chegam mais dois. Um vai ficar no escuro, e é você quem escolhe qual: a chave dele para em 8 segundos, ele apita e segue à toa.",
+      "o_que_ensina": "A luz é uma só. Dá para largar um barco, mas por pouco tempo."
+    },
+    {
+      "segundo": 30,
+      "o_que_acontece": "O primeiro encosta. A lanterna dele sobe por uma corda, e o mar perto do rochedo clareia um pouco.",
+      "o_que_ensina": "Barco salvo vira luz."
+    },
+    {
+      "segundo": 50,
+      "o_que_acontece": "O quarto e último vem sozinho, com a luz toda para ele.",
+      "o_que_ensina": "Depois de cada aperto há um respiro."
+    },
+    {
+      "segundo": 85,
+      "o_que_acontece": "Amanhece. Quatro quadrinhos de lata na parede e três peças na bancada.",
+      "o_que_ensina": "Melhorar custa luz."
+    },
+    {
+      "segundo": 135,
+      "o_que_acontece": "Noite 2. Duas luzes da mesma cor. O facho para nelas e a cor não vem. Então elas abrem, e são asas.",
+      "o_que_ensina": "Olhar bem uma coisa é chamar essa coisa."
+    }
+  ],
+  "lacunas": [
+    "Os números de luz, memória, noites e lanternas só passaram por robôs, 24 campanhas de cada. Falta testar com gente.",
+    "O endereço de avaliações da Steam falhou em 24/12/2026: faltam as horas de jogo. As queixas foram contadas na parte dos jogos parecidos.",
+    "Os 26 jogos de farol foram lidos pela página, não jogados. Pode haver mecânica que a página não conta.",
+    "A busca por ideia repetida cobriu só o itch.io. Falta procurar as seis na loja da Steam e no celular.",
+    "Não achamos na origem os segundos da caixa de música de Five Nights at Freddy's 2 nem o prazo de lotação de Mini Metro.",
+    "Não medimos se uma campanha de 1,6 a 1,7 hora aumenta os pedidos de reembolso."
+  ]
+}

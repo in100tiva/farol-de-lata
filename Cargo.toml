@@ -1,0 +1,41 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2024"
+publish = false
+
+[workspace.dependencies]
+glam = { version = "0.34", features = ["bytemuck", "serde"] }
+bytemuck = { version = "1.25", features = ["derive"] }
+rayon = "1.12"
+png = "0.18"
+pollster = "1"
+wgpu = { version = "31", default-features = false, features = ["std", "wgsl", "dx12", "vulkan"] }
+# `x11` só conta no Linux. Quem usa Wayland abre o jogo pelo XWayland, que já vem no sistema.
+winit = { version = "0.30.13", default-features = false, features = ["x11"] }
+cpal = "0.18"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# Desenvolvimento: nosso código com otimização leve (compila rápido), dependências no máximo.
+[profile.dev]
+opt-level = 1
+debug = "line-tables-only"
+[profile.dev.package."*"]
+opt-level = 3
+debug = false
+# Contas pesadas (escultura, texturas, síntese de som) sempre no máximo.
+[profile.dev.package.forja]
+opt-level = 3
+[profile.dev.package.som]
+opt-level = 3
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
+panic = "abort"
+strip = true

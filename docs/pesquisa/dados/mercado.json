@@ -1,0 +1,1961 @@
+{
+  "lido_em": "2026-12-24",
+  "veredito": "Como defesa de torre, que era suposição nossa, é improvável que se pague. De 487 defesas de torre pagas entre US$ 3 e 7,99, só 3 passaram de mil avaliações, todas também incrementais. O recorte com mais chance: a mesma luz num incremental (noite curta, melhoria, noite de novo), perto de US$ 7, 1 ou 2 pessoas, 6 a 9 meses. Nessa faixa de preço, só 44 de 628 incrementais passaram. Dois riscos: girar o facho cansar, e a campanha de 1,6 a 1,7 hora caber no reembolso.",
+  "reguas": [
+    {
+      "nome": "Zukowski 2025",
+      "quem_e": "do site How To Market A Game",
+      "conta": "Os 20.282 jogos lançados na Steam em 2025, lidos em 4/1/2026. Acerto é passar de mil avaliações: 520 jogos, sem estúdio gigante, marca famosa nem jogo só em chinês. O gênero do acerto foi dado à mão; o total de lançados vem das etiquetas.",
+      "media": 2.56,
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Balanço de 2025, com taxa de acerto por gênero",
+          "url": "https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/",
+          "data": "2026-01-27",
+          "diz": "608 de 20.282 passaram de mil avaliações; sem estúdio gigante, marca famosa e jogo só em chinês, ficam 520. Mil avaliações valem perto de US$ 150 mil ou mais."
+        }
+      ]
+    },
+    {
+      "nome": "Nossa contagem",
+      "conta": "Jogos pagos com a etiqueta na Steam, lançados em 2025, lidos em 24/12/2026. Acerto é passar de mil avaliações. Um jogo conta em toda etiqueta que usa. Quem saiu do acesso antecipado em 2025 entra com as avaliações antigas: pelo menos 122 dos 722 acertos.",
+      "media": 4.13,
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Catálogo público da loja, lido por script",
+          "url": "https://store.steampowered.com/search/?category1=998&sort_by=Released_DESC",
+          "data": "2026-12-24",
+          "diz": "Contagem nossa: 20.426 jogos lançados em 2025, 17.471 deles pagos; 722 pagos com mil avaliações ou mais."
+        }
+      ]
+    }
+  ],
+  "generos": [
+    {
+      "nome": "Incremental curto",
+      "taxas": [
+        2.79,
+        3.99
+      ],
+      "por_ano": "1.405 pagos em 2025; 2.144 só até set/2026",
+      "receita": "mediana: 7 avaliações por jogo",
+      "preco": "US$ 4 a 8; de US$ 5 a 7,99, passaram 44 de 628 até set/2026",
+      "equipe": "Bills Must Be Paid: 2 pessoas, 7 meses. Void Miner: 1 pessoa, 7 meses",
+      "leitura": "Um gesto só, rodada curta, árvore de melhorias. Os ativos pedem a mão o tempo todo; a mediana jogada vai de 3 a 5 horas, como em Nodebuster e Keep on Mining!",
+      "nosso": true,
+      "levamos": "A noite vira rodada: poucos minutos, lanternas ganhas, uma peça nova no farol.",
+      "evitamos": "Número subindo sozinho. Sem a mão no facho, nada acontece.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Balanço de 2025, com taxa de acerto por gênero",
+          "url": "https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/",
+          "data": "2026-01-27",
+          "diz": "Idle e incremental: 27 acertos em 965 lançados."
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Etiquetas Incremental e Idler",
+          "url": "https://store.steampowered.com/search/?tags=560542&category1=998",
+          "data": "2026-12-24",
+          "diz": "Contagem nossa: 56 de 1.405 pagos de 2025 passaram de mil; dos lançados até setembro de 2026, 47 de 2.144."
+        },
+        {
+          "quem": "GameDiscoverCo",
+          "titulo": "A alta do incremental curto e barato",
+          "url": "https://newsletter.gamediscover.co/p/hearth-and-hamlets-100k-and-the-rise",
+          "data": "2026-08-28",
+          "diz": "O público foi para os incrementais ativos, em que se joga de verdade em vez de esperar."
+        },
+        {
+          "quem": "SteamSpy",
+          "titulo": "Mediana de horas jogadas, jogo a jogo",
+          "url": "https://steamspy.com/api.php?request=appdetails&appid=3107330",
+          "data": "2026-12-24",
+          "diz": "Digseum 3,1 h, Nodebuster 4,3 h, Bills Must Be Paid 4,4 h, Keep on Mining! 4,9 h, Tower Wizard 6,4 h."
+        },
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Bills Must Be Paid por dentro",
+          "url": "https://howtomarketagame.com/2026/08/20/part-2-the-week-of-the-golden-age/",
+          "data": "2026-08-20",
+          "diz": "Duas pessoas, de janeiro a julho de 2026."
+        },
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Void Miner: 10 mil cópias com arte grátis",
+          "url": "https://howtomarketagame.com/2026/04/28/void-miner/",
+          "data": "2026-04-28",
+          "diz": "Uma pessoa, cerca de 7 meses."
+        }
+      ]
+    },
+    {
+      "nome": "Defesa de torre",
+      "taxas": [
+        1.76,
+        4.38
+      ],
+      "por_ano": "479 pagos em 2025; 581 até set/2026",
+      "receita": "mediana: 4 avaliações por jogo",
+      "preco": "US$ 10 a 20. Abaixo de US$ 8, só 3 de 728 passaram",
+      "equipe": "Gnomes: 2 pessoas, 10 meses",
+      "leitura": "Defesa pura raramente basta: quem vence costuma juntar uma segunda camada, como cidade, mineração ou rodada com sorteio. The King is Watching junta cidade, rodada e o olhar do rei.",
+      "levamos": "Um ponto parado e barcos que chegam do escuro, sem chamar o jogo de defesa de torre.",
+      "evitamos": "Etiqueta de defesa de torre em primeiro lugar com preço de US$ 7.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Balanço de 2025, com taxa de acerto por gênero",
+          "url": "https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/",
+          "data": "2026-01-27",
+          "diz": "Defesa de torre: 9 acertos em 511 lançados."
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Etiqueta Tower Defense",
+          "url": "https://store.steampowered.com/search/?tags=1645&category1=998",
+          "data": "2026-12-24",
+          "diz": "Contagem nossa: 21 de 479 pagos de 2025 passaram de mil; dos lançados até setembro de 2026, 11 de 581."
+        },
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Gnomes faturou US$ 367 mil com 10 meses de obra",
+          "url": "https://howtomarketagame.com/2025/08/13/gnomes-tower-defense-with-10-month-dev-time-hits-367484/",
+          "data": "2025-08-13",
+          "diz": "Defesa de torre é viável, mas pede uma segunda camada de estratégia: cidade, roguelike ou mineração."
+        }
+      ]
+    },
+    {
+      "nome": "Terror",
+      "taxas": [
+        3.2,
+        3.9
+      ],
+      "por_ano": "2.359 pagos em 2025; 2.123 até set/2026",
+      "receita": "mediana: 11 avaliações por jogo",
+      "preco": "US$ 10 a 25. Até US$ 4,99, menos de 1% passa",
+      "equipe": "Order 13: 3,5 meses. Static Dread: 9 meses",
+      "leitura": "No topo estão jogo em rede e marca famosa. Entre os pequenos, funciona o trabalho comum com uma regra que mete medo: deixar entrar ou não, num cenário só.",
+      "levamos": "Medo leve: nem tudo que segue a luz é barco, e quem ilumina chama.",
+      "evitamos": "Vender como terror de farol: Static Dread e The Lightkeeper já ocupam esse lugar.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Balanço de 2025, com taxa de acerto por gênero",
+          "url": "https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/",
+          "data": "2026-01-27",
+          "diz": "Terror: 39 acertos em 1.208 lançados."
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Etiqueta Horror",
+          "url": "https://store.steampowered.com/search/?tags=1667&category1=998",
+          "data": "2026-12-24",
+          "diz": "Contagem nossa: 92 de 2.359 pagos de 2025 passaram de mil; dos lançados até setembro de 2026, 78 de 2.123. No topo: R.E.P.O., Escape the Backrooms, Dying Light: The Beast, No, I'm not a Human."
+        },
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Jogos pequenos feitos em poucos meses",
+          "url": "https://howtomarketagame.com/2025/11/04/the-optimistic-case-that-indie-games-are-in-a-golden-age-right-now/",
+          "data": "2025-11-04",
+          "diz": "Order 13 foi feito em três meses e meio."
+        },
+        {
+          "quem": "WN Hub",
+          "titulo": "Diretor da Solarsuit faz o balanço de 2025",
+          "url": "https://wnhub.io/news/investment/item-49711",
+          "data": "2026-01-05",
+          "diz": "Static Dread levou nove meses."
+        }
+      ]
+    },
+    {
+      "nome": "Arcade",
+      "taxas": [
+        null,
+        2.21
+      ],
+      "estimada": true,
+      "por_ano": "2.489 pagos em 2025; 2.862 até set/2026",
+      "receita": "mediana: 4 avaliações por jogo",
+      "preco": "US$ 7 a 20",
+      "leitura": "A etiqueta rende pouco mais da metade da média da loja. Os maiores são outra coisa por baixo: sobrevivência contra multidão, bola que quebra bloco, incremental.",
+      "levamos": "O comando imediato: mexeu o mouse, a luz já foi.",
+      "evitamos": "Pontuação e recorde como motivo para voltar.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Etiqueta Arcade",
+          "url": "https://store.steampowered.com/search/?tags=1773&category1=998",
+          "data": "2026-12-24",
+          "diz": "Contagem nossa: 55 de 2.489 pagos de 2025 passaram de mil; dos lançados até setembro de 2026, 49 de 2.862. Entre os maiores: Megabonk, Deep Rock Galactic: Survivor, BALL x PIT, Shelldiver."
+        }
+      ]
+    },
+    {
+      "nome": "Horror cósmico",
+      "taxas": [
+        null,
+        5.43
+      ],
+      "estimada": true,
+      "por_ano": "129 pagos em 2025; 136 até set/2026",
+      "receita": "mediana: 22 avaliações por jogo",
+      "preco": "US$ 10 a 20; abaixo de US$ 5, nenhum de 83 passou",
+      "leitura": "Prateleira pequena: com 7 acertos, não dá para dizer que rende mais que a média. Look Outside e Static Dread põem o estranho numa rotina; DREADMOOR leva para a pesca.",
+      "nosso": true,
+      "levamos": "Serve de última etiqueta: o mar esconde algo que também segue a luz.",
+      "evitamos": "Tentáculo na capa como única novidade.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Etiqueta Lovecraftian",
+          "url": "https://store.steampowered.com/search/?tags=7432&category1=998",
+          "data": "2026-12-24",
+          "diz": "Contagem nossa: 7 de 129 pagos de 2025 passaram de mil; dos lançados até setembro de 2026, 6 de 136."
+        }
+      ]
+    },
+    {
+      "nome": "Mar e pesca",
+      "taxas": [
+        null,
+        8.15
+      ],
+      "estimada": true,
+      "por_ano": "184 pagos em 2025; 225 até set/2026",
+      "receita": "mediana: 14 avaliações por jogo",
+      "preco": "US$ 6 a 20",
+      "equipe": "Spilled!: 1 pessoa, cerca de 2 anos",
+      "leitura": "Quase o dobro da média da loja, mas são só 15 acertos. Entre os pequenos, vence o ofício simples: pescar, em Cast n Chill, ou limpar, em Spilled!",
+      "nosso": true,
+      "levamos": "Barco de lata que muda de cor quando a luz passa: o mar é o cenário inteiro.",
+      "evitamos": "Etiqueta 'Nautical': ela não existe na Steam. Usar Naval ou Sailing.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Etiquetas Fishing e Naval",
+          "url": "https://store.steampowered.com/search/?tags=15564&category1=998",
+          "data": "2026-12-24",
+          "diz": "Contagem nossa: 15 de 184 pagos de 2025 passaram de mil; dos lançados até setembro de 2026, 18 de 225. Spilled! não aparece nessa busca e ficou fora da conta."
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Lista das etiquetas que existem na loja",
+          "url": "https://store.steampowered.com/tagdata/populartags/english",
+          "data": "2026-12-24",
+          "diz": "Há Naval, Sailing e Fishing. Não há Nautical."
+        },
+        {
+          "quem": "GamesRadar",
+          "titulo": "Spilled! vendeu 50 mil cópias em um mês",
+          "url": "https://www.gamesradar.com/games/simulation/solo-dev-who-lives-on-a-boat-made-a-usd6-game-about-a-boat-and-its-sold-50-000-copies-in-a-month-with-95-percent-steam-positive-reviews",
+          "data": "2025-05-10",
+          "diz": "A autora largou a escola dois anos antes para trabalhar só no jogo."
+        }
+      ]
+    },
+    {
+      "nome": "Simulação de ofício",
+      "taxas": [
+        4.1,
+        6.14
+      ],
+      "por_ano": "1.048 na régua de Zukowski; 114 com a etiqueta Job Simulator",
+      "receita": "mediana: 43 avaliações por jogo",
+      "preco": "US$ 10 na mediana de quem passou",
+      "leitura": "Um serviço sem glamour, com ferramenta na mão e resultado que se vê na hora. De janeiro a setembro de 2026 passaram 19 de 168, número pequeno para chamar de alta.",
+      "levamos": "Faroleiro é emprego: apontar, dar corda, rodar a manivela, trocar a lente.",
+      "evitamos": "Virar planilha. O ofício fica entre as noites, nunca no lugar da luz.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Balanço de 2025, com taxa de acerto por gênero",
+          "url": "https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/",
+          "data": "2026-01-27",
+          "diz": "Simulação: 43 acertos em 1.048 lançados."
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Etiqueta Job Simulator",
+          "url": "https://store.steampowered.com/search/?tags=35079&category1=998",
+          "data": "2026-12-24",
+          "diz": "Contagem nossa: 7 de 114 pagos de 2025 passaram de mil; dos lançados até setembro de 2026, 19 de 168."
+        }
+      ]
+    },
+    {
+      "nome": "Baralho roguelike",
+      "taxas": [
+        5.1,
+        6.49
+      ],
+      "por_ano": "185 pagos em 2025; 271 até set/2026",
+      "receita": "mediana: 35 avaliações por jogo",
+      "preco": "US$ 15 a 20",
+      "leitura": "Rodada sorteada e peças que se multiplicam. Vende pela combinação que cada um descobre, e pede muitas cartas e muito ajuste.",
+      "levamos": "Três das seis peças sorteadas por manhã: duas campanhas não saem iguais.",
+      "evitamos": "Virar jogo de cartas: outra obra, outro público, outro prazo.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Balanço de 2025, com taxa de acerto por gênero",
+          "url": "https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/",
+          "data": "2026-01-27",
+          "diz": "Baralho roguelike: 11 acertos em 212 lançados."
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Etiqueta Roguelike Deckbuilder",
+          "url": "https://store.steampowered.com/search/?tags=1091588&category1=998",
+          "data": "2026-12-24",
+          "diz": "Contagem nossa: 12 de 185 pagos de 2025 passaram de mil; dos lançados até setembro de 2026, 15 de 271."
+        }
+      ]
+    },
+    {
+      "nome": "Gestão",
+      "taxas": [
+        3.4,
+        8.57
+      ],
+      "por_ano": "1.108 pagos em 2025; 1.536 até set/2026",
+      "receita": "mediana: 23 avaliações por jogo",
+      "preco": "US$ 10 a 25",
+      "leitura": "Loja ou cidade que cresce por muitas horas. Paga bem, mas vence com muito conteúdo: Schedule I, Supermarket Simulator, Foundation.",
+      "levamos": "Uma conta só entre as noites: três peças na bancada, leva-se uma.",
+      "evitamos": "Menu de administração: passa do teto de um lugar só.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Balanço de 2025, com taxa de acerto por gênero",
+          "url": "https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/",
+          "data": "2026-01-27",
+          "diz": "Gestão: 19 acertos em 549 lançados."
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Etiqueta Management",
+          "url": "https://store.steampowered.com/search/?tags=12472&category1=998",
+          "data": "2026-12-24",
+          "diz": "Contagem nossa: 95 de 1.108 pagos de 2025 passaram de mil; dos lançados até setembro de 2026, 89 de 1.536."
+        }
+      ]
+    },
+    {
+      "nome": "Fazenda",
+      "taxas": [
+        8.3,
+        8.67
+      ],
+      "por_ano": "300 pagos em 2025; 299 até set/2026",
+      "receita": "mediana: 19 avaliações por jogo",
+      "preco": "US$ 8 a 25",
+      "leitura": "Rotina calma, progresso que fica e coleção. Vários dos mais avaliados vieram de anos de acesso antecipado, como Little Witch in the Woods e Flotsam.",
+      "levamos": "Progresso que fica: cada noite deixa uma peça nova no farol.",
+      "evitamos": "Calma o tempo todo. Aqui a tempestade aperta.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Balanço de 2025, com taxa de acerto por gênero",
+          "url": "https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/",
+          "data": "2026-01-27",
+          "diz": "Fazenda: 5 acertos em 60 lançados."
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Etiqueta Farming Sim",
+          "url": "https://store.steampowered.com/search/?tags=87918&category1=998",
+          "data": "2026-12-24",
+          "diz": "Contagem nossa: 26 de 300 pagos de 2025 passaram de mil; dos lançados até setembro de 2026, 17 de 299. Little Witch in the Woods está na loja desde 2022; Flotsam, desde 2019."
+        }
+      ]
+    },
+    {
+      "nome": "Sobrevivência em mundo aberto",
+      "taxas": [
+        20.8,
+        28
+      ],
+      "por_ano": "75 pagos em 2025; 81 até set/2026",
+      "receita": "mediana: 157 avaliações por jogo",
+      "preco": "US$ 20 a 30",
+      "leitura": "A melhor taxa desta lista, com obra cara: mundo grande, rede, anos de trabalho. Pelo menos 8 dos 21 acertos vinham de acesso antecipado. Não é caminho para duas pessoas.",
+      "levamos": "A luz como recurso: quem fica no escuro esquece o caminho.",
+      "evitamos": "Mapa grande, coleta e construção: cada um aumenta muito a obra.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Balanço de 2025, com taxa de acerto por gênero",
+          "url": "https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/",
+          "data": "2026-01-27",
+          "diz": "Sobrevivência em mundo aberto: 15 acertos em 72 lançados."
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Etiqueta Open World Survival Craft",
+          "url": "https://store.steampowered.com/search/?tags=1100689&category1=998",
+          "data": "2026-12-24",
+          "diz": "Contagem nossa: 21 de 75 pagos de 2025 passaram de mil, 8 deles vindos do acesso antecipado; dos lançados até setembro de 2026, 19 de 81."
+        }
+      ]
+    },
+    {
+      "nome": "Quebra-cabeça",
+      "taxas": [
+        0.34,
+        1.69
+      ],
+      "por_ano": "3.608 pagos em 2025; 3.456 até set/2026",
+      "receita": "mediana: 5 avaliações por jogo",
+      "preco": "US$ 10 a 20",
+      "leitura": "O pior desta lista nas duas contas. Passam os que têm mistério ou tema forte, como Blue Prince e Is This Seat Taken?",
+      "levamos": "Nada de fase com resposta única: a noite muda a cada vez.",
+      "evitamos": "Rota certa para decorar: cada barco vira charada e cansa.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Balanço de 2025, com taxa de acerto por gênero",
+          "url": "https://howtomarketagame.com/2026/01/27/what-the-hell-happened-in-2025/",
+          "data": "2026-01-27",
+          "diz": "Quebra-cabeça: 14 acertos em 4.022 lançados."
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Etiqueta Puzzle",
+          "url": "https://store.steampowered.com/search/?tags=1664&category1=998",
+          "data": "2026-12-24",
+          "diz": "Contagem nossa: 61 de 3.608 pagos de 2025 passaram de mil; dos lançados até setembro de 2026, 60 de 3.456."
+        }
+      ]
+    }
+  ],
+  "precos": {
+    "mede": "% com mil avaliações, por preço em US$",
+    "series": [
+      "incremental",
+      "defesa de torre"
+    ],
+    "faixas": [
+      {
+        "faixa": "até 2,99",
+        "valores": [
+          0.95,
+          0
+        ]
+      },
+      {
+        "faixa": "3 a 4,99",
+        "valores": [
+          2.17,
+          0.39
+        ]
+      },
+      {
+        "faixa": "5 a 7,99",
+        "valores": [
+          7.01,
+          0.88
+        ],
+        "nossa": true
+      },
+      {
+        "faixa": "8 a 11,99",
+        "valores": [
+          6.64,
+          4.42
+        ]
+      },
+      {
+        "faixa": "12 a 19,99",
+        "valores": [
+          4.39,
+          14.75
+        ]
+      },
+      {
+        "faixa": "20 ou mais",
+        "valores": [
+          0,
+          10.34
+        ]
+      }
+    ],
+    "confianca": "baixa",
+    "fontes": [
+      {
+        "quem": "Steam",
+        "titulo": "Etiquetas Incremental e Idler, jogos pagos",
+        "url": "https://store.steampowered.com/search/?tags=560542&category1=998",
+        "data": "2026-12-24",
+        "diz": "Contagem nossa, de janeiro de 2025 a setembro de 2026: 103 de 3.549 passaram de mil. Preço cheio do jogo avulso nos EUA, em 24/12/2026."
+      },
+      {
+        "quem": "Steam",
+        "titulo": "Etiqueta Tower Defense, jogos pagos",
+        "url": "https://store.steampowered.com/search/?tags=1645&category1=998",
+        "data": "2026-12-24",
+        "diz": "Mesma conta, mesmo período: 32 de 1.060 passaram de mil. Preço cheio do jogo avulso nos EUA, em 24/12/2026."
+      }
+    ]
+  },
+  "mecanicas": [
+    {
+      "nome": "Só funciona onde você olha",
+      "titulo": "Olhar é gastar",
+      "o_que_e": "Tudo depende da atenção, e ela não dá para todos. Cuidar de um lado é largar o outro.",
+      "por_que_paga": "Uma regra cria o aperto inteiro. Não pede inimigo novo nem fase nova para ficar difícil.",
+      "prova": "The King is Watching: súditos só trabalham sob o olhar do rei. 600 mil cópias.",
+      "evidencia": "Foram 200 mil cópias em duas semanas a US$ 14,99. O modo sem fim de 2024 ficou repetitivo; refeito em rodadas sorteadas, as listas de desejos subiram.",
+      "exemplos": [
+        {
+          "jogo": "The King is Watching",
+          "appid": 2753900,
+          "avaliacoes": 9571,
+          "pct_positivas": 88,
+          "url": "https://store.steampowered.com/app/2753900/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "Dome Keeper",
+          "appid": 1637320,
+          "avaliacoes": 19873,
+          "pct_positivas": 92,
+          "url": "https://store.steampowered.com/app/1637320/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "I'm on Observation Duty 6",
+          "appid": 2137700,
+          "avaliacoes": 661,
+          "pct_positivas": 93,
+          "url": "https://store.steampowered.com/app/2137700/",
+          "lido_em": "2026-12-24"
+        }
+      ],
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753900/bcc1b6c146b2420210e72118fc33074db1e6bafd/ss_bcc1b6c146b2420210e72118fc33074db1e6bafd.jpg?t=1797259168",
+      "custo": "baixo",
+      "encaixe": 10,
+      "motivo_encaixe": "É a regra do farol sem mudar nada: barco iluminado anda, barco no escuro encalha. Cada segundo de luz num é escuro no outro.",
+      "levamos": "Três barcos, um facho. O barco segue a luz; sem ela, esquece o caminho em 8 segundos.",
+      "evitamos": "Modo sem fim com a mesma noite: foi o que cansou lá.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "GameDiscoverCo",
+          "titulo": "Como The King is Watching vendeu 200 mil",
+          "url": "https://newsletter.gamediscover.co/p/how-the-king-is-watching-sold-200k",
+          "data": "2025-08-19",
+          "diz": "Os súditos só trabalham quando olhados. O modo sem fim ficou repetitivo e o jogo foi refeito como roguelike."
+        },
+        {
+          "quem": "Games Press",
+          "titulo": "The King is Watching chega aos consoles",
+          "url": "https://www.gamespress.com/Oversee-a-Bustling-Kingdom-in-The-King-is-Watching-Coming-to-Consoles-",
+          "data": "2026-07-14",
+          "diz": "Mais de 600 mil cópias vendidas."
+        },
+        {
+          "quem": "WN Hub",
+          "titulo": "The King is Watching passa de 300 mil cópias",
+          "url": "https://wnhub.io/news/finance/item-48716",
+          "data": "2025-09-04"
+        }
+      ]
+    },
+    {
+      "nome": "Apontar com o mouse já é agir",
+      "titulo": "A mão nunca para",
+      "o_que_e": "A mira segue o mouse e trabalha sozinha. Não há botão para aprender: onde você aponta, acontece.",
+      "por_que_paga": "Um gesto só para programar, polir e mostrar em vídeo. Quem chega entende em segundos.",
+      "prova": "Nodebuster: 14.022 avaliações, 97% positivas, a US$ 2,99, com mira que atira sozinha.",
+      "evidencia": "Keep on Mining! passou de 8 mil avaliações e A Game About Feeding A Black Hole vendeu 100 mil cópias em três semanas. No SteamSpy, a mediana jogada dos três vai de 3,4 a 4,9 horas.",
+      "exemplos": [
+        {
+          "jogo": "Nodebuster",
+          "appid": 3107330,
+          "avaliacoes": 14022,
+          "pct_positivas": 97,
+          "url": "https://store.steampowered.com/app/3107330/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "Keep on Mining!",
+          "appid": 3769130,
+          "avaliacoes": 8472,
+          "pct_positivas": 93,
+          "url": "https://store.steampowered.com/app/3769130/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "A Game About Feeding A Black Hole",
+          "appid": 3694480,
+          "avaliacoes": 3874,
+          "pct_positivas": 88,
+          "url": "https://store.steampowered.com/app/3694480/",
+          "lido_em": "2026-12-24"
+        }
+      ],
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3107330/ss_1d341bdf6f45eb492a3e1aa75c24a241668e319f.1920x1080.jpg?t=1746551295",
+      "custo": "baixo",
+      "encaixe": 10,
+      "motivo_encaixe": "É o verbo do jogo: o facho segue o mouse e está sempre aceso. Joga-se inteiro com uma mão.",
+      "levamos": "O facho segue o mouse com um pouco de peso, como lente de verdade girando.",
+      "evitamos": "Tecla extra para mirar, trocar de luz ou confirmar.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "The Mancunion",
+          "titulo": "Análise de Nodebuster",
+          "url": "https://mancunion.com/2025/05/08/nodebuster-review-a-short-and-sweet-incremental-game/",
+          "data": "2025-05-08",
+          "diz": "O jogador controla uma mira que atira sozinha, em intervalos. O autor terminou em pouco mais de quatro horas."
+        },
+        {
+          "quem": "AUTOMATON",
+          "titulo": "A Game About Feeding A Black Hole chega a 100 mil cópias",
+          "url": "https://automaton-media.com/articles/newsjp/20260108-400882/",
+          "data": "2026-01-08"
+        },
+        {
+          "quem": "SteamSpy",
+          "titulo": "Mediana de horas jogadas, jogo a jogo",
+          "url": "https://steamspy.com/api.php?request=appdetails&appid=3769130",
+          "data": "2026-12-24",
+          "diz": "Keep on Mining! 4,9 h, Nodebuster 4,3 h, A Game About Feeding A Black Hole 3,4 h."
+        }
+      ]
+    },
+    {
+      "nome": "Rodada curta, melhoria, rodada de novo",
+      "titulo": "Cada noite compra algo",
+      "o_que_e": "Rodadas de poucos minutos. O que sobra vira melhoria numa árvore, e a rodada seguinte começa mais forte.",
+      "por_que_paga": "O mesmo cenário rende horas. A dificuldade nova vem de número, não de fase desenhada.",
+      "prova": "Bills Must Be Paid: 330 mil cópias em 20 dias, 2 pessoas, 7 meses.",
+      "evidencia": "Dos incrementais de US$ 5 a 7,99, lançados de janeiro de 2025 a setembro de 2026, 44 de 628 passaram de mil avaliações (7,0%). Na loja toda, mesma faixa e período, 131 de 5.919 (2,2%).",
+      "exemplos": [
+        {
+          "jogo": "Bills Must Be Paid",
+          "appid": 4421010,
+          "avaliacoes": 16103,
+          "pct_positivas": 96,
+          "url": "https://store.steampowered.com/app/4421010/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "Shelldiver",
+          "appid": 3862670,
+          "avaliacoes": 18277,
+          "pct_positivas": 98,
+          "url": "https://store.steampowered.com/app/3862670/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "Keep on Mining!",
+          "appid": 3769130,
+          "avaliacoes": 8472,
+          "pct_positivas": 93,
+          "url": "https://store.steampowered.com/app/3769130/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "Astro Prospector",
+          "appid": 3503440,
+          "avaliacoes": 3351,
+          "pct_positivas": 90,
+          "url": "https://store.steampowered.com/app/3503440/",
+          "lido_em": "2026-12-24"
+        }
+      ],
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4421010/03bff9601fc4f1796f799317b010f19170b1397d/ss_03bff9601fc4f1796f799317b010f19170b1397d.jpg?t=1797521869",
+      "custo": "baixo",
+      "encaixe": 9,
+      "motivo_encaixe": "A noite curta já é a rodada, e a bancada é a loja. São 24 noites, de 1,6 a 1,7 hora ao todo.",
+      "levamos": "Seis peças de três níveis; três luas apertam o mesmo mar.",
+      "evitamos": "Repetir a noite 3 dez vezes para comprar uma lente.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Bills Must Be Paid por dentro",
+          "url": "https://howtomarketagame.com/2026/08/20/part-2-the-week-of-the-golden-age/",
+          "data": "2026-08-20",
+          "diz": "Duas pessoas, de janeiro a julho de 2026; 330 mil cópias em 20 dias."
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Etiquetas Incremental e Idler, jogos pagos",
+          "url": "https://store.steampowered.com/search/?tags=560542&category1=998",
+          "data": "2026-12-24",
+          "diz": "Contagem nossa: de US$ 5 a 7,99, 44 de 628 incrementais passaram de mil."
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Catálogo público da loja, lido por script",
+          "url": "https://store.steampowered.com/search/?category1=998&sort_by=Released_DESC",
+          "data": "2026-12-24",
+          "diz": "Contagem nossa: de US$ 5 a 7,99, 131 de 5.919 jogos da loja toda passaram de mil."
+        }
+      ]
+    },
+    {
+      "nome": "Operar uma máquina pesada à mão",
+      "titulo": "O farol é máquina",
+      "o_que_e": "Alavanca, manivela, mostrador. O jogador fica num lugar só e o prazer está em dominar o aparelho.",
+      "por_que_paga": "Um cenário só, polido ao máximo. O conteúdo é ordem nova, não lugar novo.",
+      "prova": "IRON NEST: 365 mil cópias e US$ 4,7 milhões em 5 dias, com 2 pessoas.",
+      "evidencia": "A demo teve mediana de 2h19 e só 4% pediram reembolso. Iron Lung faz o mesmo num submarino cego: 10.375 avaliações a US$ 7,99, com mediana de 1,2 hora.",
+      "exemplos": [
+        {
+          "jogo": "IRON NEST: Heavy Turret Simulator",
+          "appid": 2950790,
+          "avaliacoes": 18046,
+          "pct_positivas": 97,
+          "url": "https://store.steampowered.com/app/2950790/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "Iron Lung",
+          "appid": 1846170,
+          "avaliacoes": 10375,
+          "pct_positivas": 92,
+          "url": "https://store.steampowered.com/app/1846170/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "Static Dread: The Lighthouse",
+          "appid": 3298940,
+          "avaliacoes": 1479,
+          "pct_positivas": 90,
+          "url": "https://store.steampowered.com/app/3298940/",
+          "lido_em": "2026-12-24"
+        }
+      ],
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950790/be3e941061112698ad333230e045b1be84e32235/ss_be3e941061112698ad333230e045b1be84e32235.jpg?t=1797588828",
+      "custo": "medio",
+      "encaixe": 9,
+      "motivo_encaixe": "Farol é máquina: lente, rolamento, pavio, manivela. A câmera alta afasta a mão do aparelho; por isso o peso tem de vir do som e do giro.",
+      "levamos": "Girar pesa e range; se a onda apaga a lâmpada, são 4 segundos de manivela.",
+      "evitamos": "Painel com dez botões: a luz some e vira manual.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "GameDiscoverCo",
+          "titulo": "Como IRON NEST vendeu 250 mil em três dias",
+          "url": "https://newsletter.gamediscover.co/p/how-iron-nest-sold-250k-copies-in",
+          "data": "2026-08-14",
+          "diz": "Um cenário fechado e polido, com variedade nas missões; pouco mais de um ano de obra, duas pessoas."
+        },
+        {
+          "quem": "SteamSpy",
+          "titulo": "Iron Lung: mediana de horas jogadas",
+          "url": "https://steamspy.com/api.php?request=appdetails&appid=1846170",
+          "data": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "nome": "Apontar e ver a coisa mudar",
+      "titulo": "A luz pinta",
+      "o_que_e": "A ferramenta passa e o que era sujo fica limpo, o que era cinza ganha cor. O resultado aparece na hora.",
+      "por_que_paga": "O antes e depois já é o vídeo curto e a capa, sem texto.",
+      "prova": "Spilled!: 50 mil cópias no primeiro mês, 1 pessoa, barco, cerca de 1 hora.",
+      "evidencia": "PowerWash Simulator tem 51.244 avaliações. Leaf it Alone, de varrer folhas a US$ 5,99, tem 9.409 e mediana de 5,3 horas.",
+      "exemplos": [
+        {
+          "jogo": "PowerWash Simulator",
+          "appid": 1290000,
+          "avaliacoes": 51244,
+          "pct_positivas": 96,
+          "url": "https://store.steampowered.com/app/1290000/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "Crime Scene Cleaner",
+          "appid": 1040200,
+          "avaliacoes": 33795,
+          "pct_positivas": 98,
+          "url": "https://store.steampowered.com/app/1040200/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "Leaf it Alone",
+          "appid": 3981100,
+          "avaliacoes": 9409,
+          "pct_positivas": 95,
+          "url": "https://store.steampowered.com/app/3981100/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "Spilled!",
+          "appid": 2240080,
+          "avaliacoes": 5025,
+          "pct_positivas": 93,
+          "url": "https://store.steampowered.com/app/2240080/",
+          "lido_em": "2026-12-24"
+        }
+      ],
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240080/4f06e02d01c594e1bd8d61ee532a12de052376aa/ss_4f06e02d01c594e1bd8d61ee532a12de052376aa.jpg?t=1785901533",
+      "custo": "baixo",
+      "encaixe": 9,
+      "motivo_encaixe": "O barco de lata só ganha cor sob a luz: é o momento que vira vídeo e capa. Não segura a noite sozinho.",
+      "levamos": "Mar preto, facho passa, lata vermelha acende. Três segundos, sem legenda.",
+      "evitamos": "Clarear a tela inteira: sem preto, a cor não vale nada.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "GamesRadar",
+          "titulo": "Spilled! vendeu 50 mil cópias em um mês",
+          "url": "https://www.gamesradar.com/games/simulation/solo-dev-who-lives-on-a-boat-made-a-usd6-game-about-a-boat-and-its-sold-50-000-copies-in-a-month-with-95-percent-steam-positive-reviews",
+          "data": "2025-05-10"
+        },
+        {
+          "quem": "SteamSpy",
+          "titulo": "Spilled!: mediana de horas jogadas",
+          "url": "https://steamspy.com/api.php?request=appdetails&appid=2240080",
+          "data": "2026-12-24",
+          "diz": "Spilled! 1,0 h; Leaf it Alone 5,3 h."
+        }
+      ]
+    },
+    {
+      "nome": "Defender um ponto entre noites de melhoria",
+      "titulo": "O rochedo não anda",
+      "o_que_e": "A base fica parada, o perigo chega em ondas e a pausa entre elas serve para melhorar.",
+      "por_que_paga": "Câmera parada e um mapa só: os casos com prazo conhecido levaram 4 e 10 meses.",
+      "prova": "Sir, We Have an Orc Problem: 200 mil cópias em 20 dias, 2 pessoas.",
+      "evidencia": "Dome Keeper tem 19.873 avaliações a US$ 17,99. Gnomes faturou US$ 367 mil em quatro meses, com 2 pessoas e 10 meses de obra. Os três juntam defesa com outra coisa.",
+      "exemplos": [
+        {
+          "jogo": "Dome Keeper",
+          "appid": 1637320,
+          "avaliacoes": 19873,
+          "pct_positivas": 92,
+          "url": "https://store.steampowered.com/app/1637320/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "Sir, We Have an Orc Problem",
+          "appid": 4594150,
+          "avaliacoes": 5415,
+          "pct_positivas": 86,
+          "url": "https://store.steampowered.com/app/4594150/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "Outhold",
+          "appid": 3767740,
+          "avaliacoes": 2135,
+          "pct_positivas": 87,
+          "url": "https://store.steampowered.com/app/3767740/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "Gnomes",
+          "appid": 3133060,
+          "avaliacoes": 1813,
+          "pct_positivas": 94,
+          "url": "https://store.steampowered.com/app/3133060/",
+          "lido_em": "2026-12-24"
+        }
+      ],
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4594150/5b8bab5078ed7e86e1fb11e9cfd097b99a79e3ec/ss_5b8bab5078ed7e86e1fb11e9cfd097b99a79e3ec.jpg?t=1797410618",
+      "custo": "medio",
+      "encaixe": 8,
+      "motivo_encaixe": "O rochedo é a base e a tempestade é a onda. Perde ponto porque defesa de torre abaixo de US$ 8 quase não passa: 3 de 728.",
+      "levamos": "A noite é a onda; de manhã, uma compra e o mar calmo para ver o estrago.",
+      "evitamos": "Torre que atira sozinha: tira a mão da luz.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Sir, We Have an Orc Problem por dentro",
+          "url": "https://howtomarketagame.com/2026/08/18/the-week-of-the-golden-age/",
+          "data": "2026-08-18",
+          "diz": "Duas pessoas, pouco mais de quatro meses; 200 mil cópias em 20 dias."
+        },
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Gnomes faturou US$ 367 mil com 10 meses de obra",
+          "url": "https://howtomarketagame.com/2025/08/13/gnomes-tower-defense-with-10-month-dev-time-hits-367484/",
+          "data": "2025-08-13"
+        }
+      ]
+    },
+    {
+      "nome": "Decidir se quem chega é de confiança",
+      "titulo": "Nem todo barco presta",
+      "o_que_e": "Alguém pede passagem. Você olha os sinais e decide: deixa entrar ou não. Errar custa caro.",
+      "por_que_paga": "Cada visita é desenho e regra, sem animação cara. A dúvida rende vídeo curto.",
+      "prova": "No, I'm not a Human: 29.235 avaliações, 93% positivas, a US$ 14,99.",
+      "evidencia": "Shift At Midnight chegou a 14.943 e Quarantine Zone a 13.949, os dois em 2026. That's not my Neighbor custa US$ 2,99, tem mediana de 51 minutos e 4.867 avaliações.",
+      "exemplos": [
+        {
+          "jogo": "No, I'm not a Human",
+          "appid": 3180070,
+          "avaliacoes": 29235,
+          "pct_positivas": 93,
+          "url": "https://store.steampowered.com/app/3180070/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "Shift At Midnight",
+          "appid": 3722330,
+          "avaliacoes": 14943,
+          "pct_positivas": 89,
+          "url": "https://store.steampowered.com/app/3722330/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "Quarantine Zone: The Last Check",
+          "appid": 3419520,
+          "avaliacoes": 13949,
+          "pct_positivas": 82,
+          "url": "https://store.steampowered.com/app/3419520/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "That's not my Neighbor",
+          "appid": 3431040,
+          "avaliacoes": 4867,
+          "pct_positivas": 87,
+          "url": "https://store.steampowered.com/app/3431040/",
+          "lido_em": "2026-12-24"
+        }
+      ],
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3180070/9c147177c6a51ec3e354e9e8964c95c86dc9a238/ss_9c147177c6a51ec3e354e9e8964c95c86dc9a238.jpg?t=1797610692",
+      "custo": "medio",
+      "encaixe": 8,
+      "motivo_encaixe": "A coisa que também segue a luz já está na ideia. A dúvida vem das luzes: de longe, a mariposa parece barco.",
+      "levamos": "Duas luzes da mesma cor não são barco: parar a luz nelas acorda a mariposa.",
+      "evitamos": "Parar a noite para ler documento ou conversa.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "No, I'm not a Human na loja",
+          "url": "https://store.steampowered.com/app/3180070/",
+          "data": "2026-12-24",
+          "diz": "Trancar a porta, fechar a cortina e só deixar humano entrar."
+        },
+        {
+          "quem": "SteamSpy",
+          "titulo": "That's not my Neighbor: mediana de horas jogadas",
+          "url": "https://steamspy.com/api.php?request=appdetails&appid=3431040",
+          "data": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "nome": "Mar que muda quando escurece",
+      "titulo": "A noite tem dono",
+      "o_que_e": "De dia, trabalho e rota. De noite, o mesmo mar esconde pedra que anda e coisa que caça.",
+      "por_que_paga": "O cenário barato, água e névoa, faz o trabalho do monstro caro.",
+      "prova": "DREDGE: 49.161 avaliações, 95% positivas, a US$ 24,99.",
+      "evidencia": "DREADMOOR, pesca sombria em acesso antecipado desde 9/11/2026, já tem 3.595 avaliações a US$ 19,99. Static Dread, num farol, passou de 40 mil cópias em cinco meses, com nove de obra.",
+      "exemplos": [
+        {
+          "jogo": "DREDGE",
+          "appid": 1562430,
+          "avaliacoes": 49161,
+          "pct_positivas": 95,
+          "url": "https://store.steampowered.com/app/1562430/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "DREADMOOR",
+          "appid": 3629430,
+          "avaliacoes": 3595,
+          "pct_positivas": 86,
+          "url": "https://store.steampowered.com/app/3629430/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "Static Dread: The Lighthouse",
+          "appid": 3298940,
+          "avaliacoes": 1479,
+          "pct_positivas": 90,
+          "url": "https://store.steampowered.com/app/3298940/",
+          "lido_em": "2026-12-24"
+        }
+      ],
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/ss_70f88014423ed93eaa111c0d0daca2c500f76908.jpg?t=1793158823",
+      "custo": "medio",
+      "encaixe": 8,
+      "motivo_encaixe": "É o cenário do jogo. Perde ponto porque DREDGE mostrou o mundo grande e caro; aqui o mar cabe numa tela só.",
+      "levamos": "A pedra muda de lugar no raio: três ou quatro por vez, vistas por meio segundo.",
+      "evitamos": "Mapa aberto para navegar: o jogador é o farol, não o barco.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "WN Hub",
+          "titulo": "Diretor da Solarsuit faz o balanço de 2025",
+          "url": "https://wnhub.io/news/investment/item-49711",
+          "data": "2026-01-05",
+          "diz": "Static Dread passou de 40 mil cópias depois de nove meses de obra."
+        },
+        {
+          "quem": "Steam",
+          "titulo": "DREADMOOR na loja",
+          "url": "https://store.steampowered.com/app/3629430/",
+          "data": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "nome": "Conta que vence a cada poucas noites",
+      "titulo": "O prazo aperta",
+      "o_que_e": "De tempos em tempos chega uma cobrança. Não pagou, volta ao começo mais forte.",
+      "por_que_paga": "Uma regra de texto dá risco e motivo para recomeçar, sem inimigo novo.",
+      "prova": "CloverPit: 750 mil cópias em duas semanas com dívida que vence.",
+      "evidencia": "Em Bills Must Be Paid a conta chega a cada poucos dias de jogo e força o recomeço; são 16.103 avaliações, 96% positivas.",
+      "exemplos": [
+        {
+          "jogo": "CloverPit",
+          "appid": 3314790,
+          "avaliacoes": 25830,
+          "pct_positivas": 90,
+          "url": "https://store.steampowered.com/app/3314790/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "Bills Must Be Paid",
+          "appid": 4421010,
+          "avaliacoes": 16103,
+          "pct_positivas": 96,
+          "url": "https://store.steampowered.com/app/4421010/",
+          "lido_em": "2026-12-24"
+        }
+      ],
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4421010/bb92fbe8896068515360753e515ba10e869b0e00/ss_bb92fbe8896068515360753e515ba10e869b0e00.jpg?t=1797521869",
+      "custo": "baixo",
+      "encaixe": 7,
+      "motivo_encaixe": "O prazo é o amanhecer: perdeu mais de um em cada oito barcos, repete a noite, e na hora.",
+      "levamos": "Um em cada oito barcos é o limite, com um de folga a mais por derrota.",
+      "evitamos": "Cota que só dá para bater repetindo noite antiga.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Bills Must Be Paid por dentro",
+          "url": "https://howtomarketagame.com/2026/08/20/part-2-the-week-of-the-golden-age/",
+          "data": "2026-08-20",
+          "diz": "A conta com prazo funciona como recomeço forçado e põe risco num gênero sem risco."
+        },
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Jogos pequenos feitos em poucos meses",
+          "url": "https://howtomarketagame.com/2025/11/04/the-optimistic-case-that-indie-games-are-in-a-golden-age-right-now/",
+          "data": "2025-11-04",
+          "diz": "CloverPit: pouco mais de um ano de obra e 750 mil cópias em duas semanas."
+        }
+      ]
+    },
+    {
+      "nome": "Conduzir vários ao mesmo tempo sem bater",
+      "titulo": "Duas rotas, uma luz",
+      "o_que_e": "Muitos andam ao mesmo tempo e você só mexe no caminho. A graça é salvar o segundo que falta.",
+      "por_que_paga": "A mesma peça repetida enche a tela; a dificuldade é só mais um barco.",
+      "prova": "Mini Motorways: 23.965 avaliações, 96% positivas, a US$ 9,99.",
+      "evidencia": "Mini Metro soma 12.934. Os dois são antigos, de 2021 e 2015; entre os lançados desde 2025 não achamos outro do tipo com esse tamanho.",
+      "exemplos": [
+        {
+          "jogo": "Mini Motorways",
+          "appid": 1127500,
+          "avaliacoes": 23965,
+          "pct_positivas": 96,
+          "url": "https://store.steampowered.com/app/1127500/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "Mini Metro",
+          "appid": 287980,
+          "avaliacoes": 12934,
+          "pct_positivas": 95,
+          "url": "https://store.steampowered.com/app/287980/",
+          "lido_em": "2026-12-24"
+        }
+      ],
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127500/ss_605e3ca3cea0ce5dd5d784e51afd7a1b681f9443.jpg?t=1796092230",
+      "custo": "medio",
+      "encaixe": 7,
+      "motivo_encaixe": "Guiar barcos é isso, mas os dois exemplos são de 2015 e 2021. Grupos de até nove barcos, nunca vinte.",
+      "levamos": "Dois barcos com rotas que se cruzam: a luz escolhe quem passa primeiro.",
+      "evitamos": "Fila de barcos tão longa que vira trânsito.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Mini Motorways na loja",
+          "url": "https://store.steampowered.com/app/1127500/",
+          "data": "2026-12-24"
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Mini Metro na loja",
+          "url": "https://store.steampowered.com/app/287980/",
+          "data": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "nome": "Automação que solta a mão",
+      "titulo": "Automático não serve aqui",
+      "o_que_e": "Com melhorias, o jogo passa a trabalhar sem você, e a graça vira olhar o número subir.",
+      "por_que_paga": "Segura horas com pouca arte: o jogador deixa aberto ao lado.",
+      "prova": "Rusty's Retirement: 14.026 avaliações, 96% positivas, a US$ 6,99.",
+      "evidencia": "Tower Wizard soma 9.390 a US$ 2,99, com mediana de 6,4 horas. Mas quem publica incremental diz que o público foi para os ativos, em que se joga de verdade.",
+      "exemplos": [
+        {
+          "jogo": "Rusty's Retirement",
+          "appid": 2666510,
+          "avaliacoes": 14026,
+          "pct_positivas": 96,
+          "url": "https://store.steampowered.com/app/2666510/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "Tower Wizard",
+          "appid": 3372980,
+          "avaliacoes": 9390,
+          "pct_positivas": 96,
+          "url": "https://store.steampowered.com/app/3372980/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "Digseum",
+          "appid": 3361470,
+          "avaliacoes": 8163,
+          "pct_positivas": 97,
+          "url": "https://store.steampowered.com/app/3361470/",
+          "lido_em": "2026-12-24"
+        }
+      ],
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3361470/ss_447bf8b9e41580b6c9bb90ff57880199a7e94d6f.jpg?t=1746551330",
+      "custo": "medio",
+      "encaixe": 3,
+      "motivo_encaixe": "Tirar a mão do facho apaga o jogo inteiro. Se a luz gira sozinha, sobra uma tela bonita.",
+      "levamos": "Só ajuda pequena: a boia deixa 1, 2 ou 3 pedras acesas a noite toda.",
+      "evitamos": "Melhoria que vira o facho pelo jogador.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "GameDiscoverCo",
+          "titulo": "A alta do incremental curto e barato",
+          "url": "https://newsletter.gamediscover.co/p/hearth-and-hamlets-100k-and-the-rise",
+          "data": "2026-08-28",
+          "diz": "A editora de Hearth & Hamlet vê o público indo para incrementais ativos."
+        },
+        {
+          "quem": "SteamSpy",
+          "titulo": "Tower Wizard: mediana de horas jogadas",
+          "url": "https://steamspy.com/api.php?request=appdetails&appid=3372980",
+          "data": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "nome": "Amigos gritando na mesma sala",
+      "titulo": "Rede fica para outro",
+      "o_que_e": "Duas a quatro pessoas conversam por voz e se atrapalham. A falha rende a risada.",
+      "por_que_paga": "Cada venda puxa a do amigo. É o que mais vendeu em 2025 e 2026.",
+      "prova": "How to Fish: 102.981 avaliações em quatro meses, a US$ 7,99.",
+      "evidencia": "R.E.P.O. tem 360.531 avaliações e PEAK, 321.772. CRACK, de uma pessoa e 9 meses, vendeu mais de 250 mil cópias em duas semanas, pela estimativa da GameDiscoverCo.",
+      "exemplos": [
+        {
+          "jogo": "R.E.P.O.",
+          "appid": 3241660,
+          "avaliacoes": 360531,
+          "pct_positivas": 96,
+          "url": "https://store.steampowered.com/app/3241660/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "PEAK",
+          "appid": 3527290,
+          "avaliacoes": 321772,
+          "pct_positivas": 94,
+          "url": "https://store.steampowered.com/app/3527290/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "How to Fish",
+          "appid": 4001890,
+          "avaliacoes": 102981,
+          "pct_positivas": 95,
+          "url": "https://store.steampowered.com/app/4001890/",
+          "lido_em": "2026-12-24"
+        },
+        {
+          "jogo": "CRACK",
+          "appid": 4312190,
+          "avaliacoes": 4401,
+          "pct_positivas": 93,
+          "url": "https://store.steampowered.com/app/4312190/",
+          "lido_em": "2026-12-24"
+        }
+      ],
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/aa39b41b105aac51f2312a92979a3b9cb9909a46/ss_aa39b41b105aac51f2312a92979a3b9cb9909a46.jpg?t=1797261619",
+      "custo": "alto",
+      "encaixe": 3,
+      "motivo_encaixe": "Um farol tem um facho. Rede encarece a obra de uma pessoa e tira o silêncio, que é metade do clima.",
+      "levamos": "Nada em rede. Fica a ideia de avisar pelo som: o sino toca antes da batida.",
+      "evitamos": "Prometer modo para dois depois do lançamento.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "GameDev Reports",
+          "titulo": "Os lançamentos que mais venderam em 2026",
+          "url": "https://gamedevreports.substack.com/p/gamediscoverco-most-successful-new-696",
+          "data": "2026-12-22",
+          "diz": "Jogo barato para rir com amigos liderou as cópias vendidas pelo segundo ano seguido."
+        },
+        {
+          "quem": "GameDiscoverCo",
+          "titulo": "CRACK e o futuro do jogo pequeno",
+          "url": "https://newsletter.gamediscover.co/p/is-crack-the-future-of-small-footprint",
+          "data": "2026-11-10",
+          "diz": "Praticamente uma pessoa, 9 meses; estimativa de mais de 250 mil cópias e US$ 1,5 milhão."
+        }
+      ]
+    }
+  ],
+  "equipes": [
+    {
+      "jogo": "IRON NEST: Heavy Turret Simulator",
+      "faz": "operar um canhão gigante à mão",
+      "pessoas": 2,
+      "meses": 13,
+      "prazo": "um ano e pouco",
+      "copias": 365000,
+      "em": "em 5 dias",
+      "receita_usd": 4700000,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950790/40d186452e7d1baf038ea858719f73f8542539e8/ss_40d186452e7d1baf038ea858719f73f8542539e8.jpg?t=1797588828",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "GameDiscoverCo",
+          "titulo": "Como IRON NEST vendeu 250 mil em três dias",
+          "url": "https://newsletter.gamediscover.co/p/how-iron-nest-sold-250k-copies-in",
+          "data": "2026-08-14"
+        }
+      ]
+    },
+    {
+      "jogo": "Bills Must Be Paid",
+      "faz": "quebrar cofrinho para pagar conta",
+      "pessoas": 2,
+      "meses": 7,
+      "copias": 330000,
+      "em": "em 20 dias",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4421010/bb92fbe8896068515360753e515ba10e869b0e00/ss_bb92fbe8896068515360753e515ba10e869b0e00.jpg?t=1797521869",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Bills Must Be Paid por dentro",
+          "url": "https://howtomarketagame.com/2026/08/20/part-2-the-week-of-the-golden-age/",
+          "data": "2026-08-20"
+        }
+      ]
+    },
+    {
+      "jogo": "Sir, We Have an Orc Problem",
+      "faz": "defesa contra uma multidão de orcs",
+      "pessoas": 2,
+      "meses": 4,
+      "prazo": "4 meses e pouco",
+      "copias": 200000,
+      "em": "em 20 dias",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4594150/5b8bab5078ed7e86e1fb11e9cfd097b99a79e3ec/ss_5b8bab5078ed7e86e1fb11e9cfd097b99a79e3ec.jpg?t=1797410618",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Sir, We Have an Orc Problem por dentro",
+          "url": "https://howtomarketagame.com/2026/08/18/the-week-of-the-golden-age/",
+          "data": "2026-08-18"
+        }
+      ]
+    },
+    {
+      "jogo": "CRACK",
+      "faz": "quebrar um ovo com amigos",
+      "pessoas": 1,
+      "meses": 9,
+      "copias": 250000,
+      "em": "em duas semanas",
+      "receita_usd": 1500000,
+      "estimada": true,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312190/3bcfacdd8585e15df887b0f4d9afdd1c29ec8496/ss_3bcfacdd8585e15df887b0f4d9afdd1c29ec8496.jpg?t=1796670316",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "GameDiscoverCo",
+          "titulo": "CRACK e o futuro do jogo pequeno",
+          "url": "https://newsletter.gamediscover.co/p/is-crack-the-future-of-small-footprint",
+          "data": "2026-11-10"
+        }
+      ]
+    },
+    {
+      "jogo": "How Many Dudes?",
+      "faz": "batalha automática de multidão",
+      "pessoas": 7,
+      "meses": 12,
+      "copias": 242000,
+      "em": "em três semanas",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3934270/9219eb68976e3d5d373693ac246c854e5bf21e73/ss_9219eb68976e3d5d373693ac246c854e5bf21e73.jpg?t=1794843079",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "How Many Dudes? por dentro",
+          "url": "https://howtomarketagame.com/2026/08/21/part-3-the-week-of-the-golden-age-how-many-dudes/",
+          "data": "2026-08-21"
+        }
+      ]
+    },
+    {
+      "jogo": "Spilled!",
+      "faz": "limpar o mar de barco",
+      "pessoas": 1,
+      "meses": 24,
+      "prazo": "cerca de dois anos",
+      "copias": 50000,
+      "em": "no primeiro mês",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240080/4f06e02d01c594e1bd8d61ee532a12de052376aa/ss_4f06e02d01c594e1bd8d61ee532a12de052376aa.jpg?t=1785901533",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "GamesRadar",
+          "titulo": "Spilled! vendeu 50 mil cópias em um mês",
+          "url": "https://www.gamesradar.com/games/simulation/solo-dev-who-lives-on-a-boat-made-a-usd6-game-about-a-boat-and-its-sold-50-000-copies-in-a-month-with-95-percent-steam-positive-reviews",
+          "data": "2025-05-10"
+        }
+      ]
+    },
+    {
+      "jogo": "Gnomes",
+      "faz": "defesa com plantio e rodada",
+      "pessoas": 2,
+      "meses": 10,
+      "em": "em quatro meses",
+      "receita_usd": 367484,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3133060/ss_fefc6cb4402bb689b73496dc838880613944251d.jpg?t=1794924431",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Gnomes faturou US$ 367 mil com 10 meses de obra",
+          "url": "https://howtomarketagame.com/2025/08/13/gnomes-tower-defense-with-10-month-dev-time-hits-367484/",
+          "data": "2025-08-13"
+        }
+      ]
+    },
+    {
+      "jogo": "Void Miner",
+      "faz": "atirar em asteroide e melhorar",
+      "pessoas": 1,
+      "meses": 7,
+      "copias": 10000,
+      "em": "em 12 dias",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3772240/a6402a6e3c9ca1b252b6e43043dda984822d6ef8/ss_a6402a6e3c9ca1b252b6e43043dda984822d6ef8.jpg?t=1787762328",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Void Miner: 10 mil cópias com arte grátis",
+          "url": "https://howtomarketagame.com/2026/04/28/void-miner/",
+          "data": "2026-04-28"
+        }
+      ]
+    }
+  ],
+  "lancamento": [
+    {
+      "tema": "Demo",
+      "titulo": "Demo meses antes do festival",
+      "linha": "Bills Must Be Paid tinha 528 listas de desejos antes da demo e 61 mil no lançamento.",
+      "dado": "Parcel Simulator fazia 11 listas por dia sem demo e 362 com ela. A demo de Bills Must Be Paid teve mediana de 36 minutos; 38 é ouro na tabela de Zukowski. Não é garantia: o mesmo plano falhou no jogo anterior da dupla.",
+      "levamos": "Primeira lua inteira, uns 30 minutos; no fim, a tempestade sem fim ou a segunda lua.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Bills Must Be Paid por dentro",
+          "url": "https://howtomarketagame.com/2026/08/20/part-2-the-week-of-the-golden-age/",
+          "data": "2026-08-20",
+          "diz": "Demo em 21 de abril, festival em 15 de junho, lançamento em 29 de julho de 2026. No Pain No Gain, do mesmo estúdio e com o mesmo plano, não pegou."
+        },
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Parcel Simulator: de 7 mil a 42 mil listas com a demo",
+          "url": "https://howtomarketagame.com/2025/08/26/the-demo-effect-from-7000-wishlists-to-42000/",
+          "data": "2025-08-26",
+          "diz": "11 listas por dia em 640 dias sem demo; 362 por dia em 116 dias com ela."
+        },
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Tabela de metas: demo, listas e conversão",
+          "url": "https://howtomarketagame.com/benchmarks/",
+          "data": "2026-12-24",
+          "diz": "Mediana de tempo na demo: 18 minutos é prata, 38 é ouro e 65 é diamante."
+        }
+      ]
+    },
+    {
+      "tema": "Next Fest",
+      "titulo": "O próximo é em junho",
+      "linha": "A Valve cancelou o festival de fevereiro de 2027. O próximo é em junho.",
+      "dado": "Em outubro de 2026 foram 7.319 demos, 67% mais que em junho. Metade ganhou até 60 listas de desejos; a mediana dos 10% de cima foi 2.756, pela estimativa da GameDiscoverCo. Com pouca lista e pouco embalo, 6% passam de 3 mil.",
+      "levamos": "Demo no ar em abril de 2027 e festival em junho, já com público.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "GameDev Reports",
+          "titulo": "Resultado do Next Fest de outubro de 2026",
+          "url": "https://gamedevreports.substack.com/p/gamediscoverco-results-of-the-october",
+          "data": "2026-11-06"
+        },
+        {
+          "quem": "GameDev Reports",
+          "titulo": "Descontos na Steam perderam força desde 2020",
+          "url": "https://gamedevreports.substack.com/p/sulka-haro-steam-sales-have-become",
+          "data": "2026-12-16",
+          "diz": "A Valve cancelou o Next Fest de fevereiro de 2027; o próximo é em junho."
+        },
+        {
+          "quem": "Indie Tooling",
+          "titulo": "Steam passa de 30 mil jogos em 2026",
+          "url": "https://indietooling.com/posts/steam-releases-30000-games-2026",
+          "data": "2026-12-05",
+          "diz": "Confirma o cancelamento, para dar conta da fila de análise."
+        },
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Embalo antes do Next Fest",
+          "url": "https://howtomarketagame.com/2026/07/14/games-that-used-momentum-for-steam-next-fest-success/",
+          "data": "2026-07-14",
+          "diz": "Com mais de 2 mil listas e muito embalo, 28 de 34 passaram de 3 mil no festival; com pouco dos dois, 3 de 47."
+        }
+      ]
+    },
+    {
+      "tema": "Calendário",
+      "titulo": "Data marcada dois meses antes",
+      "linha": "O calendário pessoal da Steam rende 300 a 3.000 listas de desejos por dia, de dois meses antes até um depois.",
+      "dado": "Focus Grove teve 33,83% de cliques no calendário pessoal contra 0,81% na lista antiga de mais esperados. Pela primeira análise de Zukowski, aparece quem tem de 8 mil a 30 mil listas; a lista antiga agora pede perto de 100 mil.",
+      "levamos": "Marcar a data 60 dias antes, só depois de passar de 8 mil listas.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Como o calendário pessoal muda o lançamento",
+          "url": "https://howtomarketagame.com/2026/06/25/how-the-steam-personal-calendar-affects-your-launch/",
+          "data": "2026-06-25"
+        },
+        {
+          "quem": "GameDiscoverCo",
+          "titulo": "Quem venceu o Next Fest de outubro de 2026",
+          "url": "https://newsletter.gamediscover.co/p/who-won-october-2026s-steam-next",
+          "data": "2026-10-27",
+          "diz": "A Valve recomenda marcar a data pelo menos 60 dias antes."
+        }
+      ]
+    },
+    {
+      "tema": "Vídeo curto",
+      "titulo": "Três segundos de luz",
+      "linha": "36% dos jogadores da Steam ouvidos descobrem jogo em vídeo curto; 28%, em site de notícia.",
+      "dado": "IRON NEST passou de 400 mil listas de desejos antes da demo, puxado por vídeo curto. A dupla de Sir, We Have an Orc Problem gastava 10 a 15 minutos por dia filmando a tela e teve vídeos de 100 mil visualizações.",
+      "levamos": "Mar preto, facho, barco acende em cor: um vídeo por dia a partir da página.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "GameDiscoverCo",
+          "titulo": "Vídeo curto e jogos em 2026",
+          "url": "https://newsletter.gamediscover.co/p/everything-you-want-to-know-about",
+          "data": "2026-04-17"
+        },
+        {
+          "quem": "GameDiscoverCo",
+          "titulo": "Como IRON NEST vendeu 250 mil em três dias",
+          "url": "https://newsletter.gamediscover.co/p/how-iron-nest-sold-250k-copies-in",
+          "data": "2026-08-14"
+        },
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Sir, We Have an Orc Problem por dentro",
+          "url": "https://howtomarketagame.com/2026/08/18/the-week-of-the-golden-age/",
+          "data": "2026-08-18"
+        }
+      ]
+    },
+    {
+      "tema": "Capa",
+      "titulo": "A capa merece o dinheiro",
+      "linha": "Gnomes gastou US$ 700 no jogo inteiro, e US$ 600 foram para a capa.",
+      "dado": "O jogo faturou US$ 367.484 brutos em quatro meses. Void Miner usou arte grátis no jogo e pagou só música e capa, do ilustrador de Megabonk: 10 mil cópias em 12 dias.",
+      "levamos": "Um barco de lata aceso na frente e o facho cortando o preto. O farol fica atrás.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Gnomes faturou US$ 367 mil com 10 meses de obra",
+          "url": "https://howtomarketagame.com/2025/08/13/gnomes-tower-defense-with-10-month-dev-time-hits-367484/",
+          "data": "2025-08-13"
+        },
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Void Miner: 10 mil cópias com arte grátis",
+          "url": "https://howtomarketagame.com/2026/04/28/void-miner/",
+          "data": "2026-04-28"
+        }
+      ]
+    },
+    {
+      "tema": "Preço",
+      "titulo": "Preço perto de US$ 7",
+      "linha": "Incremental de US$ 5 a 7,99 passa de mil avaliações em 7,0% dos casos; abaixo de US$ 5, em 1,5%.",
+      "dado": "Contagem nossa: 44 de 628 contra 37 de 2.532, pagos, de janeiro de 2025 a setembro de 2026. Não prova causa: Nodebuster, Tower Wizard e Digseum passaram de 8 mil a US$ 2,99. Bills Must Be Paid saiu a US$ 6,99, com 30% de desconto.",
+      "levamos": "US$ 6,99, com 20% de desconto na estreia.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Etiquetas Incremental e Idler, jogos pagos",
+          "url": "https://store.steampowered.com/search/?tags=560542&category1=998",
+          "data": "2026-12-24"
+        },
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Bills Must Be Paid por dentro",
+          "url": "https://howtomarketagame.com/2026/08/20/part-2-the-week-of-the-golden-age/",
+          "data": "2026-08-20"
+        }
+      ]
+    },
+    {
+      "tema": "Desconto",
+      "titulo": "Desconto grande perdeu força",
+      "linha": "Em jogos de 1 a 3 anos, 40% de desconto erguia o público em 84% (2018); desde 2021, em 20 a 32%.",
+      "dado": "Estudo de 602 jogos com mil avaliações ou mais. A 20% de desconto, o dia rende cerca de 40% a mais; a 40%, empata com o preço cheio; de 50% em diante, rende menos. Jogo pequeno ganha mais depois de seis meses.",
+      "levamos": "Depois da estreia, novo corte só após seis meses, menor que metade do preço.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "GameDev Reports",
+          "titulo": "Descontos na Steam perderam força desde 2020",
+          "url": "https://gamedevreports.substack.com/p/sulka-haro-steam-sales-have-become",
+          "data": "2026-12-16",
+          "diz": "Estudo de Sulka Haro com 602 jogos e 25.135 descontos. A queda é medida em promoções de duas semanas."
+        }
+      ]
+    },
+    {
+      "tema": "Etiquetas",
+      "titulo": "Incremental primeiro, defesa depois",
+      "linha": "De US$ 5 a 7,99 passaram 44 de 628 incrementais e 2 de 228 defesas de torre, e as duas também são incrementais.",
+      "dado": "Contagem nossa, de janeiro de 2025 a setembro de 2026. Ela mede o tipo de jogo, não a ordem das etiquetas. Defesa de torre sem incremental, de US$ 3 a 7,99: nenhuma de 400 passou. 'Nautical' não é etiqueta da Steam; Naval e Sailing são.",
+      "levamos": "Ordem: Incremental, Atmospheric, Naval, Roguelite, Lovecraftian; Tower Defense por último.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Etiqueta Tower Defense, jogos pagos",
+          "url": "https://store.steampowered.com/search/?tags=1645&category1=998",
+          "data": "2026-12-24"
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Etiquetas Incremental e Idler, jogos pagos",
+          "url": "https://store.steampowered.com/search/?tags=560542&category1=998",
+          "data": "2026-12-24"
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Lista das etiquetas que existem na loja",
+          "url": "https://store.steampowered.com/tagdata/populartags/english",
+          "data": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "tema": "Idiomas",
+      "titulo": "Dez línguas na estreia",
+      "linha": "66% dos jogadores da Steam não têm o inglês como língua principal.",
+      "dado": "A Valve disse isso na GDC de 2026 e chamou a tradução de investimento mais óbvio. IRON NEST vendeu 29% nos Estados Unidos, 10% na China e 8% na Alemanha.",
+      "levamos": "Jogo quase sem texto: dá para sair em dez línguas sem atrasar.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "GameDev Reports",
+          "titulo": "Valve: 5.863 jogos passaram de US$ 100 mil em 2025",
+          "url": "https://gamedevreports.substack.com/p/valve-5863-games-on-steam-earned",
+          "data": "2026-04-10"
+        },
+        {
+          "quem": "GameDiscoverCo",
+          "titulo": "Como IRON NEST vendeu 250 mil em três dias",
+          "url": "https://newsletter.gamediscover.co/p/how-iron-nest-sold-250k-copies-in",
+          "data": "2026-08-14"
+        }
+      ]
+    },
+    {
+      "tema": "Fila da Valve",
+      "titulo": "A aprovação leva semanas",
+      "linha": "Conta nova espera 47 dias e cada versão, 15, na fila da Valve.",
+      "dado": "Medida de novembro de 2026, quando Zukowski avisou que abrir página, soltar demo ou lançar leva pelo menos um mês.",
+      "levamos": "Abrir a conta e mandar a página para análise na primeira semana de obra.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Três ferramentas novas da Steam e a fila de análise",
+          "url": "https://howtomarketagame.com/2026/11/19/3-new-steam-tools/",
+          "data": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "tema": "Brasil",
+      "titulo": "Torcida, não sustento",
+      "linha": "Português do Brasil é a língua de 4,42% dos usuários da Steam, em março de 2026.",
+      "dado": "O computador é a plataforma principal de 21,1% dos jogadores brasileiros, contra 44,1% do celular, segundo a Pesquisa Game Brasil 2026. Nas vendas de IRON NEST o Brasil não aparece entre os dez países citados, e o menor citado tem 3%.",
+      "levamos": "Português na estreia e imprensa daqui, sem contar com o Brasil para pagar a obra.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Quantumrun",
+          "titulo": "Línguas da Steam em 2026",
+          "url": "https://www.quantumrun.com/consulting/steam-language-statistics/",
+          "data": "2026-04-17",
+          "diz": "Repete a pesquisa de equipamentos da Valve de março de 2026."
+        },
+        {
+          "quem": "GameReporter",
+          "titulo": "Pesquisa Game Brasil 2026",
+          "url": "https://www.gamereporter.com.br/pesquisa-game-brasil-aponta-queda-no-numero-de-jogadores-e-avanco-de-debates-sobre-ia-no-mercado-de-games/",
+          "data": "2026-04-09"
+        },
+        {
+          "quem": "GameDiscoverCo",
+          "titulo": "Como IRON NEST vendeu 250 mil em três dias",
+          "url": "https://newsletter.gamediscover.co/p/how-iron-nest-sold-250k-copies-in",
+          "data": "2026-08-14"
+        }
+      ]
+    },
+    {
+      "tema": "Preço no Brasil",
+      "titulo": "R$ 20, posto à mão",
+      "linha": "A US$ 6,99, Scritchy Scratchy custa R$ 19,49 e Bills Must Be Paid, R$ 26,75.",
+      "dado": "Em março de 2026 a Valve passou a sugerir três contas. Para um jogo de US$ 10: R$ 25 pelo poder de compra, R$ 38 pela conta mista e R$ 55 pelo câmbio. Antes sugeria R$ 33.",
+      "levamos": "R$ 19,99 cheio, posto à mão, perto da conta do poder de compra.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "GameVicio",
+          "titulo": "Steam muda a conta de preços por país",
+          "url": "https://www.gamevicio.com/noticias/2026/03/steam-mudanca-precificacao/",
+          "data": "2026-03-27"
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Scritchy Scratchy na loja, preço cheio no Brasil",
+          "url": "https://store.steampowered.com/app/3948120/",
+          "data": "2026-12-24"
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Bills Must Be Paid na loja, preço cheio no Brasil",
+          "url": "https://store.steampowered.com/app/4421010/",
+          "data": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "avisos": [
+    {
+      "risco": "A campanha cabe no reembolso",
+      "linha": "A Steam devolve, em até 14 dias, a quem jogou menos de 2 horas. A nossa dura de 1,6 a 1,7 hora: ainda cabe.",
+      "dado": "Entre cerca de 150 estúdios, a mediana de reembolso foi 9,5%; com menos de 2 horas jogadas em média, 12,6%. IRON NEST, com mediana de 3,8 horas, teve 4%. Mas curto também vende: Spilled!, de 1 hora, fez 50 mil cópias em um mês.",
+      "o_que_fazemos": "Hoje, nada passa das 2 horas; os parecidos prendem de 3 a 5. Decidir antes do dinheiro.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "GameDiscoverCo",
+          "titulo": "Quantos reembolsos esperar na Steam",
+          "url": "https://newsletter.gamediscover.co/p/steam-refunds-how-many-should-you",
+          "data": "2025-02-04",
+          "diz": "A regra da Steam é 14 dias e menos de 2 horas. Jogos com menos de 2 horas jogadas em média: 12,6% de reembolso."
+        },
+        {
+          "quem": "GameDiscoverCo",
+          "titulo": "Como IRON NEST vendeu 250 mil em três dias",
+          "url": "https://newsletter.gamediscover.co/p/how-iron-nest-sold-250k-copies-in",
+          "data": "2026-08-14"
+        },
+        {
+          "quem": "SteamSpy",
+          "titulo": "IRON NEST: mediana de horas jogadas",
+          "url": "https://steamspy.com/api.php?request=appdetails&appid=2950790",
+          "data": "2026-12-24"
+        },
+        {
+          "quem": "GamesRadar",
+          "titulo": "Spilled! vendeu 50 mil cópias em um mês",
+          "url": "https://www.gamesradar.com/games/simulation/solo-dev-who-lives-on-a-boat-made-a-usd6-game-about-a-boat-and-its-sold-50-000-copies-in-a-month-with-95-percent-steam-positive-reviews",
+          "data": "2025-05-10"
+        },
+        {
+          "quem": "SteamSpy",
+          "titulo": "Spilled!: mediana de horas jogadas",
+          "url": "https://steamspy.com/api.php?request=appdetails&appid=2240080",
+          "data": "2026-12-24",
+          "diz": "Spilled! 1,0 h."
+        }
+      ]
+    },
+    {
+      "risco": "Girar o facho pode cansar",
+      "linha": "The King is Watching ficou repetitivo no modo sem fim de 2024 e precisou ser refeito.",
+      "dado": "A regra é a mesma: só funciona onde se olha. Depois de virar jogo de rodadas sorteadas, ganhou 60 mil listas de desejos no festival de fevereiro de 2025 e mediana acima de 11 horas.",
+      "o_que_fazemos": "Dez pessoas jogam três noites; se menos de seis pedirem outra, o jogo para ali.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "GameDiscoverCo",
+          "titulo": "Como The King is Watching vendeu 200 mil",
+          "url": "https://newsletter.gamediscover.co/p/how-the-king-is-watching-sold-200k",
+          "data": "2025-08-19"
+        }
+      ]
+    },
+    {
+      "risco": "Defesa barata quase não vende",
+      "linha": "De 487 defesas de torre de US$ 3 a 7,99, só 3 passaram de mil avaliações.",
+      "dado": "Contagem nossa, de janeiro de 2025 a setembro de 2026. As três, Outhold, Desktop Defender e Zero Stress King: Idle Defense, também são incrementais: 3 de 87 com as duas etiquetas, nenhuma das outras 400. De US$ 12 a 19,99, passaram 18 de 122.",
+      "o_que_fazemos": "Noite curta, peça nova e nenhuma torre nem tiro: o jogo é outro, não só a etiqueta.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Etiqueta Tower Defense, jogos pagos",
+          "url": "https://store.steampowered.com/search/?tags=1645&category1=998",
+          "data": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "risco": "Farol já tem dono",
+      "linha": "De 27 jogos lançados com lighthouse ou lightkeeper no nome, 3 passaram de mil avaliações e 14 têm menos de dez.",
+      "dado": "Outros 23 estão marcados como em breve. Static Dread: The Lighthouse, feito em nove meses, passou de 40 mil cópias em cinco; o diretor diz que foi bem, sem estourar, e já faz a continuação. The Lightkeeper tem 1.174 avaliações, 81% positivas.",
+      "o_que_fazemos": "Nome e capa falam da luz e do barco de lata, não do farol mal-assombrado.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "WN Hub",
+          "titulo": "Diretor da Solarsuit faz o balanço de 2025",
+          "url": "https://wnhub.io/news/investment/item-49711",
+          "data": "2026-01-05",
+          "diz": "O lançamento foi bem para o estúdio, sem ser um estouro: mais de 40 mil cópias. A continuação, Static Dread: The Submarine, foi anunciada em outubro de 2025."
+        },
+        {
+          "quem": "Steam",
+          "titulo": "The Lightkeeper na loja",
+          "url": "https://store.steampowered.com/app/3612850/",
+          "data": "2026-12-24"
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Busca por jogos com lighthouse no nome",
+          "url": "https://store.steampowered.com/search/?term=lighthouse&category1=998",
+          "data": "2026-12-24",
+          "diz": "Contagem nossa pelas buscas lighthouse, lightkeeper e light keeper: 50 jogos com o termo no nome, 27 lançados e 23 em breve. Quatro não têm avaliação."
+        }
+      ]
+    },
+    {
+      "risco": "A loja transbordou",
+      "linha": "Incrementais pagos: 1.405 em 2025, 2.144 só até setembro de 2026. O acerto foi de 4,0% para 2,2%, com menos tempo de loja.",
+      "dado": "Saíram 34.296 jogos na Steam em 2026 até meados de dezembro, 62% mais que em 2025. O topo resiste: no primeiro trimestre, 88 jogos passaram de mil avaliações em 2024 e 96 em 2026. Cresceu o fundo: de 2.311 para 3.686 com menos de dez.",
+      "o_que_fazemos": "Sem 8 mil listas de desejos, o dia do lançamento não é marcado.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Etiquetas Incremental e Idler, jogos pagos",
+          "url": "https://store.steampowered.com/search/?tags=560542&category1=998",
+          "data": "2026-12-24",
+          "diz": "Contagem nossa: 56 de 1.405 de 2025 e 47 de 2.144 lançados de janeiro a setembro de 2026."
+        },
+        {
+          "quem": "GameDev Reports",
+          "titulo": "Os lançamentos que mais venderam em 2026",
+          "url": "https://gamedevreports.substack.com/p/gamediscoverco-most-successful-new-696",
+          "data": "2026-12-22"
+        },
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Primeiro trimestre de 2026",
+          "url": "https://howtomarketagame.com/2026/05/14/2026-q1-games/",
+          "data": "2026-05-14",
+          "diz": "Primeiro trimestre de 2026, lido em 2/4/2026: 96 jogos com mil avaliações ou mais (1,6%) e 3.686 com menos de dez (63,2%). Em 2024, 88 (2,2%) e 2.311 (58,1%)."
+        }
+      ]
+    },
+    {
+      "risco": "Copiar ficou rápido",
+      "linha": "Needle In A Haystack Simulator ganhou dois clones no dia em que abriu a página.",
+      "dado": "Um clone soltou a demo antes, passou o original em seguidores e foi a terceira demo mais jogada do festival de outubro. Para Zukowski, The King is Watching resistiria à cópia porque tem sistemas que a imagem não mostra.",
+      "o_que_fazemos": "Demo já aprovada pela Valve antes do primeiro vídeo; apareceu clone, ela sobe no mesmo dia.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Clones feitos com IA chegaram",
+          "url": "https://howtomarketagame.com/2026/10/28/ai-cloners-are-here-are-indie-devs-cooked/",
+          "data": "2026-10-28",
+          "diz": "Página do original e de dois clones no mesmo dia; um clone passou o original em seguidores em 5/10/2026."
+        },
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Quatro sinais de que o jogo é fácil de copiar",
+          "url": "https://howtomarketagame.com/2026/11/11/how-clone-proof-is-your-game-4-signs-to-check/",
+          "data": "2026-11-11",
+          "diz": "Jogo de uma sacada só é o mais fácil de copiar. A defesa é ter a demo pronta antes de mostrar."
+        },
+        {
+          "quem": "GameDiscoverCo",
+          "titulo": "Quem venceu o Next Fest de outubro de 2026",
+          "url": "https://newsletter.gamediscover.co/p/who-won-october-2026s-steam-next",
+          "data": "2026-10-27",
+          "diz": "Find The Needle em terceiro por número de jogadores."
+        }
+      ]
+    },
+    {
+      "risco": "Lista de desejos vale metade",
+      "linha": "Cada lista de desejos rendeu no primeiro mês, de 2023 a 2025, cerca de metade do que rendia de 2020 a 2022.",
+      "dado": "Pesquisa de Chris Zukowski com 160 jogos, só 34 deles do período antigo. A GameDiscoverCo usa mediana de 0,11 cópia por lista na primeira semana; com 10 mil listas, dá perto de 1.100 cópias.",
+      "o_que_fazemos": "Meta de 30 mil listas no lançamento; 7 mil era a meta antiga.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "A inflação da lista de desejos é real",
+          "url": "https://howtomarketagame.com/2026/10/13/wishlist-inflation-is-real-but-they-are-still-important/",
+          "data": "2026-10-13",
+          "diz": "34 jogos de 2020 a 2022 e 126 de 2023 a 2025; no primeiro mês, os novos venderam cerca de metade por lista."
+        },
+        {
+          "quem": "GameDiscoverCo",
+          "titulo": "O calendário pessoal e a descoberta antes do lançamento",
+          "url": "https://newsletter.gamediscover.co/p/how-steams-personal-calendar-is-supercharging",
+          "data": "2026-06-19"
+        }
+      ]
+    },
+    {
+      "risco": "Estreia fraca não volta",
+      "linha": "Só 28 jogos de 2024 se recuperaram de uma estreia ruim: 0,156% dos lançados.",
+      "dado": "Na conta de Zukowski, de fevereiro de 2026: menos de 150 avaliações no primeiro mês e 500 ou mais depois. A dupla de Sir, We Have an Orc Problem tinha feito antes Tiny Auto Knights, em quase dois anos: 201 avaliações.",
+      "o_que_fazemos": "Demo bem abaixo de 36 minutos de mediana (a de Bills Must Be Paid): adiar o lançamento.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Os 28 jogos que se recuperaram de uma estreia ruim",
+          "url": "https://howtomarketagame.com/2026/02/12/only-28-games-recovered-from-a-bad-launch-in-2024-what-do-they-have-in-common/",
+          "data": "2026-02-12"
+        },
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Sir, We Have an Orc Problem por dentro",
+          "url": "https://howtomarketagame.com/2026/08/18/the-week-of-the-golden-age/",
+          "data": "2026-08-18"
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Tiny Auto Knights na loja",
+          "url": "https://store.steampowered.com/app/3405540/",
+          "data": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "risco": "Poucos pagam o custo",
+      "linha": "De 1.230 jogos pagos de janeiro de 2026, 80 pagariam uma obra de US$ 100 mil.",
+      "dado": "São 6,5%, pela conta da GameDiscoverCo, já sem a parte da Valve e os reembolsos. A US$ 6,99 e com 10 mil cópias, entram perto de US$ 40 mil, na nossa conta, sem descontar promoção nem preço regional.",
+      "o_que_fazemos": "Teto de uma a duas pessoas por nove meses; passou disso, sai barco, nunca lua.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "GameDiscoverCo",
+          "titulo": "O negócio se sustenta para o indie médio?",
+          "url": "https://newsletter.gamediscover.co/p/is-the-game-biz-sustainable-for-the",
+          "data": "2026-09-15"
+        },
+        {
+          "quem": "GameDiscoverCo",
+          "titulo": "Quantos reembolsos esperar na Steam",
+          "url": "https://newsletter.gamediscover.co/p/steam-refunds-how-many-should-you",
+          "data": "2025-02-04",
+          "diz": "De cada dólar vendido, perto de 58 centavos chegam ao estúdio, em conta de 2020."
+        }
+      ]
+    },
+    {
+      "risco": "Terror barato some",
+      "linha": "Até US$ 4,99, 19 de 2.461 jogos de terror passaram de mil avaliações: 0,8%.",
+      "dado": "Na loja toda, nessa faixa, foi 0,6%: barato some em qualquer gênero. De US$ 12 a 19,99, o terror passou em 11,7% dos casos, e a loja, em 9,4%. Outubro não ajuda: na conta de Zukowski, é o terceiro pior mês de receita do terror.",
+      "o_que_fazemos": "Medo como tempero: nada de Horror entre as cinco primeiras etiquetas.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Etiqueta Horror, jogos pagos de janeiro de 2025 a setembro de 2026",
+          "url": "https://store.steampowered.com/search/?tags=1667&category1=998",
+          "data": "2026-12-24",
+          "diz": "Contagem nossa: até US$ 4,99, 19 de 2.461; de US$ 12 a 19,99, 48 de 409. Na loja toda, no mesmo período, 114 de 17.769 e 460 de 4.872."
+        },
+        {
+          "quem": "How To Market A Game",
+          "titulo": "Terror não precisa sair em outubro",
+          "url": "https://howtomarketagame.com/2026/09/08/horror-games-dont-need-to-launch-in-october/",
+          "data": "2026-09-08",
+          "diz": "Entre os jogos de terror acima de US$ 100 mil, outubro é o terceiro pior mês de receita mediana; junho, o melhor."
+        }
+      ]
+    }
+  ],
+  "lacunas": [
+    "Faixa de preço não é causa: jogo maior custa mais e vende mais. Nossa contagem mostra a prateleira, não garante o resultado.",
+    "Os casos de equipe são de quem venceu. Não existe lista igual de quem fez o mesmo e não vendeu.",
+    "Mil avaliações é régua de sucesso, não de empate. Com 250, passam 105 dos 628 incrementais de US$ 5 a 7,99.",
+    "Não achamos número que isole quanto vale rodar em placa integrada ou jogar só com o mouse.",
+    "Tamanho da equipe de Static Dread não está publicado; por isso ele ficou fora do gráfico de equipes.",
+    "As horas jogadas vêm do SteamSpy, que amostra perfis públicos; em jogo novo a margem é grande.",
+    "A parcela do Brasil na Steam veio de fonte secundária; a página da Valve bloqueou a leitura.",
+    "Receita mediana por gênero não é pública; usamos a mediana de avaliações no lugar."
+  ]
+}

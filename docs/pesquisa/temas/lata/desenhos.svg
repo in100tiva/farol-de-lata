@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- Desenhos do tema. "emblema" é a marca do nosso jogo, enquanto ele não tem a sua. "solto-1", "solto-2"... é o que ficou
+       largado em cima da mesa: quadro.js põe cada um onde sobrou lugar, no tamanho do viewBox. -->
+  <defs>
+    <linearGradient id="aco" x2="0" y2="1"><stop stop-color="oklch(.93 .006 235)"/><stop offset=".32" stop-color="oklch(.78 .012 238)"/><stop offset=".55" stop-color="oklch(.52 .022 246)"/><stop offset=".70" stop-color="oklch(.66 .016 242)"/><stop offset="1" stop-color="oklch(.40 .024 250)"/></linearGradient>
+    <linearGradient id="aco-em-pe" x2="1" y2="0"><stop stop-color="oklch(.46 .022 248)"/><stop offset=".28" stop-color="oklch(.94 .005 235)"/><stop offset=".50" stop-color="oklch(.76 .012 240)"/><stop offset=".78" stop-color="oklch(.44 .024 250)"/><stop offset="1" stop-color="oklch(.64 .016 244)"/></linearGradient>
+    <linearGradient id="cabo" x2="0" y2="1"><stop stop-color="oklch(.70 .165 32)"/><stop offset=".45" stop-color="oklch(.56 .175 30)"/><stop offset="1" stop-color="oklch(.36 .125 28)"/></linearGradient>
+    <linearGradient id="casco-lata" x2="0" y2="1"><stop stop-color="oklch(.70 .175 32)"/><stop offset=".22" stop-color="oklch(.63 .185 31)"/><stop offset="1" stop-color="oklch(.44 .150 29)"/></linearGradient>
+    <filter id="sombra-na-lata" x="-20%" y="-30%" width="140%" height="170%"><feGaussianBlur stdDeviation="7"/></filter>
+  </defs>
+  <symbol id="emblema" viewBox="0 0 32 24"><path fill="currentColor" stroke="var(--beira, none)" d="M13.500 24v-7C9 20.500 1 19 1 11.500 1 4 9 2.500 13 8q1.300 1.800 3 1.800T19 8c4-5.500 12-4 12 3.500 0 7.500-8 9-12.500 5.500v7z"/></symbol>
+
+  <!-- barquinho de lata pronto: casco vermelho, faixa creme, cabine com janela impressa, chaminé azul e a chave de corda -->
+  <symbol id="solto-1" viewBox="0 0 191 120"><g transform="scale(0.3243)"><g transform="translate(30 6) rotate(-5 280 200)">
+    <path d="M44 214q18 74 66 86 170 22 326 0 62-22 92-120-60 34-150 36z" transform="translate(6 24)" fill="oklch(.22 .035 250 / .5)" filter="url(#sombra-na-lata)"/>
+    <path d="M300 214V56h50l5 158z" fill="oklch(.47 .090 247)"/><path d="M299 74h52l1 20h-53z" fill="oklch(.925 .046 88)"/><path d="M294 50h62v11h-62z" fill="oklch(.30 .055 248)"/><path d="M308 62v146" stroke="oklch(.72 .070 242)" stroke-width="5"/>
+    <path d="M150 128h136v82H150z" fill="oklch(.925 .046 88)"/><path d="M140 116h158v14H140z" fill="oklch(.60 .180 31)"/><path d="M140 116h158v4H140z" fill="oklch(.86 .070 42)"/>
+    <g fill="oklch(.36 .080 248)" stroke="oklch(.63 .185 31)" stroke-width="3"><path d="M166 146h28v30h-28zM204 146h28v30h-28zM242 146h28v30h-28z"/></g><path d="M170 150h9v9h-9zM208 150h9v9h-9zM246 150h9v9h-9z" fill="oklch(.90 .030 235)"/>
+    <path d="M430 200V92" stroke="oklch(.34 .024 250)" stroke-width="8" stroke-linecap="round"/><path d="M428.500 200V93" stroke="oklch(.88 .008 236)" stroke-width="3"/><path d="M433 96l54 15-54 17z" fill="oklch(.63 .185 31)"/>
+    <path d="M36 192q178 30 342 14 98-10 162-52-22 118-92 146-168 22-338 0-60-20-74-108z" fill="url(#casco-lata)"/>
+    <path d="M36 192q178 30 342 14 98-10 162-52l-6 25q-62 40-154 49-164 16-338-14z" fill="oklch(.925 .046 88)"/><path d="M36 192q178 30 342 14 98-10 162-52" fill="none" stroke="oklch(.98 .010 90)" stroke-width="4"/><path d="M56 246q170 34 320 18 82-8 134-38" fill="none" stroke="oklch(.36 .080 248)" stroke-width="5"/>
+    <g fill="oklch(.925 .046 88)" stroke="oklch(.36 .080 248)" stroke-width="4"><circle cx="196" cy="262" r="9"/><circle cx="246" cy="265" r="9"/><circle cx="296" cy="264" r="9"/></g>
+    <path d="M110 300q170 22 338 0" fill="none" stroke="oklch(.90 .010 235)" stroke-width="5"/><path d="M130 303l4 12h22l4-9M240 311l4 11h22l4-11M350 309l4 10h22l4-13" fill="oklch(.74 .012 240)" stroke="oklch(.40 .024 250)" stroke-width="1.500"/>
+    <path d="M16 238h40" stroke="oklch(.34 .024 250)" stroke-width="15"/><path d="M16 236h40" stroke="oklch(.80 .010 236)" stroke-width="9"/><path fill-rule="evenodd" d="M8 236C-14 224-22 180 4 174c26-4 28 32 14 50q-4 6-4 12t4 12c14 18 12 54-14 50-26-6-18-50 4-62zM6 190c-10 2-8 20 0 26 8-4 12-26 0-26zM6 282c12 0 8-22 0-26-8 6-10 24 0 26z" fill="url(#aco)" stroke="oklch(.34 .024 250)" stroke-width="2"/></g></g></symbol>
+
+  <!-- tesoura de cortar chapa -->
+  <symbol id="solto-2" viewBox="0 0 255 120"><g transform="scale(0.3637)"><g transform="translate(0 4) rotate(3 350 150)">
+    <path d="M30 138l236-34C350 90 480 32 640 40q34 6 24 34-6 14-34 16C520 92 400 128 330 150c70 22 190 58 300 60q30 4 34 18 8 26-26 32C480 268 350 210 262 194z" transform="translate(6 18)" fill="oklch(.22 .035 250 / .5)" filter="url(#sombra-na-lata)"/>
+    <path d="M22 148Q140 150 250 110c30-12 62-8 78 20l-52 66q-28 6-50-10Q130 172 22 148z" fill="url(#aco)" stroke="oklch(.34 .024 250)" stroke-width="2"/><path d="M286 172c96 24 210 84 334 86" fill="none" stroke="oklch(.34 .024 250)" stroke-width="31" stroke-linecap="round"/><path d="M286 172c96 24 210 84 334 86" fill="none" stroke="oklch(.66 .016 242)" stroke-width="26" stroke-linecap="round"/><path d="M404 212c74 26 146 45 216 46" fill="none" stroke="oklch(.34 .120 28)" stroke-width="43" stroke-linecap="round"/><path d="M404 210c74 26 146 45 216 46" fill="none" stroke="oklch(.57 .175 30)" stroke-width="36" stroke-linecap="round"/><path d="M408 201c74 26 146 45 214 45" fill="none" stroke="oklch(.76 .125 36)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M22 146Q130 122 226 112c30-2 60 6 80 30l-8 46q-26 14-58 2Q140 158 22 146z" fill="url(#aco)" stroke="oklch(.34 .024 250)" stroke-width="2"/><path d="M34 145q106-14 192-22" fill="none" stroke="oklch(.97 .004 235)" stroke-width="3"/>
+    <path d="M276 150C380 120 480 58 622 60" fill="none" stroke="oklch(.34 .024 250)" stroke-width="31" stroke-linecap="round"/><path d="M276 150C380 120 480 58 622 60" fill="none" stroke="oklch(.72 .014 240)" stroke-width="26" stroke-linecap="round"/><path d="M400 104c70-28 142-45 222-43" fill="none" stroke="oklch(.34 .120 28)" stroke-width="43" stroke-linecap="round"/><path d="M400 102c70-28 142-45 222-43" fill="none" stroke="oklch(.60 .180 31)" stroke-width="36" stroke-linecap="round"/><path d="M402 92c70-28 142-45 220-43" fill="none" stroke="oklch(.80 .110 38)" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="272" cy="154" r="25" fill="url(#aco-em-pe)" stroke="oklch(.34 .024 250)" stroke-width="2"/><circle cx="272" cy="154" r="13" fill="oklch(.60 .018 244)" stroke="oklch(.34 .024 250)" stroke-width="1.500"/><path d="M264 147l16 14" stroke="oklch(.30 .024 250)" stroke-width="4"/></g></g></symbol>
+
+  <!-- chave de corda -->
+  <symbol id="solto-3" viewBox="0 0 83 88"><g transform="scale(0.2316)"><g transform="rotate(21 180 190)">
+    <path d="M162 336V196c-34 40-128 28-132-42C28 84 106 58 146 112q16 22 34 22t34-22c40-54 118-28 116 42-4 70-98 82-132 42v140q-18 12-36 0z" transform="translate(8 16)" fill="oklch(.22 .035 250 / .5)" filter="url(#sombra-na-lata)"/>
+    <path fill-rule="evenodd" d="M160 210c-36 34-126 20-130-48C28 92 106 66 146 118q16 22 34 22t34-22c40-52 118-26 116 44-4 68-94 82-130 48zM112 162c0-20-16-32-34-28s-24 26-14 42 48 16 48-14zM248 162c0 30 38 30 48 14s4-38-14-42-34 8-34 28z" fill="url(#aco)" stroke="oklch(.34 .024 250)" stroke-width="2.500"/>
+    <path d="M44 142c12-34 58-42 90-6M226 136c26-30 66-34 88-4" fill="none" stroke="oklch(.98 .003 235)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M160 176h40v156q-20 12-40 0z" fill="url(#aco-em-pe)" stroke="oklch(.34 .024 250)" stroke-width="2.500"/><path d="M156 178h48v16h-48zM156 306h48v12h-48z" fill="url(#aco-em-pe)" stroke="oklch(.34 .024 250)" stroke-width="2"/><ellipse cx="180" cy="334" rx="20" ry="7" fill="oklch(.40 .024 250)"/><path d="M173 330h14v9h-14z" fill="oklch(.20 .018 250)"/></g></g></symbol>
+
+  <!-- rolo de solda, com a ponta solta -->
+  <symbol id="solto-4" viewBox="0 0 88 88"><g transform="scale(0.2667)">
+    <circle cx="150" cy="170" r="122" fill="oklch(.22 .035 250 / .5)" filter="url(#sombra-na-lata)"/><circle cx="144" cy="152" r="122" fill="oklch(.52 .020 244)"/>
+    <g fill="none" stroke="oklch(.80 .010 236)" stroke-width="7"><circle cx="144" cy="152" r="115"/><circle cx="144" cy="152" r="104"/><circle cx="144" cy="152" r="93"/><circle cx="144" cy="152" r="82"/><circle cx="144" cy="152" r="71"/></g><g fill="none" stroke="oklch(.95 .004 235)" stroke-width="2.500"><path d="M42 98a116 116 0 0 1 62-54M53 104a104 104 0 0 1 54-48M64 109a92 92 0 0 1 46-41M74 114a82 82 0 0 1 38-34"/></g>
+    <circle cx="144" cy="152" r="64" fill="oklch(.925 .046 88)" stroke="oklch(.34 .024 250)" stroke-width="2"/><circle cx="144" cy="152" r="55" fill="none" stroke="oklch(.60 .180 31)" stroke-width="4"/><path d="M144 112l10 27 29 1-23 18 8 28-24-16-24 16 8-28-23-18 29-1z" fill="oklch(.42 .095 247)"/><circle cx="144" cy="153" r="11" fill="oklch(.72 .012 240)" stroke="oklch(.34 .024 250)" stroke-width="2"/>
+    <path d="M250 206c26 24 60 24 58 58-2 26-34 22-40 42" fill="none" stroke="oklch(.36 .024 250)" stroke-width="9" stroke-linecap="round"/><path d="M250 206c26 24 60 24 58 58-2 26-34 22-40 42" fill="none" stroke="oklch(.84 .009 236)" stroke-width="6" stroke-linecap="round"/></g></symbol>
+</svg>

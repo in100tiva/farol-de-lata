@@ -1,0 +1,170 @@
+/* Tema "lata": a chapa que vira brinquedo, na bancada do funileiro. Folha-de-flandres escovada, com o molde dos barcos
+   impresso e ainda sem corte; título de litografia, com o vermelho fora do registro; foto em plaquinha de borda dobrada;
+   laca preta nas barras e no cartão; etiqueta de conserto no que é ressalva; cordão de solda de um painel ao outro.
+   Âmbar é a luz do farol, e só cai no que é do nosso jogo: nos títulos, só veredito, aposta, nosso jogo e venda. */
+
+@font-face { font-family: 'Londrina Solid'; src: url(../../fontes/londrina-solid/400.woff2); font-weight: 400; font-display: block; }
+@font-face { font-family: 'Londrina Solid'; src: url(../../fontes/londrina-solid/900.woff2); font-weight: 900; font-display: block; }
+@font-face { font-family: 'Alegreya Sans'; src: url(../../fontes/alegreya-sans/400.woff2); font-weight: 400; font-display: block; }
+@font-face { font-family: 'Alegreya Sans'; src: url(../../fontes/alegreya-sans/700.woff2); font-weight: 700; font-display: block; }
+@font-face { font-family: 'Alegreya Sans'; src: url(../../fontes/alegreya-sans/900.woff2); font-weight: 900; font-display: block; }
+
+:root {
+  /* a mesa: cor média e matéria (tecido.mjs lê estas linhas) */
+  --mesa: oklch(.835 .010 232);
+  --tecido: metal;
+  --tecido-forca: 1.1;
+  --tecido-grao: 1;
+  --tecido-semente: 5;
+  --tecido-lado: 900px;
+  --mesa-alto: oklch(.70 .014 238);
+
+  /* tinta sobre a mesa */
+  --tinta: oklch(.20 .018 250);
+  --tinta-leve: oklch(.345 .034 248);
+  --traco: oklch(.60 .045 242);
+  --marca: oklch(.53 .19 29);
+  --dado: oklch(.42 .095 247);
+  --dado-2: oklch(.63 .175 32);
+
+  /* a luz do farol: a cor do nosso jogo, e de mais nada. Clara sobre chapa clara, ela é sempre fundo, com letra de laca */
+  --nosso: #ffa23c;
+  --sobre-nosso: oklch(.18 .012 65);
+  --nosso-escuro: var(--nosso);     /* a mesma, sobre a barra */
+  --nosso-na-folha: var(--nosso);   /* a mesma, no cartão */
+  --facho: url("data:image/svg+xml,%3Csvg xmlns='http:%2F%2Fwww.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 9 100 0v100L0 91z' fill='%23ffa23c' fill-opacity='.45'/%3E%3Cpath d='M0 14 100 6v88L0 86z' fill='%23ffa23c'/%3E%3C/svg%3E");
+  --risco: url("data:image/svg+xml,%3Csvg xmlns='http:%2F%2Fwww.w3.org/2000/svg' viewBox='0 0 2640 1560'%3E%3Cg fill='none' stroke='%232c5f8a' stroke-width='2.4' stroke-linejoin='round' opacity='.20'%3E%3Cpath transform='translate(150 140) rotate(0)' d='M0 74C280 128 660 120 1010 0C1000 92 930 170 838 202C580 238 270 232 36 196ZM798 207.3L792.3 228.1 762.4 231.4 752.3 212.4M684.5 218.3L677.8 238.8 647.9 240.7 638.6 221.3M568.1 224.5L560.6 244.7 530.6 245.5 522.1 225.7M451 226.2L442.8 246.2 412.8 245.8 405 225.8M335.3 223.7L326.3 243.3 296.4 241.9 289.3 221.6M223 217.2L213.4 236.5 183.5 233.9 177.2 213.3M116.4 207L105.9 225.8 76.2 222 70.7 201.2M989.4 73L1002.4 90.2 990 110.7 968.7 107.2M934 145.8L940.1 166.5 921.2 181.3 902.6 170.6M267 172a17 17 0 1 1-34 0 17 17 0 0 1 34 0zM367 172a17 17 0 1 1-34 0 17 17 0 0 1 34 0zM467 172a17 17 0 1 1-34 0 17 17 0 0 1 34 0z'/%3E%3Cpath transform='translate(1420 210) rotate(9)' d='M0 128C140 6 470 -14 830 128C470 270 140 250 0 128ZM86.8 74.6L87.4 56.2 111.7 47 124.2 60.5M197.9 41.8L202.1 24 227.8 19.9 237.4 35.6M330 28.8L337 11.8 363 11.9 370 28.9M479 36.8L488.3 20.9 514 24.4 518.7 42.2M640.8 66.9L651.9 52.3 677.1 58.9 679.5 77.2M679.5 178.8L677.1 197.1 651.9 203.7 640.8 189.1M518.7 213.8L514 231.6 488.3 235.1 479 219.2M370 227.1L363 244.1 337 244.2 330 227.2M237.4 220.4L227.8 236.1 202.1 232 197.9 214.2M124.2 195.5L111.7 209 87.4 199.8 86.8 181.4M210 80h150v96H210zM520 92h66v72h-66zM452 128a26 26 0 1 1-52 0 26 26 0 0 1 52 0z'/%3E%3Cpath transform='translate(230 600) rotate(-4)' d='M110 0h170v84h84l16 14v74l-16 14h-84v84l-14 16H124l-14-16v-84H26l-16-14V98l16-14h84zM130 30h36v36h-36zM177 30h36v36h-36zM224 30h36v36h-36zM130 206h36v36h-36zM177 206h36v36h-36zM224 206h36v36h-36z'/%3E%3Cpath transform='translate(840 640) rotate(3)' d='M0 0h250v128H0zM250 14l20 10v80l-20 10M392 64a56 56 0 1 1-112 0 56 56 0 0 1 112 0zM16.1 128L23.1 146 45.1 146 52.1 128M76.4 128L83.4 146 105.4 146 112.4 128M137.6 128L144.6 146 166.6 146 173.6 128M197.9 128L204.9 146 226.9 146 233.9 128'/%3E%3Cpath transform='translate(1520 720) rotate(-6)' d='M0 74C280 128 660 120 1010 0C1000 92 930 170 838 202C580 238 270 232 36 196ZM798 207.3L792.3 228.1 762.4 231.4 752.3 212.4M684.5 218.3L677.8 238.8 647.9 240.7 638.6 221.3M568.1 224.5L560.6 244.7 530.6 245.5 522.1 225.7M451 226.2L442.8 246.2 412.8 245.8 405 225.8M335.3 223.7L326.3 243.3 296.4 241.9 289.3 221.6M223 217.2L213.4 236.5 183.5 233.9 177.2 213.3M116.4 207L105.9 225.8 76.2 222 70.7 201.2M989.4 73L1002.4 90.2 990 110.7 968.7 107.2M934 145.8L940.1 166.5 921.2 181.3 902.6 170.6M267 172a17 17 0 1 1-34 0 17 17 0 0 1 34 0zM367 172a17 17 0 1 1-34 0 17 17 0 0 1 34 0zM467 172a17 17 0 1 1-34 0 17 17 0 0 1 34 0z'/%3E%3Cpath transform='translate(120 1130) rotate(3)' d='M0 128C140 6 470 -14 830 128C470 270 140 250 0 128ZM86.8 74.6L87.4 56.2 111.7 47 124.2 60.5M197.9 41.8L202.1 24 227.8 19.9 237.4 35.6M330 28.8L337 11.8 363 11.9 370 28.9M479 36.8L488.3 20.9 514 24.4 518.7 42.2M640.8 66.9L651.9 52.3 677.1 58.9 679.5 77.2M679.5 178.8L677.1 197.1 651.9 203.7 640.8 189.1M518.7 213.8L514 231.6 488.3 235.1 479 219.2M370 227.1L363 244.1 337 244.2 330 227.2M237.4 220.4L227.8 236.1 202.1 232 197.9 214.2M124.2 195.5L111.7 209 87.4 199.8 86.8 181.4M210 80h150v96H210zM520 92h66v72h-66zM452 128a26 26 0 1 1-52 0 26 26 0 0 1 52 0z'/%3E%3Cpath transform='translate(1200 1080) rotate(0)' d='M96 150V104C70 128 6 118 4 66 4 20 58 4 84 40q10 14 24 14t24-14C158 4 212 20 212 66c-2 52-66 62-92 38v46zM66 66a20 16 0 1 1-40 0 20 16 0 0 1 40 0zM190 66a20 16 0 1 1-40 0 20 16 0 0 1 40 0z'/%3E%3Cpath transform='translate(1640 1190) rotate(5)' d='M110 0h170v84h84l16 14v74l-16 14h-84v84l-14 16H124l-14-16v-84H26l-16-14V98l16-14h84zM130 30h36v36h-36zM177 30h36v36h-36zM224 30h36v36h-36zM130 206h36v36h-36zM177 206h36v36h-36zM224 206h36v36h-36z'/%3E%3Cpath transform='translate(2140 1130) rotate(-3)' d='M0 0h250v128H0zM250 14l20 10v80l-20 10M392 64a56 56 0 1 1-112 0 56 56 0 0 1 112 0zM16.1 128L23.1 146 45.1 146 52.1 128M76.4 128L83.4 146 105.4 146 112.4 128M137.6 128L144.6 146 166.6 146 173.6 128M197.9 128L204.9 146 226.9 146 233.9 128'/%3E%3Cpath d='M36 70h68M70 36v68M90 70a20 20 0 1 1-40 0 20 20 0 0 1 40 0z'/%3E%3Cpath d='M1306 560h68M1340 526v68M1360 560a20 20 0 1 1-40 0 20 20 0 0 1 40 0z'/%3E%3Cpath d='M2466 640h68M2500 606v68M2520 640a20 20 0 1 1-40 0 20 20 0 0 1 40 0z'/%3E%3Cpath d='M1066 1440h68M1100 1406v68M1120 1440a20 20 0 1 1-40 0 20 20 0 0 1 40 0z'/%3E%3C/g%3E%3Cg fill='none' stroke='%232c5f8a' stroke-width='2' stroke-dasharray='15 9' opacity='.15'%3E%3Cpath transform='translate(150 140) rotate(0)' d='M6 100C284 152 656 146 996 32M58 176C280 208 580 214 826 180'/%3E%3Cpath transform='translate(1420 210) rotate(9)' d='M36 128C160 34 470 16 780 128 470 240 160 222 36 128Z'/%3E%3Cpath transform='translate(230 600) rotate(-4)' d='M110 84h170v102H110zM110 270h170M26 84v102M364 84v102'/%3E%3Cpath transform='translate(840 640) rotate(3)' d='M0 34h250M0 60h250M372 64a36 36 0 1 1-72 0 36 36 0 0 1 72 0z'/%3E%3Cpath transform='translate(1520 720) rotate(-6)' d='M6 100C284 152 656 146 996 32M58 176C280 208 580 214 826 180'/%3E%3Cpath transform='translate(120 1130) rotate(3)' d='M36 128C160 34 470 16 780 128 470 240 160 222 36 128Z'/%3E%3Cpath transform='translate(1640 1190) rotate(5)' d='M110 84h170v102H110zM110 270h170M26 84v102M364 84v102'/%3E%3Cpath transform='translate(2140 1130) rotate(-3)' d='M0 34h250M0 60h250M372 64a36 36 0 1 1-72 0 36 36 0 0 1 72 0z'/%3E%3C/g%3E%3C/svg%3E");
+
+  /* etiqueta de conserto: ressalva */
+  --papel: oklch(.925 .046 88);
+  --papel-tinta: oklch(.24 .02 62);
+  --papel-leve: oklch(.43 .035 66);
+
+  /* a folha que abre é a tampa da caixa: laca preta e letra creme */
+  --folha-cor: oklch(.215 .008 66);
+  --folha-tinta: oklch(.925 .046 88);
+  --folha-leve: oklch(.76 .032 84);
+  --folha-traco: oklch(.40 .018 72);
+  --sombra-folha: 0 0 0 2px oklch(.80 .010 235), 0 0 0 3px oklch(.30 .02 245), 0 18px 44px oklch(.20 .03 250 / .50);
+
+  /* as barras são da mesma laca */
+  --barra: oklch(.20 .008 66);
+  --barra-tinta: oklch(.925 .046 88);
+  --barra-toque: oklch(.34 .014 70);
+  --barra-ativa: oklch(.925 .046 88);
+  --barra-ativa-tinta: oklch(.20 .012 62);
+
+  /* foto que ainda não existe: riscada com a ponta na laca. Imagem de fora que não veio: cartaz em quatro tintas */
+  --esboco-papel: oklch(.235 .010 66);
+  --esboco-tom: oklch(.55 .060 245);
+  --esboco-traco: oklch(.90 .040 88);
+  --esboco-seta: var(--nosso);
+  --cartaz-1: oklch(.90 .046 88);
+  --cartaz-2: oklch(.68 .060 240);
+  --cartaz-3: oklch(.58 .160 32);
+  --cartaz-4: oklch(.36 .080 248);
+  --cartaz-faixa: oklch(.20 .008 66);
+  --cartaz-tinta: oklch(.925 .046 88);
+
+  /* letra */
+  --letra-texto: 'Alegreya Sans', sans-serif;
+  --letra-titulo: 'Londrina Solid', 'Alegreya Sans', sans-serif;
+  --letra-sub: 'Londrina Solid', 'Alegreya Sans', sans-serif;
+  --peso-texto: 400;
+  --peso-forte: 700;
+  --peso-titulo: 900;
+  --peso-sub: 400;
+  --entrelinha: 1.22;
+  --t1: 20px;
+  --t2: 26px;
+  --t3: 42px;
+  --t4: 88px;
+  --t4-pagina: 52px;
+  --t4-pagina-larga: 78px;
+
+  /* canto de lata dobrada */
+  --canto: 5px;
+  --canto-barra: 7px;
+  --canto-folha: 12px;
+
+  --navegador: #c6cdd1;
+  --icone: #ffa23c;
+}
+
+/* a chapa, com o molde impresso */
+html.na-mesa .mundo::before, html:not(.na-mesa) body { background-color: var(--mesa); }
+html.na-mesa .mundo::before { background-image: var(--risco), url(tecido.jpg); background-size: 2640px 1560px, var(--tecido-lado); }
+html:not(.na-mesa) body { background-image: url(tecido.jpg); }
+
+/* título de litografia: azul de fábrica, e o vermelho dois dedos fora do registro */
+.titulo { line-height: 1.07; letter-spacing: .004em; color: oklch(.36 .092 248); text-shadow: .030em .022em 0 oklch(.66 .175 32 / .80); }
+.vale { line-height: 1.06; }
+.sub, .folha__titulo { letter-spacing: .012em; }
+/* a luz bateu aqui: miolo nítido e beirada mole, abrindo para a direita como o facho. Título que fala dos outros fica no azul */
+.titulo em { color: inherit; }
+:is([data-aba=veredito], [data-aba=jogo], [data-aba=vender]) .titulo em { padding: .01em .32em .03em .15em; margin: 0 -.12em 0 -.06em; color: var(--sobre-nosso); background: var(--facho) 0 0 / 100% 100% no-repeat; text-shadow: none; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.meu, .fio.nosso .nome, .dono .nome, .nosso-ponto p { color: var(--sobre-nosso); }
+:is(.fio.nosso .nome, .dono .nome, .nosso-ponto p) { width: fit-content; padding: 1px 12px 2px 8px; background: var(--facho) 0 0 / 100% 100% no-repeat; } .dono .nome { margin-inline: auto; }
+.faixa .meu { background: var(--facho) 0 0 / 100% 100% no-repeat; padding: 0 6px 1px 2px; }
+
+/* o emblema tem torre e beirada próprias: laca na chapa clara, creme no escuro */
+.emblema { --torre: var(--tinta); --beira: var(--tinta); overflow: visible; }
+:is(.folha, .abas, .ferramentas, .aviso, .marca-do-jogo) .emblema { --torre: var(--folha-tinta); --beira: transparent; }
+.fio.nosso .fio__linhas i { box-shadow: 0 0 0 1.5px var(--tinta); } .fio.nosso .fio__linhas { gap: 6px; }
+.dono .desenho { color: var(--nosso); } .dono .desenho svg { filter: drop-shadow(1px 0 0 var(--tinta)) drop-shadow(-1px 0 0 var(--tinta)) drop-shadow(0 1px 0 var(--tinta)) drop-shadow(0 -1px 0 var(--tinta)); }
+.visao__quem { stroke: var(--tinta); stroke-width: 1.5; }
+.volta::before { box-shadow: 0 0 0 2px var(--tinta), inset 0 0 0 2px var(--tinta); border-width: 5px; }
+.volta li::before { box-shadow: 0 0 0 2.5px var(--tinta); }
+
+/* foto em plaquinha: a borda dobrada, o fio de metal na quina e a sombra da chapa de baixo */
+.foto, .capa-nossa__arte { box-shadow: 0 0 0 1px oklch(.36 .03 250), 0 0 0 5px oklch(.945 .030 88), 0 0 0 6px oklch(.52 .03 245), 0 8px 13px 4px oklch(.24 .035 250 / .34); }
+.capa-nossa__arte .foto, .folha .foto { box-shadow: none; }
+.ponto.capa .foto, .curta .foto { box-shadow: 0 0 0 1px oklch(.36 .03 250), 0 0 0 3px oklch(.945 .030 88), 0 0 0 4px oklch(.52 .03 245), 0 4px 8px 2px oklch(.24 .035 250 / .30); }
+.folha .foto { outline: 1px solid var(--folha-traco); }
+.peca:hover:not(:has(.peca:hover)) > .foto { outline-offset: 8px; }
+.abre:focus-visible::after { outline-offset: 9px; }
+.marca-do-jogo { padding-right: 26px; }
+
+/* etiqueta de conserto: pontas cortadas de um lado, furo com ilhós e um nó de arame */
+.retalho { padding: 14px 24px 17px 50px; background: radial-gradient(circle at 25px 50%, oklch(.62 .02 240) 0 5.5px, oklch(.32 .02 60) 6px 7px, oklch(.70 .08 60) 7.5px 11.5px, oklch(.45 .06 58) 12px 12.6px, transparent 13.2px), var(--papel); clip-path: polygon(20px 0, 100% 0, 100% 100%, 20px 100%, 0 calc(100% - 26px), 0 26px); }
+
+/* estimativa é tinta em risco, não em cor cheia */
+.duvida :is(.pista i, i), .chave.duvida i { background: repeating-linear-gradient(135deg, var(--c, var(--dado)) 0 3px, oklch(.90 .02 235) 3px 7px); box-shadow: inset 0 0 0 1.5px var(--c, var(--dado)); }
+
+/* atrás de texto e de tabela a chapa é lisa: o molde impresso só aparece nos vãos, entre um painel e outro. Em cima ela não
+   sobra: comeria o pé do título. O veredito e os parecidos não têm corpo (display: contents): neles a chapa é a de cada bloco */
+:is(.corpo, .cabeca__pe, .ao-lado, .mudou, .fatos, .grandes, #veredito .lede, .vale, .leitura) { position: relative; isolation: isolate; }
+html.na-mesa :is(#veredito, #parecidos) :is(.corpo, .cabeca__pe)::before { content: none; }
+html.na-mesa :is(.corpo, .cabeca__pe, .ao-lado, .mudou, .fatos, .grandes, #veredito .lede, .vale, .leitura)::before { content: ''; position: absolute; z-index: -1; inset: 0 -26px -18px; background: url(tecido.jpg) 0 0 / var(--tecido-lado); mask: linear-gradient(90deg, #0000, #000 26px calc(100% - 26px), #0000), linear-gradient(#000 calc(100% - 18px), #0000); mask-composite: intersect; }
+
+/* a tampa da caixa: brilho comprido da laca em cima */
+.folha__topo { background: linear-gradient(176deg, oklch(.36 .012 70) 0, transparent 46%), var(--folha-cor); }
+.abas, .ferramentas { background: linear-gradient(178deg, oklch(.38 .012 70) 0, transparent 34%), var(--barra); box-shadow: 0 0 0 2px oklch(.90 .008 235), 0 0 0 3px oklch(.45 .025 245), 0 8px 18px oklch(.24 .035 250 / .42); }
+.botao { background: oklch(.93 .010 235 / .75); }
+.folha .botao { background: none; }
+.de-mentira { border-radius: 4px; }
+
+/* a linha que atravessa a mesa: cordão de solda; no nosso trecho, ainda quente */
+.fio-1 { stroke: oklch(.28 .035 250 / .34); stroke-width: 15; transform: translateY(5px); }
+.fio-2 { stroke: oklch(.56 .018 242); stroke-width: 13; }
+.fio-3 { stroke: oklch(.92 .008 235); stroke-width: 7; stroke-linecap: round; stroke-dasharray: .1 9; transform: translateY(-1.5px); }
+.fio-2.nosso { stroke: oklch(.52 .13 52); }
+.fio-3.nosso { stroke: var(--nosso); stroke-width: 9; }
+
+/* painéis altos: numa tela de 1366, sem estes apertos a letra chegaria miúda */
+.fio.nosso .fio__gente p { white-space: nowrap; }
+html.na-mesa {
+  .fios ol { row-gap: 4px; } .fios__eixo { display: none; } .cifras > .foto { height: 124px; } /* cada barra já diz os meses dela */
+  .cifras > div { display: grid; grid-template-columns: 1fr auto; align-content: start; & ol { grid-area: 2 / 1 / 3 / 3; } & .chave { margin: 0; align-self: center; } }
+  /* a tela do jogo inteira e grande; a ampliação fica sobre o canto dela, que é só mar preto */
+  #jogo-1 { & .b-tela .peca { display: block; position: relative; } & .b-tela .peca > .foto { height: 386px; aspect-ratio: auto; } & .lupa { position: absolute; right: 11px; top: 186px; width: 196px; height: 188px; } }
+  #jogo-2 { & .b-antes-depois .foto { height: 186px; } & .b-tela .foto { height: 225px; } } #jogo-4 { & .b-tela .foto { height: 230px; } & .escada .foto { height: 116px; } & .corpo { row-gap: 22px; } }
+  .heroi { margin-top: 60px; } .heroi figcaption b { font: var(--peso-sub) var(--t2)/1.15 var(--letra-sub); } /* a borda dobrada da foto grande não encosta na barra de cima */
+  .c-fontes { grid-template-columns: 400px 1fr; row-gap: 34px; } /* de onde veio, em pé; o que falta saber, na etiqueta larga */
+  .lacunas { grid-area: 1 / 2 / 3 / 3; display: grid; grid-template-columns: 1fr 1fr; gap: 20px 34px; align-content: start; & .sub { grid-column: 1 / -1; margin-bottom: -10px; } & ul { display: contents; } & .botao { margin: 0; place-self: center start; } }
+}
+
+/* na página que rola, a etiqueta e a sombra ficam mais finas, e o alto das marcadas é barra de laca */
+html:not(.na-mesa) .retalho { padding-right: 18px; padding-left: 50px; }
+html:not(.na-mesa) .marcadas-topo .titulo { color: inherit; text-shadow: none; } html:not(.na-mesa) .marcadas-topo .botao { background: none; }
+html:not(.na-mesa) .volta::before { box-shadow: 0 0 0 1.5px var(--tinta); }

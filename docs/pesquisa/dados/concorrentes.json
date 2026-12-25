@@ -1,0 +1,848 @@
+{
+  "lido_em": "2026-12-24",
+  "jogos": [
+    {
+      "nome": "Brennan's Light",
+      "appid": 4715850,
+      "desenvolvedora": "Skerry Games",
+      "situacao": "em breve",
+      "demo": false,
+      "demo_em": "2027-01",
+      "avaliacoes": 0,
+      "pitch": "À noite, você mira o facho: salva navio no recife ou detém afogados. De dia, conserta o farol.",
+      "visual": "3D estilizado visto de cima, noite gelada",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4715850/cf29e7424c6e7917269de76eeec2a3e57f84354a/header.jpg?t=1797156384",
+      "faz_bem": "Uma luz, dois trabalhos: cada segundo no navio é um segundo sem segurar os mortos. Algumas luzes no mar são falsas, e é melhor não iluminá-las.",
+      "deixa_aberto": "O dia é de tarefas: óleo, tábuas, conserto, frio. Quem só quer a luz precisa esperar anoitecer.",
+      "perto": "Já faz: o mesmo gesto, dez noites, luz falsa no mar. Sobra: noite sem tarefa de dia nem personagem.",
+      "sobreposicao": 10,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Brennan's Light",
+          "url": "https://store.steampowered.com/app/4715850/",
+          "data": "2026-12-24",
+          "diz": "O facho segue o mouse e aponta para um lado só. Há luzes falsas a evitar. História de dez noites, cerca de uma hora, e modo sem fim. Demo grátis no fim de janeiro."
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Brennan's Light Playtest",
+          "url": "https://store.steampowered.com/app/5338590/",
+          "data": "2026-12-24",
+          "diz": "Teste fechado no catálogo da Steam desde 14 de outubro de 2026; o endereço abre a página do jogo."
+        }
+      ]
+    },
+    {
+      "nome": "Lighthouse's Vigil",
+      "appid": 4729600,
+      "desenvolvedora": "A Slightly Haunted Team, Atelier Typhoon",
+      "data": "2027",
+      "situacao": "em breve",
+      "demo": false,
+      "avaliacoes": 0,
+      "pitch": "Um facho, dois trabalhos: o halo guia almas até a praia, o miolo queima a escuridão que avança.",
+      "visual": "Pixel art escura vista de cima, traço anime",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4729600/79540b895ef10000ced96d1553ada660f8c0bc46/header.jpg?t=1796786079",
+      "faz_bem": "Escolha clara o tempo todo: guiar ou queimar, nunca os dois. A versão de 72 horas ficou em 92º lugar no Ludum Dare 59.",
+      "deixa_aberto": "Na versão do festival, pelo menos cinco comentários acham o facho lento, e vários acham difícil demais da quinta noite em diante. Guia almas, não barcos.",
+      "perto": "Já faz: um facho que guia ou queima, nunca os dois. Sobra: salvar barco, e não alma.",
+      "sobreposicao": 9,
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "灯台の見守り — Lighthouse's Vigil",
+          "url": "https://store.steampowered.com/app/4729600/",
+          "data": "2026-12-24",
+          "diz": "Um facho, dois trabalhos, uma coisa por vez. Nasceu em 72 horas no Ludum Dare 59, entre os 5% melhores de cerca de 1.600 jogos. Sai em 2027."
+        },
+        {
+          "quem": "itch.io",
+          "titulo": "灯台の見守り — Lighthouse's Vigil",
+          "url": "https://tanjou.itch.io/lighthouse-vigil",
+          "data": "2026-04-20",
+          "diz": "Versão do festival: pixel art vista de cima, mouse ou teclado, 7 noites com chefe no fim e depois modo sem fim."
+        },
+        {
+          "quem": "Ludum Dare Explorer",
+          "titulo": "LD59: Lighthouse's Vigil",
+          "url": "https://ludum-dare.foon.uk/games/59/427014",
+          "data": "2026-12-24",
+          "diz": "Nota geral 4,05 com 79 votos, 92º lugar. Comentários de abril de 2026 pedem facho mais rápido e reclamam das últimas noites."
+        }
+      ]
+    },
+    {
+      "nome": "EPIBDA",
+      "appid": 5471520,
+      "desenvolvedora": "Milo Plenka",
+      "data": "2027",
+      "situacao": "em breve",
+      "demo": false,
+      "avaliacoes": 0,
+      "pitch": "Islândia, sete noites: o facho guia navios pelo recife e segura um gigante que só anda no escuro.",
+      "visual": "3D de poucos polígonos, à moda do primeiro PlayStation, grão de VHS",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5471520/e929f2a18cbc479ede2257dfbe67afde37c513ef/header.jpg?t=1796537289",
+      "faz_bem": "Cada segundo de luz no barco é um segundo do gigante no escuro. A carga dura cerca de um minuto, e girar o dínamo obriga a virar as costas.",
+      "deixa_aberto": "É terror em primeira pessoa, para terminar numa sentada, com conversa na vila durante o dia. Falta a noite que se repete e melhora.",
+      "perto": "Já faz: barco ou ameaça, nunca os dois. Sobra: a noite que se repete e melhora, vista de cima.",
+      "sobreposicao": 9,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "EPIBDA",
+          "url": "https://store.steampowered.com/app/5471520/",
+          "data": "2026-12-24",
+          "diz": "Um facho, dois trabalhos: o navio precisa de luz para passar o recife, e o gigante chega mais perto quando ela sai dele. Sete noites, numa sentada só. Primeiro trimestre de 2027."
+        }
+      ]
+    },
+    {
+      "nome": "Last Light Maintenance",
+      "appid": 5233000,
+      "desenvolvedora": "Azowyl",
+      "situacao": "em breve",
+      "demo": false,
+      "avaliacoes": 0,
+      "pitch": "Em primeira pessoa, você acha navios na neblina, abre caminho com o facho e foge do que não é navio.",
+      "visual": "Primeira pessoa, noite fechada, neblina e painel elétrico",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5233000/34ea11867f1f16a5f86a06d19b29f074bfef8a6d/header.jpg?t=1789058228",
+      "faz_bem": "Faz da busca um suspense: luz de navegação, buzina e rádio são pistas, e nem tudo que aparece é navio.",
+      "deixa_aberto": "O facho divide a noite com fusível, conserto e fuga para o abrigo. Falta a luz como jogo inteiro e um mar visto de cima.",
+      "perto": "Também guia navio com o facho. É terror em primeira pessoa, com fuga.",
+      "sobreposicao": 8,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Last Light Maintenance",
+          "url": "https://store.steampowered.com/app/5233000/",
+          "data": "2026-12-24",
+          "diz": "Pegue o facho, ilumine o navio e leve-o por uma rota segura. Às vezes a luz revela o perigo; às vezes ela revela você. Sem armas."
+        }
+      ]
+    },
+    {
+      "nome": "Fener-G",
+      "appid": 5481740,
+      "desenvolvedora": "ReDertsy Games",
+      "data": "2026-11-07",
+      "situacao": "lançado",
+      "demo": false,
+      "preco": "R$ 644,99",
+      "avaliacoes": 0,
+      "pitch": "Do alto do farol, só com o mouse: o facho revela e queima criaturas, e cada amanhecer dá uma melhoria.",
+      "visual": "2D mínimo e sombrio, criaturas na neblina",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5481740/3a3be12b737b2373398be2ba0b4b245be9247024/header.jpg?t=1794094493",
+      "faz_bem": "Regra que se entende em segundos: não dá para queimar o que não se vê. Focar o facho fere mais e gasta óleo.",
+      "deixa_aberto": "Não fala em barco para salvar. Zero avaliações em seis semanas não condena o gesto: a loja pede R$ 644,99 (US$ 199,99 nos EUA), preço que afasta qualquer um.",
+      "perto": "Nosso jogo quase inteiro: mouse, facho, noites e melhorias. Faltam os barcos. Zero avaliações, a R$ 644,99.",
+      "sobreposicao": 8,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Fener-G",
+          "url": "https://store.steampowered.com/app/5481740/",
+          "data": "2026-12-24",
+          "diz": "Mire o facho com o mouse; as criaturas só aparecem e só queimam dentro da luz. Uma de três melhorias a cada amanhecer, 11 no total. R$ 644,99, zero avaliações."
+        }
+      ]
+    },
+    {
+      "nome": "Lighthold: Keep the light",
+      "appid": 5434840,
+      "desenvolvedora": "Tasty Bits Studio",
+      "situacao": "em breve",
+      "demo": true,
+      "avaliacoes": 0,
+      "pitch": "O farol é uma lanterna gigante: você aponta, as sombras derretem, e o dia serve para comprar melhorias.",
+      "visual": "2,5D colorido e fofo, sombras saindo do mar",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5434840/c2008c07ea4b6495bdd335d8dd3f289a2d392d3a/header.jpg?t=1796507443",
+      "faz_bem": "Noite curta, compra rápida e muita melhoria. A demo grátis dá 15 noites e um chefe; a loja promete 28 idiomas.",
+      "deixa_aberto": "O texto da loja não fala em barco para salvar: a luz só queima. Falta a dúvida entre ajudar e se defender.",
+      "perto": "Incremental de facho, com noites e melhorias. Sem barco, e bem mais fofo.",
+      "sobreposicao": 8,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Lighthold: Keep the light",
+          "url": "https://store.steampowered.com/app/5434840/",
+          "data": "2026-12-24",
+          "diz": "Uma arma só, uma lanterna muito, muito grande. Defesa incremental e aconchegante, noites curtas, árvores de melhoria e recomeço com bônus que fica."
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Lighthold: Keep the light Demo",
+          "url": "https://store.steampowered.com/app/5436830/",
+          "data": "2026-12-24",
+          "diz": "Demo na loja desde 30 de outubro de 2026, com as 15 primeiras noites. Tem 4 avaliações, todas positivas."
+        }
+      ]
+    },
+    {
+      "nome": "Dread of the Deep",
+      "appid": 5127070,
+      "desenvolvedora": "Boosted Bytes",
+      "data": "2026-12-03",
+      "situacao": "lançado",
+      "demo": true,
+      "preco": "R$ 21,49",
+      "avaliacoes": 2,
+      "pct_positivas": 100,
+      "pitch": "Gire o facho para apontar as armas do farol, escolha que lado defender e compre melhorias entre as ondas.",
+      "visual": "3D gótico visto de cima, mar escuro",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127070/063c28b8f19105d1dc7918e0400483d4a5b755a9/header.jpg?t=1796323583",
+      "faz_bem": "Escolher que lado fica no escuro já é a tensão. Tem mais de 80 armas, 13 faróis e mais de 200 talentos.",
+      "deixa_aberto": "É tiro contra multidão, com uma montanha de itens para estudar. Três semanas depois de sair tinha 2 avaliações. O texto não fala em barco.",
+      "perto": "Facho que se gira sem parar, no escuro. É tiro, não resgate.",
+      "sobreposicao": 7,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Dread of the Deep",
+          "url": "https://store.steampowered.com/app/5127070/",
+          "data": "2026-12-24",
+          "diz": "Gire o facho para apontar as armas e escolha que lado defender. Loja entre as ondas. Lançado em 3 de dezembro de 2026; 2 avaliações, as duas positivas."
+        }
+      ]
+    },
+    {
+      "nome": "Fogfire: Lighthouse Keeper",
+      "desenvolvedora": "Matthew Munro",
+      "data": "2026-12-06",
+      "situacao": "lançado",
+      "preco": "Grátis",
+      "avaliacoes": 0,
+      "pitch": "No celular: gire o facho, leve navios pelas pedras e queime monstros, em 30 noites e três costas.",
+      "visual": "Noite com neblina, papagaio-do-mar como guia",
+      "faz_bem": "Tem o pacote inteiro em sessões curtas: facho mais largo, chama mais quente, chefe no fim de cada costa e noite sem fim.",
+      "deixa_aberto": "É do iPhone, grátis com compras dentro, e não tinha nenhuma nota no Brasil nem nos EUA em 24 de dezembro. Não achamos na Steam.",
+      "perto": "Mesmo gesto, melhorias e monstros. É de celular, com o dedo, e grátis.",
+      "sobreposicao": 7,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "App Store",
+          "titulo": "Fogfire: Lighthouse Keeper",
+          "url": "https://apps.apple.com/br/app/fogfire-lighthouse-keeper/id6842811186",
+          "data": "2026-12-24",
+          "diz": "Gire o facho para guiar navios pelas pedras e queimar monstros. Três costas, 30 noites, um chefe por costa, oficina de melhorias e modo sem fim."
+        }
+      ]
+    },
+    {
+      "nome": "Beacon: Faroleiro",
+      "desenvolvedora": "Christian Effner",
+      "data": "2026-12-06",
+      "situacao": "lançado",
+      "preco": "Grátis para começar",
+      "avaliacoes": 0,
+      "pitch": "No celular: arraste o facho, segure a luz até o navio virar para casa e gaste moedas em melhorias.",
+      "visual": "Navios pintados à mão, acesos só pelo facho",
+      "faz_bem": "Noite de menos de um minuto, quase 100 melhorias e fim em cerca de quatro horas. Sabe a hora de acabar.",
+      "deixa_aberto": "É calmo: o perigo é o recife, a neblina e a tempestade. O texto da loja não fala em nada que venha atrás da luz.",
+      "perto": "Incremental curto, mesmo gesto, navio aceso só pelo facho. É calmo e de celular.",
+      "sobreposicao": 7,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "App Store",
+          "titulo": "Beacon: Faroleiro",
+          "url": "https://apps.apple.com/br/app/beacon-faroleiro/id6835458340",
+          "data": "2026-12-24",
+          "diz": "Jogo incremental curto e tranquilo. Mantenha o facho sobre cada navio até ele virar para casa. Navios pintados à mão, iluminados só pelo facho. A primeira vila é grátis; uma compra libera o resto."
+        }
+      ]
+    },
+    {
+      "nome": "Brightwatch Bay",
+      "desenvolvedora": "Thoughtless Labs",
+      "situacao": "lançado",
+      "demo": true,
+      "preco": "US$ 4,99",
+      "pitch": "Mire o facho com o mouse, segure a luz no navio assustado e toque a buzina antes do recife.",
+      "visual": "Pixel art colorida, pelas etiquetas da página",
+      "faz_bem": "Recifes que mudam de lugar, barcos-isca num festival de lanternas, dez marés e depois sem fim. A demo de três marés roda no navegador.",
+      "deixa_aberto": "A página não fala em barco que ganha cor na luz, em perigo que segue o facho nem em gastar que escurece o mar.",
+      "perto": "Já faz: segurar a luz no navio, recife que muda, melhorias; já à venda. Sobra: cor que só nasce na luz.",
+      "sobreposicao": 8,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "itch.io",
+          "titulo": "Brightwatch Bay, de Thoughtless Labs",
+          "url": "https://thoughtlesslabs.itch.io/brightwatch-bay",
+          "data": "2026-12-24",
+          "diz": "Dez marés de campanha e vigília sem fim; recifes que mudam e iscas de um festival de lanternas. US$ 4,99 para Windows, macOS e Linux, com demo grátis de três marés."
+        }
+      ]
+    },
+    {
+      "nome": "Beacon Shore: A Desktop Lighthouse",
+      "appid": 5773390,
+      "desenvolvedora": "CascadingBit Studio",
+      "data": "2027",
+      "situacao": "em breve",
+      "demo": false,
+      "avaliacoes": 0,
+      "pitch": "Um farol mora no pé da tela: arraste o facho até o navio, ou deixe que ele trabalhe sozinho.",
+      "visual": "Pixel art aconchegante em uma faixa da tela",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773390/6832d3aa8c612a3a37dc883c2c8f3d2cebe37cbd/header.jpg?t=1798113735",
+      "faz_bem": "O navio brilha dourado quando recebeu luz bastante, e a resposta se lê num relance. Espelhos e braseiros mudam o facho.",
+      "deixa_aberto": "Nada de ruim acontece, de propósito: sem vida, sem inimigo, sem pressa. Quem quer tensão fica de fora.",
+      "perto": "Mesmo facho e mesmos navios, mas é companhia de trabalho, sem risco nenhum.",
+      "sobreposicao": 6,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Beacon Shore: A Desktop Lighthouse",
+          "url": "https://store.steampowered.com/app/5773390/",
+          "data": "2026-12-24",
+          "diz": "Mantenha os navios na luz até brilharem em ouro. Dá para arrastar o facho ou deixar sozinho. Sem vidas e sem inimigos. Primeiro trimestre de 2027."
+        }
+      ]
+    },
+    {
+      "nome": "Mars Future",
+      "appid": 3721580,
+      "desenvolvedora": "STM GAMES",
+      "situacao": "em breve",
+      "demo": false,
+      "avaliacoes": 0,
+      "pitch": "Faroleiro traça a rota de cada navio até o cais da sua cor, e as rotas nunca podem se cruzar.",
+      "visual": "Mínimo, mar noturno com linhas; na capa, Letters of the Tide",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3721580/61af1bfb126c278a9d95418975099798109084de/header.jpg?t=1796634436",
+      "faz_bem": "Faz o facho revelar: na neblina, a pedra só aparece quando a luz passa. Gastar pouca luz vale estrela.",
+      "deixa_aberto": "É quebra-cabeça calmo: primeiro a linha, depois o barco anda. Falta corrigir o rumo com o barco já no perigo.",
+      "perto": "Noite, farol, pedras e navios, como o nosso. É linha, sem ameaça viva.",
+      "sobreposicao": 6,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Mars Future",
+          "url": "https://store.steampowered.com/app/3721580/",
+          "data": "2026-12-24",
+          "diz": "Apesar do nome, é um quebra-cabeça de faroleiro: trace rotas que não se cruzam. A neblina esconde as pedras até o facho passar; depois vêm gelo à deriva e corrente."
+        }
+      ]
+    },
+    {
+      "nome": "Static Dread: The Lighthouse",
+      "appid": 3298940,
+      "desenvolvedora": "Solarsuit.Games",
+      "data": "2025-08-06",
+      "situacao": "lançado",
+      "demo": true,
+      "preco": "R$ 25,95",
+      "avaliacoes": 1479,
+      "pct_positivas": 90,
+      "pitch": "Faroleiro de plantão atende navios pelo rádio, confere documentos e os manda ao porto, com algo impossível rondando.",
+      "visual": "3D torto à moda do primeiro PlayStation, sombrio",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3298940/392544f82e0fe693148652c8e1e362e880a6fb18/header.jpg?t=1795529063",
+      "faz_bem": "Vende em uma linha: Lovecraft encontra Papers, Please. Procurar a frequência no chiado já é jogo.",
+      "deixa_aberto": "A crítica aponta falta de relógio e de urgência, e mensagens que se repetem cedo. O navio é guiado pelo rádio.",
+      "perto": "Mesmo ofício e mesmo clima. A mão fica no rádio e no papel.",
+      "sobreposicao": 6,
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Static Dread: The Lighthouse",
+          "url": "https://store.steampowered.com/app/3298940/",
+          "data": "2026-12-24",
+          "diz": "Guie navios em segurança até o porto usando seu rádio. 1.479 avaliações no resumo da loja, 90% positivas, todos os idiomas."
+        },
+        {
+          "quem": "CGMagazine",
+          "titulo": "Static Dread: The Lighthouse (PC) Review",
+          "url": "https://www.cgmagonline.com/review/static-dread-the-lighthouse-pc/",
+          "data": "2025-08-07",
+          "diz": "Nota 7 de 10. Aparência inspirada no primeiro PlayStation. Falta relógio e urgência; as mensagens de rádio se repetem cedo."
+        }
+      ]
+    },
+    {
+      "nome": "Lux Signum",
+      "appid": 5585600,
+      "desenvolvedora": "saBOR Gamedev",
+      "situacao": "em breve",
+      "demo": false,
+      "avaliacoes": 0,
+      "pitch": "Último farol numa ilha: o facho revela criaturas para as torres, cartas mudam a partida, e as defesas caem.",
+      "visual": "Pixel art em grade inclinada, tela de vigilância",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5585600/a6773ec94b7742cd47f3c5347fcd60f02fe93687/header.jpg?t=1798120250",
+      "faz_bem": "A luz tem função de guerra: ela mostra o inimigo, e só então as torres acertam.",
+      "deixa_aberto": "São 13 máquinas, 11 fusões e cartas para aprender antes de a luz importar. O texto da loja não fala em navio.",
+      "perto": "Facho que se mira, mar que ataca. O centro são torres e cartas.",
+      "sobreposicao": 5,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Lux Signum",
+          "url": "https://store.steampowered.com/app/5585600/",
+          "data": "2026-12-24",
+          "diz": "À noite o facho varre a ilha e expõe os inimigos às armas, então mire bem. São 13 máquinas em grade isométrica e 11 híbridos."
+        }
+      ]
+    },
+    {
+      "nome": "The last keeper",
+      "appid": 3005700,
+      "desenvolvedora": "AstraInteractiveGames",
+      "data": "2026-11-10",
+      "situacao": "lançado",
+      "demo": true,
+      "preco": "R$ 37,49",
+      "avaliacoes": 19,
+      "pct_positivas": 78,
+      "pitch": "O último faroleiro da ilha faz limpeza, conserta, atende o rádio e traça no mapa a rota dos navios até o porto.",
+      "visual": "Primeira pessoa, ilha escura e máquina velha",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3005700/0805267b7b21ddb4ea3ff2ae6a5e706204a62177/header.jpg?t=1796241067",
+      "faz_bem": "Junta o ofício inteiro: lâmpada, buzina, rádio e mapa, e nem todo pedido de socorro vem de gente.",
+      "deixa_aberto": "Seis semanas depois de sair tinha 19 avaliações. O navio se salva no mapa, longe da janela: falta ver o barco obedecer.",
+      "perto": "Guia navio pela rota no mapa. É terror de andar e consertar.",
+      "sobreposicao": 5,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "The last keeper",
+          "url": "https://store.steampowered.com/app/3005700/",
+          "data": "2026-12-24",
+          "diz": "Use o mapa para traçar rotas, marcar perigo e levar navios ao porto. Lançado em 10 de novembro de 2026; 19 avaliações, 78% positivas."
+        }
+      ]
+    },
+    {
+      "nome": "Leeway: Lightkeeper",
+      "appid": 5518310,
+      "desenvolvedora": "Vormela Interactive, Tuz Limon",
+      "data": "2027",
+      "situacao": "em breve",
+      "demo": false,
+      "avaliacoes": 0,
+      "pitch": "Vigia de estreito confere documentos, bandeira e registro de cada navio e decide, pelo rádio, quem passa.",
+      "visual": "Guarita 3D apertada, papel, radar e chuva",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518310/cf2d1b73c2103e8d7f5d4f1336cf95a209393238/header.jpg?t=1793930418",
+      "faz_bem": "Faz da papelada o jogo: fax que emperra, caneta vermelha, motivo da recusa escrito um por um. Com chuva, os instrumentos mentem.",
+      "deixa_aberto": "O navio para e espera a vez: não há pressa nem mira. A luz serve só para achar navio na neblina.",
+      "perto": "Faroleiro que decide destino de navio. Fica na mesa, não na lâmpada.",
+      "sobreposicao": 4,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Leeway: Lightkeeper",
+          "url": "https://store.steampowered.com/app/5518310/",
+          "data": "2026-12-24",
+          "diz": "Navios param diante da janela e pedem passagem. À noite, você acende o holofote para achar navios na neblina. Primeiro trimestre de 2027."
+        },
+        {
+          "quem": "Steam",
+          "titulo": "Leeway: Lightkeeper Demo",
+          "url": "https://store.steampowered.com/app/5778810/",
+          "data": "2026-12-24",
+          "diz": "Demo no catálogo da Steam com data de março de 2027; o endereço abre a página do jogo."
+        }
+      ]
+    },
+    {
+      "nome": "Fathom's End",
+      "appid": 4154940,
+      "desenvolvedora": "Lonely Anchor",
+      "data": "2026-04-16",
+      "situacao": "acesso antecipado",
+      "demo": true,
+      "preco": "R$ 50,49",
+      "avaliacoes": 23,
+      "pct_positivas": 95,
+      "pitch": "Simulador de faroleiro numa torre no Atlântico: lâmpada, embreagem, gerador, buzina e radar falham enquanto você vigia.",
+      "visual": "Primeira pessoa realista, torre dos anos 80",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4154940/2a7e20bd2409a1b45aa0e5e4ad2470a2d8cb92d7/header.jpg?t=1797536096",
+      "faz_bem": "Mais de uma dúzia de sistemas que falham sem avisar. Dá peso real a manter a luz girando.",
+      "deixa_aberto": "É lento de propósito, com longas esperas. Quem joga cuida do mecanismo que gira a luz; os navios são só vozes no rádio.",
+      "perto": "Mesmo ofício, em simulador lento. O facho gira por máquina.",
+      "sobreposicao": 4,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Fathom's End",
+          "url": "https://store.steampowered.com/app/4154940/",
+          "data": "2026-12-24",
+          "diz": "Mais de uma dúzia de sistemas para aprender e vigiar. O trabalho é lento. Acesso antecipado desde 16 de abril de 2026; 23 avaliações, 95% positivas."
+        }
+      ]
+    },
+    {
+      "nome": "Port Authority",
+      "appid": 3672760,
+      "desenvolvedora": "NFold Games",
+      "data": "2026-05-14",
+      "situacao": "lançado",
+      "demo": true,
+      "preco": "R$ 23,49",
+      "avaliacoes": 39,
+      "pct_positivas": 97,
+      "pitch": "Desenhe a rota de cada navio até a doca da mesma cor e evite batidas enquanto o porto enche.",
+      "visual": "3D abstrato, mínimo e colorido",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3672760/99e4ef557906ff56afe959b690684257dff826e1/header.jpg?t=1786981603",
+      "faz_bem": "Prova o tráfego que acumula no mar: 22 portos, barco ágil no meio de cargueiro pesado, ranking e modo sem fim.",
+      "deixa_aberto": "O navio obedece à linha, e a única ameaça é a batida. Em sete meses juntou 39 avaliações, embora 97% positivas.",
+      "perto": "Guia muitos barcos ao mesmo tempo, com linha em vez de luz.",
+      "sobreposicao": 4,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Port Authority",
+          "url": "https://store.steampowered.com/app/3672760/",
+          "data": "2026-12-24",
+          "diz": "Desenhe rotas até docas da mesma cor em 22 portos. Visual mínimo e abstrato. Lançado em 14 de maio de 2026; 39 avaliações, 97% positivas."
+        }
+      ]
+    },
+    {
+      "nome": "Harbor Rush",
+      "appid": 5670340,
+      "desenvolvedora": "Pinch Games",
+      "data": "2027-01-14",
+      "situacao": "em breve",
+      "demo": false,
+      "avaliacoes": 0,
+      "pitch": "Trace com o mouse a rota de cargueiros, pesqueiros e iates até o cais, pausando quando o porto aperta.",
+      "visual": "Portos reais que viram planta náutica ao pausar",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670340/72e495c32591c028c190e058f159de824c747c90/header.jpg?t=1796722016",
+      "faz_bem": "O tempo desacelera enquanto você desenha a rota. Boias e rebocadores automáticos deixam crescer até mais de 20 navios.",
+      "deixa_aberto": "O alvo é fluxo sem batida e cidade crescendo. No texto da loja, neblina e entardecer são só cenário.",
+      "perto": "Guia barco só com o mouse. É logística, sem luz e sem medo.",
+      "sobreposicao": 4,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Harbor Rush",
+          "url": "https://store.steampowered.com/app/5670340/",
+          "data": "2026-12-24",
+          "diz": "Desenhe rotas com o mouse em 11 portos reais; o tempo desacelera enquanto você traça. Sai em 14 de janeiro de 2027."
+        }
+      ]
+    },
+    {
+      "nome": "Lighthaven & Tides",
+      "appid": 5716540,
+      "desenvolvedora": "Zyndrosoft Interactive",
+      "situacao": "em breve",
+      "demo": false,
+      "avaliacoes": 0,
+      "pitch": "Vida calma de faroleiro: acenda a lâmpada ao entardecer, guie navios na neblina, plante, pesque e navegue até novas ilhas.",
+      "visual": "Ilhas variadas, do fiorde à praia, com aurora",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5716540/08a0c6907cb96de2eb01d7ff6d9d59d2dffa0511/header.jpg?t=1796881759",
+      "faz_bem": "Dá motivo para voltar toda noite: óleo, lente, buzina, resgate e diário. Duas pessoas dividem: uma na lâmpada, outra no barco.",
+      "deixa_aberto": "A luz é só uma das muitas tarefas. O texto da loja não fala em mirar o facho navio por navio.",
+      "perto": "Também guia navio à noite. É rotina aconchegante, sem partida curta.",
+      "sobreposicao": 4,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Lighthaven & Tides",
+          "url": "https://store.steampowered.com/app/5716540/",
+          "data": "2026-12-24",
+          "diz": "Suba a escada, complete o óleo, limpe a lente e acenda a lâmpada; a noite toda passam navios que contam com você. Sozinho ou em dupla."
+        }
+      ]
+    },
+    {
+      "nome": "The Last Lighthouse",
+      "appid": 4270930,
+      "desenvolvedora": "Ticking Clock Games",
+      "data": "2026",
+      "situacao": "em breve",
+      "demo": false,
+      "avaliacoes": 0,
+      "pitch": "Espírito aprendiz voa pelas salas de um farol no espaço, refina recursos e atende navios antes que a Névoa chegue.",
+      "visual": "Estilizado e fofo, farol mágico no espaço",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4270930/966cb9afe37afc0a4a1937a7f03d2c08e3f6694d/header.jpg?t=1782391052",
+      "faz_bem": "Nada é automático: você visita cada sala e faz a máquina andar. A Névoa cobra mais a cada dia.",
+      "deixa_aberto": "O farol é uma fábrica por dentro. O navio chega e pede recurso; o texto da loja não fala em conduzi-lo entre pedras.",
+      "perto": "Farol, navios e escuridão que cresce. O jogo é gerenciar salas.",
+      "sobreposicao": 4,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "The Last Lighthouse",
+          "url": "https://store.steampowered.com/app/4270930/",
+          "data": "2026-12-24",
+          "diz": "Gerenciamento acolhedor e tenso de um farol mágico: refine recursos, alimente o motor e ajude os navios que chegam. A loja ainda promete 2026."
+        }
+      ]
+    },
+    {
+      "nome": "No Light at Sea",
+      "appid": 5290350,
+      "desenvolvedora": "Bluehood Games",
+      "data": "2027",
+      "situacao": "em breve",
+      "demo": false,
+      "avaliacoes": 0,
+      "pitch": "Náufragos reerguem um farol em ruínas na Bretanha: catam destroços, pescam e constroem, sozinhos ou em até quatro.",
+      "visual": "Torre em ruínas cercada de mar e tempestade",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5290350/5f38354a0be446e1e5d1a0e60b1be079c9effdf2/header.jpg?t=1792653502",
+      "faz_bem": "A lâmpada fica no topo: acendê-la é a meta que puxa tudo. À noite a água mata.",
+      "deixa_aberto": "A luz é o fim da obra, não a ferramenta. O texto da loja não fala em guiar o barco dos outros.",
+      "perto": "Farol e tempestade, mas é sobrevivência com construção, até quatro pessoas.",
+      "sobreposicao": 3,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "No Light at Sea",
+          "url": "https://store.steampowered.com/app/5290350/",
+          "data": "2026-12-24",
+          "diz": "Transforme um farol abandonado no seu refúgio, sozinho ou com até 4 pessoas. Restaure andar por andar até a lanterna. Primeiro trimestre de 2027."
+        }
+      ]
+    },
+    {
+      "nome": "Clairvoyage: O Farol",
+      "appid": 4770940,
+      "desenvolvedora": "Volpe Software",
+      "data": "2026-11-04",
+      "situacao": "lançado",
+      "demo": true,
+      "preco": "R$ 33,99",
+      "avaliacoes": 6,
+      "pct_positivas": 100,
+      "pitch": "Você revive os mesmos oito minutos até consertar o farol e evitar que um navio bata nas pedras.",
+      "visual": "Primeira pessoa, lanterna na mão, ilha escura",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770940/f5ab766d9b0c6cfa5611b9a2a81f41465789492e/header_brazilian.jpg?t=1794955253",
+      "faz_bem": "Uma regra e um prazo que qualquer um entende: acender o farol antes que o navio bata.",
+      "deixa_aberto": "Sete semanas depois de sair tinha 6 avaliações. É um navio só, e a ilha não muda de uma volta para outra.",
+      "perto": "Navio, pedras e prazo curto. É quebra-cabeça em primeira pessoa.",
+      "sobreposicao": 3,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Clairvoyage: O Farol",
+          "url": "https://store.steampowered.com/app/4770940/",
+          "data": "2026-12-24",
+          "diz": "Ciclo de 8 minutos para restaurar o farol antes que o navio bata. Feito para uma sentada. Lançado em 4 de novembro de 2026; 6 avaliações, todas positivas."
+        }
+      ]
+    },
+    {
+      "nome": "Pelikeeper: A TD Adventure",
+      "appid": 3657320,
+      "desenvolvedora": "Merge Conflict Studio",
+      "data": "2026-11-12",
+      "situacao": "lançado",
+      "demo": true,
+      "preco": "R$ 39,99",
+      "avaliacoes": 36,
+      "pct_positivas": 94,
+      "pitch": "O último pelicano defende estrelas caídas com torres de bichos e volta ao farol para erguer uma vila.",
+      "visual": "Estilizado e fofo, visto de cima",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3657320/a5ab6ce08bfc09c925d8a6497ddbd270a2049239/header.jpg?t=1794522772",
+      "faz_bem": "Amizade com os bichos deixa as torres mais fortes, e a casa dá descanso entre as defesas.",
+      "deixa_aberto": "O farol é a casa, não a ferramenta. Quem luta são os bichos; a luz é o tema da história.",
+      "perto": "Farol como base entre as defesas. É torre, vila e bicho fofo.",
+      "sobreposicao": 3,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Pelikeeper: A TD Adventure",
+          "url": "https://store.steampowered.com/app/3657320/",
+          "data": "2026-12-24",
+          "diz": "Defesa de torres com bichos e vila em volta do farol. Lançado em 12 de novembro de 2026; 36 avaliações, 94% positivas."
+        }
+      ]
+    },
+    {
+      "nome": "Lightkeeper: Frozen Bay",
+      "appid": 5312950,
+      "desenvolvedora": "Anton Antipov",
+      "data": "2026-11-08",
+      "situacao": "lançado",
+      "demo": true,
+      "preco": "R$ 7,49",
+      "avaliacoes": 0,
+      "pitch": "Faroleiro de ilha gelada mantém lâmpada, fogão e carro funcionando enquanto um wendigo ronda na tempestade.",
+      "visual": "Primeira pessoa, neve, neblina e noite",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5312950/d4467595c2913b7b32d55800892ca66d50803111/header.jpg?t=1794166867",
+      "faz_bem": "A tempestade apaga a lâmpada, e reacender obriga a sair no escuro. É uma das nossas ameaças, já em jogo.",
+      "deixa_aberto": "Seis semanas depois de sair não tinha avaliação nenhuma. A luz protege só o faroleiro; o único navio é o do resgate.",
+      "perto": "A tempestade também apaga a lâmpada. É sobrevivência a pé, com monstro.",
+      "sobreposicao": 3,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Lightkeeper: Frozen Bay",
+          "url": "https://store.steampowered.com/app/5312950/",
+          "data": "2026-12-24",
+          "diz": "A tempestade apaga a lâmpada, e subir para acendê-la é andar no escuro. O objetivo é chamar o navio e viver até ele chegar. Zero avaliações."
+        }
+      ]
+    },
+    {
+      "nome": "Keeper",
+      "appid": 3043580,
+      "desenvolvedora": "Double Fine Productions",
+      "data": "2025-10-17",
+      "situacao": "lançado",
+      "demo": false,
+      "preco": "R$ 67,99",
+      "avaliacoes": 1134,
+      "pct_positivas": 91,
+      "pitch": "O farol é o personagem: acorda e atravessa uma ilha estranha ao lado de uma ave marinha, sem palavras.",
+      "visual": "Ilha surreal e psicodélica, em terceira pessoa",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3043580/f6ddce24d27462ff55f6343c616d12fe71a996f5/header.jpg?t=1797962053",
+      "faz_bem": "Dá vida ao farol e conta tudo sem texto. Juntou 1.134 avaliações, 91% positivas.",
+      "deixa_aberto": "É passeio linear com quebra-cabeça. Falta pressa e partida curta para repetir.",
+      "perto": "Farol como personagem principal. É aventura linear, não jogo de partida.",
+      "sobreposicao": 2,
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "Keeper",
+          "url": "https://store.steampowered.com/app/3043580/",
+          "data": "2026-12-24",
+          "diz": "Um farol esquecido desperta e parte com uma ave marinha, em história sem palavras. Lançado em 17 de outubro de 2025; 1.134 avaliações, 91% positivas."
+        }
+      ]
+    },
+    {
+      "nome": "The Lightkeeper",
+      "appid": 3612850,
+      "desenvolvedora": "Darkphobia Games",
+      "data": "2025-09-07",
+      "situacao": "lançado",
+      "demo": false,
+      "preco": "R$ 26,49",
+      "avaliacoes": 1174,
+      "pct_positivas": 81,
+      "pitch": "Veterano de guerra vira faroleiro em 1925, faz tarefas numa ilha isolada e perde a noção do que é real.",
+      "visual": "Primeira pessoa quase fotográfica, toda em cinza",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3612850/7a1732587635cfa08d3b18ccd70dc665588a2cc1/header.jpg?t=1787131642",
+      "faz_bem": "Cerca de duas horas, clima forte e história fechada. Passou de mil avaliações.",
+      "deixa_aberto": "A crítica acha as tarefas banais e sente falta de desafio. O farol é cenário da história, não instrumento.",
+      "perto": "Mesmo personagem, outra coisa: história de terror para andar e ler.",
+      "sobreposicao": 2,
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "Steam",
+          "titulo": "The Lightkeeper",
+          "url": "https://store.steampowered.com/app/3612850/",
+          "data": "2026-12-24",
+          "diz": "Terror psicológico em 1925, com três escolhas no fim. Lançado em 7 de setembro de 2025; 1.174 avaliações, 81% positivas."
+        },
+        {
+          "quem": "Adventure Game Hotspot",
+          "titulo": "The Lightkeeper review",
+          "url": "https://adventuregamehotspot.com/review/6193/the-lightkeeper",
+          "data": "2026-04-13",
+          "diz": "Nota 80%. Cerca de duas horas. Visual quase fotográfico, em cinzas. Tarefas banais e exploração leve, com pouco desafio."
+        }
+      ]
+    }
+  ],
+  "mapa": {
+    "eixo_x": ["olha e decide", "mira sem parar"],
+    "eixo_y": ["acolhe", "apavora"],
+    "pontos": [
+      { "nome": "Brennan's Light", "x": 0.45, "y": 0.6 },
+      { "nome": "Lighthouse's Vigil", "x": 0.85, "y": 0.12 },
+      { "nome": "EPIBDA", "x": 0.6, "y": 0.9 },
+      { "nome": "Fener-G", "x": 0.98, "y": 0.45 },
+      { "nome": "Dread of the Deep", "x": 0.72, "y": 0.55 },
+      { "nome": "Mars Future", "x": -0.1, "y": -0.5 },
+      { "nome": "Last Light Maintenance", "x": 0.15, "y": 0.85 },
+      { "nome": "Lighthold: Keep the light", "x": 0.68, "y": -0.5 },
+      { "nome": "Fogfire: Lighthouse Keeper", "x": 0.8, "y": -0.1 },
+      { "nome": "Beacon Shore: A Desktop Lighthouse", "x": -0.8, "y": -0.95 },
+      { "nome": "Beacon: Faroleiro", "x": 0.58, "y": -0.3 },
+      { "nome": "Static Dread: The Lighthouse", "x": -0.48, "y": 0.68 },
+      { "nome": "Lux Signum", "x": 0.25, "y": 0.38 },
+      { "nome": "The last keeper", "x": -0.3, "y": 0.92 },
+      { "nome": "Leeway: Lightkeeper", "x": -0.7, "y": 0.35 },
+      { "nome": "Fathom's End", "x": -0.42, "y": 0.1 },
+      { "nome": "Port Authority", "x": 0.5, "y": -0.68 },
+      { "nome": "Harbor Rush", "x": 0.35, "y": -0.8 },
+      { "nome": "Lighthaven & Tides", "x": -0.5, "y": -0.7 },
+      { "nome": "The Last Lighthouse", "x": 0.2, "y": -0.28 },
+      { "nome": "No Light at Sea", "x": -0.1, "y": 0.2 },
+      { "nome": "Clairvoyage: O Farol", "x": -0.25, "y": 0.52 },
+      { "nome": "Pelikeeper: A TD Adventure", "x": 0.05, "y": -0.88 },
+      { "nome": "Lightkeeper: Frozen Bay", "x": -0.1, "y": 0.72 },
+      { "nome": "Keeper", "x": -0.65, "y": -0.08 },
+      { "nome": "The Lightkeeper", "x": -0.88, "y": 0.82 }
+    ],
+    "nosso": { "x": 0.9, "y": 0.3 },
+    "leitura": "Os eixos são os da ideia e separam bem os 26. O alto à esquerda é terror em primeira pessoa; embaixo à direita, defesa e tráfego fofos. No nosso canto já estão Fener-G, Dread of the Deep, Lighthouse's Vigil e Brennan's Light; acima deles, EPIBDA. Posições nossas, pelo texto da loja e pelas etiquetas, sem jogar.",
+    "vazio": "Não está vazio: Fener-G e Dread of the Deep já vendem o facho ali, com 0 e 2 avaliações. Na Steam, nenhum à venda salva barco com a luz; é oportunidade, mas sem prova."
+  },
+  "nomes": [
+    {
+      "titulo": "Faroleiro",
+      "em_ingles": "Lightkeeper",
+      "livre": false,
+      "conflito": "Na Steam, ninguém em 24/12. Mas há O Faroleiro no itch.io e Beacon: Faroleiro na App Store. Em inglês, Lightkeeper aparece em seis jogos da Steam."
+    },
+    {
+      "titulo": "Farol de Lata",
+      "em_ingles": "Tin Lighthouse",
+      "livre": true,
+      "conflito": "Nada com esse nome na Steam, na App Store, no Google Play e no itch.io em 24/12, nem em português nem em inglês."
+    },
+    {
+      "titulo": "Quem Segue a Luz",
+      "em_ingles": "What Follows the Light",
+      "livre": true,
+      "conflito": "Nada igual nas quatro lojas em 24/12. Em inglês lembra WILL: Follow The Light, lançado na Steam em maio de 2026."
+    },
+    {
+      "titulo": "Mar de Lata",
+      "em_ingles": "Tin Sea",
+      "livre": true,
+      "conflito": "Nada igual nas quatro lojas em 24/12. O nome não fala de farol nem de luz."
+    },
+    {
+      "titulo": "Pavio Curto",
+      "em_ingles": "Short Wick",
+      "livre": false,
+      "conflito": "Livre na Steam em 24/12. No itch.io há Pavio Curto: Short Fuse, e no Google Play, Pavio Curto: Acenda o Mundo."
+    },
+    {
+      "titulo": "Mantenha Aceso",
+      "em_ingles": "Keep It Lit",
+      "livre": false,
+      "conflito": "Em português, livre nas quatro lojas em 24/12. Em inglês, Keep It Lit já está na Steam e em vários jogos do itch.io."
+    }
+  ],
+  "lacuna": "Apontar o facho já tem dono e já está à venda. A luz que chama o perigo também não é inédita: Brennan's Light anuncia luzes falsas. Dos 27 textos lidos, nenhum fala em barco de lata nem em mar que escurece quando se gasta. Pedra que muda de lugar, sim: Brightwatch Bay, à venda no itch.io por US$ 4,99.",
+  "lacunas": [
+    "Não jogamos nenhum nem abrimos capturas: aparência e posição no mapa saíram do texto da loja, das etiquetas e da crítica.",
+    "Fora da lista por repetirem outros: Lamplight Bay, parecido com Beacon Shore, e Letters of the tide, da mesma desenvolvedora de Mars Future.",
+    "A primeira leitura da busca por lighthouse deixou EPIBDA de fora. Repetimos com mais dez palavras; ainda pode faltar algum.",
+    "Listas de desejos de Brennan's Light, EPIBDA e Lighthouse's Vigil: a Steam não mostra, então não sabemos quem chega forte.",
+    "Brennan's Light promete demo para o fim de janeiro sem dizer o ano; entendemos 2027, porque o teste abriu em outubro de 2026.",
+    "Achamos 35 jogos de iPhone com farol, facho e navio no texto, 30 desde outubro. Não abrimos todos, nem contamos no Google Play.",
+    "DREDGE (2023), Dome Keeper (2022) e os dois Lighthouse Keeper (2020 e 2022) saíram antes da janela de três anos e ficaram de fora.",
+    "Nomes: conferimos lojas e busca na internet, não marca registrada nem domínio."
+  ]
+}

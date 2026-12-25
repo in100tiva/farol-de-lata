@@ -1,0 +1,126 @@
+{
+  "exemplo": "Dados inventados para mostrar o formato. Nenhum jogo, site ou número daqui é real.",
+  "lido_em": "2026-12-20",
+  "jogos": [
+    {
+      "nome": "Dois no Volante", "appid": 9000012, "desenvolvedora": "Oficina Fictícia", "data": "2025-06-05", "situacao": "lançado", "preco": "R$ 27,90", "avaliacoes": 980, "pct_positivas": 61,
+      "pitch": "Uma pessoa dirige, a outra lê o mapa, pela internet.", "visual": "Desenho animado liso, carro de brinquedo", "imagem": null,
+      "faz_bem": "A briga entre quem lê e quem dirige aparece no primeiro minuto.", "deixa_aberto": "Quem não tem dupla não joga.",
+      "perto": "Também tem mapa lido em voz alta. Exige dupla e volante.", "sobreposicao": 8, "confianca": "alta",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Dois no Volante", "url": "https://loja-inventada.invalid/app/9000012", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Nota Um", "appid": 9000018, "desenvolvedora": "Pista Imaginária", "data": "2027-03-11", "situacao": "em breve", "demo": true, "avaliacoes": 0,
+      "pitch": "Rali de verdade, com copiloto que você treina.", "visual": "Realista, terra e barro", "imagem": null,
+      "faz_bem": "Física cuidada e notas de rali corretas.", "deixa_aberto": "A graça. O copiloto é só uma voz.",
+      "perto": "Tem nota de rali na capa. O volante continua com o jogador.", "sobreposicao": 7, "confianca": "media",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Nota Um", "url": "https://loja-inventada.invalid/app/9000018", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Bússola Humana", "appid": 9000019, "desenvolvedora": "Três Pessoas Inventadas", "data": "2027-02-18", "situacao": "em breve", "demo": true, "avaliacoes": 0,
+      "pitch": "Você é a voz do aparelho que diz o caminho, e o motorista está com raiva.", "visual": "Cidade em recorte de papel", "imagem": null,
+      "faz_bem": "A piada do aparelho cabe em uma frase.", "deixa_aberto": "Cidade lenta, sem perigo nem oficina.",
+      "perto": "A mesma ideia de mandar sem dirigir, no trânsito da cidade.", "sobreposicao": 8, "confianca": "media",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Bússola Humana", "url": "https://loja-inventada.invalid/app/9000019", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Torre Muda", "appid": 9000001, "desenvolvedora": "Dupla Fantasma", "data": "2025-04-24", "situacao": "lançado", "preco": "R$ 32,90", "avaliacoes": 8412, "pct_positivas": 94,
+      "pitch": "Pouse aviões só com a voz do rádio.", "visual": "Radar verde, sala escura", "imagem": null,
+      "faz_bem": "Ordem curta e resposta repetida: dá para ouvir o erro.", "deixa_aberto": "O avião nunca aparece. Falta ver o estrago.",
+      "perto": "É o acerto da prateleira. Não se vê o avião nem o estrago.", "sobreposicao": 6, "confianca": "alta",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Torre Muda", "url": "https://loja-inventada.invalid/app/9000001", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Alô, Base", "appid": 9000002, "desenvolvedora": "Trio Inventado", "data": "2025-10-09", "situacao": "lançado", "preco": "R$ 27,90", "avaliacoes": 5120, "pct_positivas": 91,
+      "pitch": "Obedeça às ordens mais idiotas do rádio.", "visual": "Trincheira de brinquedo", "imagem": null,
+      "faz_bem": "Desastre em poucos segundos, feito para vídeo.", "deixa_aberto": "Quem joga obedece. Mandar ainda é lugar vago.",
+      "perto": "A mesma obediência, vista do outro lado do rádio.", "sobreposicao": 6, "confianca": "alta",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Alô, Base", "url": "https://loja-inventada.invalid/app/9000002", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Curva Cega", "appid": 9000010, "desenvolvedora": "Estúdio Nenhum", "data": "2025-02-06", "situacao": "lançado", "preco": "R$ 39,90", "avaliacoes": 3310, "pct_positivas": 85,
+      "pitch": "Rali à noite, com neblina e sem mapa.", "visual": "Realista escuro", "imagem": null,
+      "faz_bem": "O clima troca a pista inteira.", "deixa_aberto": "Quem não sabe dirigir desiste cedo.", "sobreposicao": 5, "confianca": "media",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Curva Cega", "url": "https://loja-inventada.invalid/app/9000010", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Rali Total", "appid": 9000016, "desenvolvedora": "Grande Casa Fictícia", "data": "2024-11-07", "situacao": "lançado", "preco": "R$ 249,90", "avaliacoes": 22400, "pct_positivas": 79,
+      "pitch": "O campeonato inteiro, com carros de marca.", "visual": "Realista, brilho de televisão", "imagem": null,
+      "faz_bem": "Tudo que o fã de rali espera.", "deixa_aberto": "Preço, tamanho e seriedade.", "sobreposicao": 3, "confianca": "alta",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Rali Total", "url": "https://loja-inventada.invalid/app/9000016", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Poeira 98", "appid": 9000017, "desenvolvedora": "Garagem de Mentira", "data": "2026-03-26", "situacao": "lançado", "preco": "R$ 24,90", "avaliacoes": 640, "pct_positivas": 74,
+      "pitch": "Rali com cara de videogame antigo.", "visual": "Polígono grande, cor chapada", "imagem": null,
+      "faz_bem": "Carga rápida e pista curta.", "deixa_aberto": "É mais um jogo de volante.", "sobreposicao": 4, "confianca": "media",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Poeira 98", "url": "https://loja-inventada.invalid/app/9000017", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Volta Rápida", "appid": 9000021, "desenvolvedora": "Pista Imaginária", "data": "2025-08-28", "situacao": "lançado", "preco": "R$ 29,90", "avaliacoes": 410, "pct_positivas": 70,
+      "pitch": "Corrida de arcade em circuitos de cidade.", "visual": "Neon e reflexo", "imagem": null,
+      "faz_bem": "Sensação de velocidade.", "deixa_aberto": "Não se distingue de outros vinte.", "sobreposicao": 1, "confianca": "alta",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Volta Rápida", "url": "https://loja-inventada.invalid/app/9000021", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Táxi do Fim do Mundo", "appid": 9000020, "desenvolvedora": "Quatro Rodas Tortas", "data": "2025-05-15", "situacao": "lançado", "preco": "R$ 34,90", "avaliacoes": 4300, "pct_positivas": 90,
+      "pitch": "Leve passageiros impossíveis por uma cidade que cai.", "visual": "Massinha e papelão", "imagem": null,
+      "faz_bem": "Passageiro com história em toda corrida.", "deixa_aberto": "O passageiro fala, mas não muda o caminho.", "sobreposicao": 4, "confianca": "media",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Táxi do Fim do Mundo", "url": "https://loja-inventada.invalid/app/9000020", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Caronas", "appid": 9000022, "desenvolvedora": "Estúdio Nenhum", "data": "2026-09-03", "situacao": "acesso antecipado", "preco": "R$ 22,90", "avaliacoes": 1210, "pct_positivas": 88,
+      "pitch": "Converse com quem dirige até chegar vivo.", "visual": "Interior de carro pintado à mão", "imagem": null,
+      "faz_bem": "A cabine é o cenário inteiro.", "deixa_aberto": "É conversa com escolha, sem pressa.", "sobreposicao": 5, "confianca": "media",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Caronas", "url": "https://loja-inventada.invalid/app/9000022", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Caminhão da Madrugada", "appid": 9000009, "desenvolvedora": "Carga Pesada Fictícia", "data": "2024-10-17", "situacao": "lançado", "preco": "R$ 59,90", "avaliacoes": 7215, "pct_positivas": 87,
+      "pitch": "Entregue carga à noite, sozinho com o rádio.", "visual": "Realista quente", "imagem": null,
+      "faz_bem": "A cabine conta a história.", "deixa_aberto": "Ritmo lento, horas longas.", "sobreposicao": 2, "confianca": "alta",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Caminhão da Madrugada", "url": "https://loja-inventada.invalid/app/9000009", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Copa do Quintal", "appid": 9000011, "desenvolvedora": "Bola Murcha Jogos", "data": "2025-07-10", "situacao": "lançado", "preco": "R$ 19,90", "avaliacoes": 1890, "pct_positivas": 86,
+      "pitch": "Corrida de carrinho de rolimã contra o fantasma do vizinho.", "visual": "Madeira, tinta e barranco", "imagem": null,
+      "faz_bem": "Partida curta e revanche na hora.", "deixa_aberto": "Nenhuma conversa, só tempo.", "sobreposicao": 3, "confianca": "media",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Copa do Quintal", "url": "https://loja-inventada.invalid/app/9000011", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Bilhete de Volta", "appid": 9000023, "desenvolvedora": "Trio Inventado", "data": "2027", "situacao": "em breve", "avaliacoes": 0,
+      "pitch": "Oriente um maquinista por cartas atrasadas.", "visual": "Selo e papel antigo", "imagem": null,
+      "faz_bem": "Ordem que chega tarde é uma ideia forte.", "deixa_aberto": "Ritmo de carta, sem reflexo.", "sobreposicao": 4, "confianca": "baixa",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Bilhete de Volta", "url": "https://loja-inventada.invalid/app/9000023", "data": "2026-12-20" }]
+    }
+  ],
+  "mapa": {
+    "eixo_x": ["você dirige", "você orienta"],
+    "eixo_y": ["parece foto", "parece desenho"],
+    "pontos": [
+      { "nome": "Dois no Volante", "x": 0.1, "y": 0.42 },
+      { "nome": "Nota Um", "x": -0.3, "y": -0.72 },
+      { "nome": "Bússola Humana", "x": 0.82, "y": 0.3 },
+      { "nome": "Torre Muda", "x": 0.9, "y": -0.15 },
+      { "nome": "Alô, Base", "x": 0.3, "y": 0.72 },
+      { "nome": "Curva Cega", "x": -0.85, "y": -0.55 },
+      { "nome": "Rali Total", "x": -0.95, "y": -0.92 },
+      { "nome": "Poeira 98", "x": -0.88, "y": 0.35 },
+      { "nome": "Volta Rápida", "x": -0.7, "y": -0.25 },
+      { "nome": "Táxi do Fim do Mundo", "x": -0.55, "y": 0.8 },
+      { "nome": "Caronas", "x": 0.55, "y": -0.42 },
+      { "nome": "Caminhão da Madrugada", "x": -0.6, "y": -0.85 },
+      { "nome": "Copa do Quintal", "x": -0.4, "y": 0.55 }
+    ],
+    "nosso": { "x": 0.85, "y": 0.85 },
+    "leitura": "Quem dirige se amontoa à esquerda. À direita ficam os jogos em que se manda, e quase todos são escuros ou sérios. As posições vêm do texto da loja e de uma captura de cada jogo.",
+    "vazio": "Parece oportunidade: os dois jogos mais perto do canto passaram de cinco mil avaliações, e nenhum deles tem estrada."
+  },
+  "nomes": [
+    { "titulo": "Copiloto", "em_ingles": "Co-Driver", "livre": true, "conflito": "Nenhum jogo com este nome na busca de 20 de dezembro. Há dois aplicativos de mapa." },
+    { "titulo": "Esquerda Quatro", "em_ingles": "Left Four", "livre": false, "conflito": "Em inglês, lembra um jogo famoso de tiro." },
+    { "titulo": "Canta a Curva", "em_ingles": "Call the Corner", "livre": true, "conflito": "Nada na busca. Só faz sentido em português." }
+  ],
+  "lacuna": "Mandar em quem dirige, com pressa, estrago à vista e papel escrito por quem joga. Dos 14 lidos, nenhum junta as três coisas.",
+  "lacunas": [
+    "Bilhete de Volta ainda não mostrou imagem de jogo, por isso ficou fora do mapa."
+  ]
+}

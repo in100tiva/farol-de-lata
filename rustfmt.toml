@@ -1,0 +1,2 @@
+# As linhas são longas de propósito: `cargo fmt` não mexe em nada.
+disable_all_formatting = true

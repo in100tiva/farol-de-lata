@@ -1,0 +1,17 @@
+[package]
+name = "motor"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+forja = { path = "../forja" }
+glam.workspace = true
+bytemuck.workspace = true
+wgpu.workspace = true
+pollster.workspace = true
+png.workspace = true
+rayon.workspace = true
+
+[dev-dependencies]
+winit.workspace = true

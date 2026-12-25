@@ -1,0 +1,121 @@
+{
+  "exemplo": "Dados inventados para mostrar o formato. Nenhum jogo, site ou número daqui é real.",
+  "lido_em": "2026-12-20",
+  "frase": "Painel de lata pintada, a estrada só no facho do farol e um papel rabiscado na frente de tudo.",
+  "principios": [
+    {
+      "titulo": "O papel manda",
+      "regra": "A página de notas é a coisa mais clara e mais perto da câmera, em qualquer clima.",
+      "porque": "O olho vai ao ponto mais claro. Em Carta Náutica 9, o mapa é cinco vezes mais claro que o convés, e ninguém se perde.",
+      "numero": "Contraste de 5 para 1 com o painel; ocupa 22% da tela.",
+      "nao_fazer": "Aviso flutuando por cima do papel.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Revista de Mentira", "titulo": "O mapa que ninguém entende", "url": "https://revista-de-mentira.invalid/mapa", "data": "2025-11-03" }]
+    },
+    {
+      "titulo": "Painel firme, estrada treme",
+      "regra": "O balanço fica do lado de fora do vidro. O que se lê não se mexe.",
+      "porque": "No teste do Museu Inventado, o enjoo caiu pela metade com o painel parado.",
+      "numero": "Até 1,5 grau de balanço na estrada e zero no painel.",
+      "nao_fazer": "Balançar a câmera inteira.",
+      "confianca": "baixa",
+      "fontes": [{ "quem": "Museu Inventado", "titulo": "Enjoo em cabine", "url": "https://museu-inventado.invalid/enjoo", "data": "2024" }]
+    },
+    {
+      "titulo": "Farol recorta a cena",
+      "regra": "De noite, só existe o que o facho mostra. O resto é azul, com vultos.",
+      "porque": "Faroleiro prende por horas com uma lanterna só: a borda da luz vira a pergunta.",
+      "numero": "Facho de 45 m, borda macia de 6 m; fora dele, 8% do brilho.",
+      "nao_fazer": "Preto puro fora do facho.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Faroleiro", "url": "https://loja-inventada.invalid/app/9000014", "data": "2026-12-20" }]
+    },
+    {
+      "titulo": "Lata tem história",
+      "regra": "Toda peça do carro mostra uma batida, um remendo ou a tinta de baixo.",
+      "porque": "Em Mão de Graxa, o remendo feio é a parte que as pessoas fotografam.",
+      "numero": "De 2 a 4 marcas por peça; tinta de baixo em 10% da área.",
+      "nao_fazer": "Carro novo de catálogo.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Mão de Graxa", "url": "https://loja-inventada.invalid/app/9000008", "data": "2026-12-20" }]
+    },
+    {
+      "titulo": "Quatro pilotos, quatro vultos",
+      "regra": "Cada piloto se reconhece em preto, só pelo jeito de sentar.",
+      "porque": "O defeito precisa aparecer antes da primeira nota. Em Meia-Noite no Posto, a pose entrega o freguês.",
+      "numero": "Inclinação do corpo diferente em 12 graus ou mais.",
+      "nao_fazer": "Trocar só a cor do capacete.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Meia-Noite no Posto", "url": "https://loja-inventada.invalid/app/9000005", "data": "2026-12-20" }]
+    },
+    {
+      "titulo": "Sombra tem cor",
+      "regra": "A sombra puxa para o azul de dia e para o verde na serra.",
+      "porque": "Sombra colorida separa os planos sem contorno. É regra velha de cartaz.",
+      "numero": "Croma mínimo de 0,03; nunca abaixo de 9% de brilho.",
+      "nao_fazer": "Escurecer com preto.",
+      "confianca": "alta",
+      "fontes": [{ "quem": "Museu Inventado", "titulo": "Cartazes de rali", "url": "https://museu-inventado.invalid/cartazes", "data": "2023-04" }]
+    }
+  ],
+  "paletas": [
+    { "momento": "Poeira", "luz": "#F6D9A0", "sombra": "#4A4E78", "neblina": "#DDBB8A", "chao": "#B47A45", "destaque": "#F2C230", "clima": "Meio-dia seco. A poeira fica no ar depois do carro.", "confianca": "media", "fontes": [{ "quem": "Museu Inventado", "titulo": "Cartazes de rali", "url": "https://museu-inventado.invalid/cartazes", "data": "2023-04" }] },
+    { "momento": "Serra", "luz": "#E4EBDD", "sombra": "#2F4A46", "neblina": "#B9C9C2", "chao": "#5E6B4A", "destaque": "#E8EDE4", "clima": "Neblina que chega na altura do capô.", "confianca": "media", "fontes": [{ "quem": "Museu Inventado", "titulo": "Cartazes de rali", "url": "https://museu-inventado.invalid/cartazes", "data": "2023-04" }] },
+    { "momento": "Noite", "luz": "#FFE7A6", "sombra": "#141C38", "neblina": "#26335C", "chao": "#3A3B4E", "destaque": "#FFD75A", "clima": "Dois fachos e um céu de lata.", "confianca": "media", "fontes": [{ "quem": "Museu Inventado", "titulo": "Cartazes de rali", "url": "https://museu-inventado.invalid/cartazes", "data": "2023-04" }] },
+    { "momento": "Fim do mundo", "luz": "#BFD0DC", "sombra": "#20303F", "neblina": "#6F8797", "chao": "#4B4540", "destaque": "#E2703A", "clima": "Chuva de lado, e a tinta das notas escorrendo.", "confianca": "baixa", "fontes": [{ "quem": "Museu Inventado", "titulo": "Cartazes de rali", "url": "https://museu-inventado.invalid/cartazes", "data": "2023-04" }] }
+  ],
+  "personagem": {
+    "nome": "Piloto sentado", "altura_cm": 128, "largura_cm": 58, "cabecas": 3.5,
+    "silhueta": "Capacete grande, ombro estreito e duas luvas enormes no volante.",
+    "proporcao": "Cabeça um terço maior que a real e mãos com o dobro do tamanho: é nelas que se lê o defeito.",
+    "confianca": "media",
+    "fontes": [{ "quem": "Revista de Mentira", "titulo": "Bonecos que se leem de longe", "url": "https://revista-de-mentira.invalid/bonecos", "data": "2025-02-20" }]
+  },
+  "objetos": [
+    { "nome": "Página de notas", "vira": "a tela do jogo", "altura_cm": 21, "largura_cm": 15, "detalhe": "Papel de caderno, com espiral em cima. Mancha de café na terceira linha.", "confianca": "alta", "fontes": [{ "quem": "Enciclopédia de Faz de Conta", "titulo": "Folha de caderno", "url": "https://enciclopedia-faz-de-conta.invalid/folha", "data": "2025-01-15" }] },
+    { "nome": "Volante", "vira": "o que você não alcança", "altura_cm": 36, "largura_cm": 36, "detalhe": "Três raios, fita isolante em um deles.", "confianca": "alta", "fontes": [{ "quem": "Enciclopédia de Faz de Conta", "titulo": "Volante", "url": "https://enciclopedia-faz-de-conta.invalid/volante", "data": "2025-01-15" }] },
+    { "nome": "Capacete", "vira": "a cara do piloto", "altura_cm": 27, "largura_cm": 25, "confianca": "alta", "fontes": [{ "quem": "Enciclopédia de Faz de Conta", "titulo": "Capacete", "url": "https://enciclopedia-faz-de-conta.invalid/capacete", "data": "2025-01-15" }] },
+    { "nome": "Alavanca de marcha", "vira": "aviso de curva", "altura_cm": 31, "largura_cm": 7, "detalhe": "Ela treme antes dele trocar de marcha: é o aviso de que a hora está acabando.", "confianca": "media", "fontes": [{ "quem": "Enciclopédia de Faz de Conta", "titulo": "Alavanca", "url": "https://enciclopedia-faz-de-conta.invalid/alavanca", "data": "2025-01-15" }] },
+    { "nome": "Farol redondo", "vira": "até onde se vê", "altura_cm": 18, "largura_cm": 18, "confianca": "alta", "fontes": [{ "quem": "Enciclopédia de Faz de Conta", "titulo": "Farol", "url": "https://enciclopedia-faz-de-conta.invalid/farol", "data": "2025-01-15" }] },
+    { "nome": "Pneu", "vira": "a primeira peça a furar", "altura_cm": 63, "largura_cm": 19, "confianca": "alta", "fontes": [{ "quem": "Enciclopédia de Faz de Conta", "titulo": "Pneu", "url": "https://enciclopedia-faz-de-conta.invalid/pneu", "data": "2025-01-15" }] },
+    { "nome": "Cone", "vira": "limite da pista", "altura_cm": 50, "largura_cm": 29, "confianca": "alta", "fontes": [{ "quem": "Enciclopédia de Faz de Conta", "titulo": "Cone", "url": "https://enciclopedia-faz-de-conta.invalid/cone", "data": "2025-01-15" }] },
+    { "nome": "Cabra", "vira": "obstáculo que olha", "altura_cm": 75, "largura_cm": 92, "detalhe": "Ela não corre. Ela encara.", "confianca": "media", "fontes": [{ "quem": "Enciclopédia de Faz de Conta", "titulo": "Cabra", "url": "https://enciclopedia-faz-de-conta.invalid/cabra", "data": "2025-01-15" }] }
+  ],
+  "materiais": [
+    { "nome": "Lata pintada", "uso": "painel, porta e capô", "cor_de": "#2E4F86", "cor_ate": "#4F74AC", "rugosidade": [0.35, 0.6], "metal": 0.2, "desgaste": "Lasca na quina, com a tinta creme de baixo.", "confianca": "media", "fontes": [{ "quem": "Museu Inventado", "titulo": "Painéis de lata", "url": "https://museu-inventado.invalid/lata", "data": "2022" }] },
+    { "nome": "Papel de caderno", "uso": "notas e bilhetes", "cor_de": "#F3EEDD", "cor_ate": "#D9CFB2", "rugosidade": [0.85, 0.95], "metal": 0, "desgaste": "Dobra no meio e dedo de graxa no canto.", "confianca": "alta", "fontes": [{ "quem": "Enciclopédia de Faz de Conta", "titulo": "Folha de caderno", "url": "https://enciclopedia-faz-de-conta.invalid/folha", "data": "2025-01-15" }] },
+    { "nome": "Borracha", "uso": "pneu, tapete e botão", "cor_de": "#26272B", "cor_ate": "#4A4B50", "rugosidade": [0.7, 0.9], "metal": 0, "desgaste": "Esbranquiçada na dobra.", "confianca": "alta", "fontes": [{ "quem": "Enciclopédia de Faz de Conta", "titulo": "Pneu", "url": "https://enciclopedia-faz-de-conta.invalid/pneu", "data": "2025-01-15" }] },
+    { "nome": "Vinil do banco", "uso": "bancos e volante", "cor_de": "#8E3B2A", "cor_ate": "#B4573C", "rugosidade": [0.45, 0.65], "metal": 0, "desgaste": "Rasgo com espuma amarela aparecendo.", "confianca": "media", "fontes": [{ "quem": "Museu Inventado", "titulo": "Painéis de lata", "url": "https://museu-inventado.invalid/lata", "data": "2022" }] },
+    { "nome": "Barro seco", "uso": "de baixo do vidro para baixo", "cor_de": "#9A6B41", "cor_ate": "#C79A68", "rugosidade": [0.9, 1], "metal": 0, "desgaste": "Craquela e cai quando a porta bate.", "confianca": "media", "fontes": [{ "quem": "Museu Inventado", "titulo": "Cartazes de rali", "url": "https://museu-inventado.invalid/cartazes", "data": "2023-04" }] }
+  ],
+  "camera": {
+    "resumo": "Sentada no banco do lado, na altura dos olhos. Só sai do carro na oficina e na repetição.",
+    "abertura_graus": 62,
+    "posicoes": [
+      { "nome": "Banco do lado", "distancia_cm": 0, "inclinacao_graus": 6, "uso": "O trecho inteiro. O papel sobe quando você olha para ele." },
+      { "nome": "Oficina", "distancia_cm": 140, "inclinacao_graus": 28, "uso": "As cinco peças cabem na tela, sem rodar." },
+      { "nome": "Repetição", "distancia_cm": 900, "inclinacao_graus": 9, "uso": "O desastre visto da beira da estrada." }
+    ],
+    "movimento": ["Olhar do papel para a estrada leva 0,25 s.", "Na batida, a câmera para antes do carro."],
+    "nao_fazer": "Câmera atrás do carro: vira jogo de corrida.",
+    "confianca": "media",
+    "fontes": [{ "quem": "Revista de Mentira", "titulo": "Por dentro da cabine", "url": "https://revista-de-mentira.invalid/cabine", "data": "2025-09-09" }]
+  },
+  "referencias": [
+    { "titulo": "Cartaz de duas cores", "licao": "Um carro, uma faixa de poeira e quase nada mais.", "no_nosso_jogo": "Capa com papel, mão e estrada.", "nao_copiar": "O carro de lado, inteiro.", "obra": "Rali das Três Serras, cartaz de 1974", "grupo": "estrada", "imagem": null, "pagina": "https://museu-inventado.invalid/cartaz-1974", "credito": "Museu Inventado" },
+    { "titulo": "Estrada some na quina", "licao": "A curva que não se vê é a que assusta.", "no_nosso_jogo": "Barranco e mato tampam a saída de toda curva.", "nao_copiar": "Pista larga demais.", "obra": "Curva do Gavião, foto de 1981", "grupo": "estrada", "imagem": null, "pagina": "https://museu-inventado.invalid/gaviao", "credito": "Museu Inventado" },
+    { "titulo": "Poeira segura a luz", "licao": "O ar sujo desenha o facho do farol.", "no_nosso_jogo": "Grão de poeira só dentro do facho.", "nao_copiar": "Névoa por igual.", "obra": "Chegada em Pedra Seca, foto de 1979", "grupo": "estrada", "imagem": null, "pagina": "https://museu-inventado.invalid/pedra-seca", "credito": "Museu Inventado" },
+    { "titulo": "Placa que se lê voando", "licao": "Número enorme, uma seta e mais nada.", "no_nosso_jogo": "Os doze símbolos seguem essa forma.", "nao_copiar": "Placa de trânsito de verdade.", "obra": "Placas do Rali Inventado, 1986", "grupo": "estrada", "imagem": null, "pagina": "https://museu-inventado.invalid/placas", "credito": "Museu Inventado" },
+    { "titulo": "Cabra no meio da pista", "licao": "Quem atrapalha não tem pressa.", "no_nosso_jogo": "Obstáculo parado, que olha para o carro.", "nao_copiar": "Bicho atropelado: o carro sempre desvia.", "obra": "O Dono da Estrada, gravura de 1968", "grupo": "estrada", "imagem": null, "pagina": "https://museu-inventado.invalid/dono-da-estrada", "credito": "Museu Inventado" },
+    { "titulo": "Painel com santo", "licao": "Coisa pendurada mostra para onde o carro puxa.", "no_nosso_jogo": "Um terço no espelho mede a curva.", "nao_copiar": "Enfeite que tampa a estrada.", "obra": "Interior de um sedã 1977", "grupo": "cabine", "imagem": null, "pagina": "https://museu-inventado.invalid/seda-1977", "credito": "Museu Inventado" },
+    { "titulo": "Letra de quem tem pressa", "licao": "Traço torto prova que alguém escreveu ali.", "no_nosso_jogo": "A letra piora quanto mais rápido se anota.", "nao_copiar": "Letra ilegível de propósito.", "obra": "Caderno de notas de 1983", "grupo": "cabine", "imagem": null, "pagina": "https://museu-inventado.invalid/caderno", "credito": "Museu Inventado" },
+    { "titulo": "Remendo à mostra", "licao": "Fita e arame dizem mais que uma barra de vida.", "no_nosso_jogo": "Cada conserto fica visível até o fim do rali.", "nao_copiar": "Sujeira igual no carro todo.", "obra": "Oficina de estrada, foto de 1990", "grupo": "cabine", "imagem": null, "pagina": "https://museu-inventado.invalid/oficina", "credito": "Museu Inventado" },
+    { "titulo": "Vidro é moldura", "licao": "O para-brisa enquadra a estrada como um quadro.", "no_nosso_jogo": "Colunas do carro sempre na tela.", "nao_copiar": "Vidro limpo de catálogo.", "obra": "Pela janela, série de 1972", "grupo": "cabine", "imagem": null, "pagina": "https://museu-inventado.invalid/janela", "credito": "Museu Inventado" },
+    { "titulo": "Capacete grande demais", "licao": "Cabeça enorme em corpo pequeno já é piada.", "no_nosso_jogo": "Três cabeças e meia de altura.", "nao_copiar": "Rosto realista dentro do capacete.", "obra": "Bonecos de lata, 1965", "grupo": "gente", "imagem": null, "pagina": "https://museu-inventado.invalid/bonecos-de-lata", "credito": "Museu Inventado" },
+    { "titulo": "Luva fala alto", "licao": "Mão grande conta o que o rosto esconde.", "no_nosso_jogo": "O aperto no volante mostra o medo.", "nao_copiar": "Mão de desenho com quatro dedos.", "obra": "Luvas, cartaz de 1959", "grupo": "gente", "imagem": null, "pagina": "https://museu-inventado.invalid/luvas", "credito": "Museu Inventado" },
+    { "titulo": "Quem espera na beira", "licao": "Gente parada na curva dá escala e perigo.", "no_nosso_jogo": "Três vultos com guarda-chuva por trecho.", "nao_copiar": "Multidão.", "obra": "Público de rali, foto de 1985", "grupo": "gente", "imagem": null, "pagina": "https://museu-inventado.invalid/publico", "credito": "Museu Inventado" }
+  ],
+  "lacunas": [
+    "Se o papel em 22% da tela serve em telas pequenas."
+  ]
+}

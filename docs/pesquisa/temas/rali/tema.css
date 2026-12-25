@@ -1,0 +1,128 @@
+/* Tema "rali": a lateral de um carro de rali. Chapa azul lascada até o metal, título de adesivo, placa branca de
+   competição no que é ressalva, fita de cerca de um painel ao outro, e amarelo de farol só no que é do nosso jogo. */
+
+@font-face { font-family: 'Barlow Condensed'; src: url(../../fontes/barlow-condensed/500.woff2); font-weight: 500; font-display: block; }
+@font-face { font-family: 'Barlow Condensed'; src: url(../../fontes/barlow-condensed/700.woff2); font-weight: 700; font-display: block; }
+/* a preta itálica é outra família, para o título não precisar pedir itálico em cada lugar */
+@font-face { font-family: 'Barlow Adesivo'; src: url(../../fontes/barlow-condensed/900-italica.woff2); font-weight: 900; font-display: block; }
+
+:root {
+  /* a mesa: cor média e matéria (tecido.mjs lê estas linhas) */
+  --mesa: oklch(.40 .125 259);
+  --tecido: metal;
+  --tecido-outra: oklch(.70 .012 250);
+  --tecido-forca: 1;
+  --tecido-grao: 1.2;
+  --tecido-semente: 11;
+  --tecido-lado: 940px;
+  --mesa-alto: oklch(.33 .105 260);
+
+  /* tinta sobre a mesa */
+  --tinta: oklch(.985 .006 95);
+  --tinta-leve: oklch(.89 .045 242);     /* clara assim por causa da lasca e da faixa que passam atrás dela */
+  --traco: oklch(.64 .10 248);
+  --marca: oklch(.66 .21 28);
+  --dado: oklch(.95 .012 95);
+  --dado-2: oklch(.72 .11 232);
+
+  /* a cor do nosso jogo, e de mais nada */
+  --nosso: oklch(.88 .178 96);
+  --sobre-nosso: oklch(.24 .05 262);
+  --nosso-escuro: var(--nosso);          /* a mesma, sobre a barra */
+  --nosso-na-folha: oklch(.25 .045 262); /* no caderno, a seta é a caneta: amarelo some no creme */
+
+  /* placa de competição: ressalva */
+  --papel: oklch(.965 .008 95);
+  --papel-tinta: oklch(.24 .05 262);
+  --papel-leve: oklch(.45 .05 258);
+
+  /* a folha que abre é a página do caderno de notas */
+  --folha-cor: oklch(.965 .018 92);
+  --folha-tinta: oklch(.25 .045 262);
+  --folha-leve: oklch(.46 .045 258);
+  --folha-traco: oklch(.82 .045 240);
+  --sombra-folha: 0 2px 4px oklch(.14 .05 262 / .45), 0 20px 50px oklch(.14 .05 262 / .55);
+
+  /* as barras são o painel de instrumentos */
+  --barra: oklch(.21 .03 262);
+  --barra-tinta: oklch(.96 .008 95);
+  --barra-toque: oklch(.32 .045 262);
+  --barra-ativa: var(--barra-tinta);
+  --barra-ativa-tinta: oklch(.21 .03 262);
+
+  /* foto que ainda não existe: rascunho no caderno, com marca-texto. Imagem de fora que não veio: cartaz de prova */
+  --esboco-papel: oklch(.955 .02 92);
+  --esboco-tom: oklch(.70 .085 245);
+  --esboco-traco: oklch(.32 .035 262);
+  --esboco-seta: oklch(.80 .17 88);
+  --cartaz-1: oklch(.93 .022 92);
+  --cartaz-2: oklch(.74 .10 232);
+  --cartaz-3: oklch(.57 .19 28);
+  --cartaz-4: oklch(.31 .085 262);
+  --cartaz-faixa: oklch(.21 .03 262);
+  --cartaz-tinta: oklch(.98 .006 95);
+
+  /* letra */
+  --letra-texto: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --letra-titulo: 'Barlow Adesivo', 'Arial Narrow', sans-serif;
+  --letra-sub: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --peso-texto: 500;
+  --peso-forte: 700;
+  --peso-titulo: 900;
+  --peso-sub: 700;
+  --entrelinha: 1.24;
+  --t1: 20px;
+  --t2: 26px;
+  --t3: 45px;
+  --t4: 98px;
+  --t4-pagina: 58px;
+  --t4-pagina-larga: 88px;
+
+  /* canto de chapa estampada */
+  --canto: 9px;
+  --canto-barra: 8px;
+  --canto-folha: 14px;
+
+  --navegador: #17479a;
+  --icone: #f5cf1d;
+}
+
+/* a chapa: a faixa de corrida atravessa a mesa inteira, por baixo de tudo */
+html.na-mesa .mundo::before, html:not(.na-mesa) body { background-color: var(--mesa); }
+html.na-mesa .mundo::before { background-image: linear-gradient(112deg, transparent 0 47.6%, oklch(.62 .13 250 / .17) 47.6% 50.6%, transparent 50.6% 51%, oklch(.62 .13 250 / .17) 51% 51.7%, transparent 51.7%), url(tecido.jpg); background-size: 100% 100%, var(--tecido-lado); }
+html:not(.na-mesa) body { background-image: url(tecido.jpg); }
+
+/* título recortado em vinil */
+:is(.titulo, .vale, .marca-do-jogo) { text-transform: uppercase; }
+.titulo { padding-top: .1em; line-height: .9; letter-spacing: -.012em; }
+.titulo em { padding-right: .03em; }
+.sub { line-height: 1.12; }
+.vale { line-height: 1; }
+
+/* foto parafusada na chapa, um parafuso em cada canto */
+.foto, .capa-nossa__arte { box-shadow: 0 0 0 2px oklch(.27 .08 261), 0 7px 16px oklch(.14 .06 262 / .45); }
+:is(.capa-nossa__arte, .folha) .foto { box-shadow: none; }
+:is(.pano .foto:not(.capa):not(.capa-nossa *), .capa-nossa__arte)::after { --p: radial-gradient(circle, oklch(.42 .02 255) 0 1.3px, oklch(.88 .01 250) 1.6px 4px, oklch(.24 .05 262 / .8) 4.6px, transparent 5.4px); content: ''; position: absolute; z-index: 1; inset: 5px; background: var(--p) 0 0, var(--p) 100% 0, var(--p) 0 100%, var(--p) 100% 100%; background-size: 13px 13px; background-repeat: no-repeat; pointer-events: none; }
+.cartaz__arte b { padding: 3px 24px 4px; }
+.marca-do-jogo { padding-right: 27px; }
+.esboco { background: repeating-linear-gradient(transparent 0 25px, oklch(.76 .06 240 / .5) 25px 26px), var(--esboco-papel); }
+.esboco__arte .seta { stroke-width: 3.4; mix-blend-mode: multiply; }
+.esboco__diz { padding-inline: 26px; }
+
+/* placa de competição: branca, presa por quatro abraçadeiras */
+.retalho { --p: radial-gradient(ellipse 5px 5px, oklch(.21 .03 262) 0 88%, transparent); padding-inline: 30px; border-radius: 12px; background: var(--p) 10px 9px, var(--p) calc(100% - 10px) 9px, var(--p) 10px calc(100% - 9px), var(--p) calc(100% - 10px) calc(100% - 9px), var(--papel); background-size: 11px 11px, 11px 11px, 11px 11px, 11px 11px, auto; background-repeat: no-repeat; box-shadow: inset 0 0 0 2.5px oklch(.30 .06 262), 0 7px 16px oklch(.14 .06 262 / .40); }
+
+/* a folha é o caderno do copiloto, com a espiral em cima */
+.folha__topo { padding-top: 32px; background: radial-gradient(circle at 50% 11px, oklch(.30 .06 262) 0 5px, transparent 5.8px) 6px 0 / 25px 24px repeat-x, var(--folha-cor); }
+.botao { border-radius: 6px 14px; }
+
+/* o painel de instrumentos */
+.abas, .ferramentas { box-shadow: inset 0 1.5px 0 oklch(.46 .05 262), 0 8px 22px oklch(.12 .05 262 / .55); }
+.de-mentira { border-radius: 8px; box-shadow: inset 0 0 0 2.5px oklch(.30 .06 262); }
+
+/* a linha que atravessa a mesa: fita de cerca branca e vermelha; no nosso trecho, zebrada */
+.fio-1 { stroke: oklch(.14 .06 262 / .40); stroke-width: 13; transform: translateY(5px); }
+.fio-2 { stroke: oklch(.95 .012 95); stroke-width: 12; }
+.fio-3 { stroke: oklch(.56 .20 28); stroke-width: 12; stroke-dasharray: 26 26; }
+.fio-2.nosso { stroke: var(--nosso); }
+.fio-3.nosso { stroke: oklch(.21 .03 262); }

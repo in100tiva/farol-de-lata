@@ -1,0 +1,11 @@
+[package]
+name = "simula"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+forja = { path = "../forja" }
+glam.workspace = true
+serde.workspace = true
+serde_json.workspace = true

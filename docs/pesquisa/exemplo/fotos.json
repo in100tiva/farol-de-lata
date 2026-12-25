@@ -1,0 +1,18 @@
+[
+  { "nome": "banco", "vai_mostrar": "A vista do banco do lado: papel embaixo, estrada no vidro e a luva do piloto no volante.", "plano": "tela", "tam": [1600, 900], "opcoes": "--hora 16 --acha banco_do_lado --dist 0 --tomba 6 --segundos 4" },
+  { "nome": "capa", "vai_mostrar": "Mão com o papel rabiscado na frente; atrás do vidro, a cerca chegando.", "plano": "detalhe", "tam": [1200, 900], "opcoes": "--hora 16 --acha banco_do_lado --dist 0 --tomba 12 --segundos 9" },
+  { "nome": "obedece", "vai_mostrar": "O carro entrando no mato, com o piloto olhando para você.", "plano": "medio", "tam": [1200, 900], "opcoes": "--hora 11 --acha carro --dist 7 --giro 30 --tomba 12 --segundos 21" },
+  { "nome": "papel", "vai_mostrar": "A página de notas de perto, com símbolos a lápis e uma mancha de café.", "plano": "detalhe", "tam": [1200, 900], "opcoes": "--hora 11 --acha papel --dist 0.6 --tomba 50" },
+  { "nome": "tonho", "vai_mostrar": "Tonho Pé-de-Chumbo de braço duro e queixo na frente.", "plano": "retrato", "tam": [900, 1100], "opcoes": "--hora 11 --acha tonho --dist 1.6 --giro 25 --tomba 4" },
+  { "nome": "cida", "vai_mostrar": "Dona Cida com os óculos na ponta do nariz, colada no volante.", "plano": "retrato", "tam": [900, 1100], "opcoes": "--hora 9 --acha cida --dist 1.6 --giro 25 --tomba 4" },
+  { "nome": "juca", "vai_mostrar": "Juca Meio-Ouvido de cabeça virada para a janela.", "plano": "retrato", "tam": [900, 1100], "opcoes": "--hora 15 --acha juca --dist 1.6 --giro 25 --tomba 4" },
+  { "nome": "gemeos", "vai_mostrar": "Os Gêmeos Pinto, dois capacetes para um volante só.", "plano": "retrato", "tam": [900, 1100], "opcoes": "--hora 17 --acha gemeos --dist 1.9 --giro 25 --tomba 4" },
+  { "nome": "poeira", "vai_mostrar": "Meio-dia no Rali da Poeira, com o rastro no ar depois do carro.", "plano": "aberto", "tam": [1200, 750], "opcoes": "--hora 12 --acha rali_poeira --dist 24 --tomba 10" },
+  { "nome": "serra", "vai_mostrar": "Neblina na altura do capô, e a curva que só aparece no fim.", "plano": "aberto", "tam": [1200, 750], "opcoes": "--hora 8 --acha rali_serra --dist 24 --tomba 10" },
+  { "nome": "noite", "vai_mostrar": "Dois fachos de farol na estrada escura e azul.", "plano": "aberto", "tam": [1200, 750], "opcoes": "--hora 23 --acha rali_noite --dist 24 --tomba 10" },
+  { "nome": "fim", "vai_mostrar": "Chuva de lado, e a tinta das notas escorrendo no papel.", "plano": "aberto", "tam": [1200, 750], "opcoes": "--hora 18 --acha rali_fim --dist 24 --tomba 10 --semente 3" },
+  { "nome": "farol_preto", "vai_mostrar": "A mesma curva com o fundo em preto puro: não se vê barranco nem lugar.", "plano": "aberto", "tam": [1200, 750], "opcoes": "--hora 23 --acha curva_do_gaviao --dist 18 --tomba 8 --semente 1" },
+  { "nome": "farol_azul", "vai_mostrar": "A mesma curva com o fundo azul: o vulto do barranco avisa a virada.", "plano": "aberto", "tam": [1200, 750], "opcoes": "--hora 22 --acha curva_do_gaviao --dist 18 --tomba 8 --semente 1" },
+  { "nome": "vidro_limpo", "vai_mostrar": "A estrada pelo vidro limpo, com o papel na beira de baixo.", "plano": "aberto", "tam": [1200, 900], "opcoes": "--hora 16 --acha banco_do_lado --dist 0 --segundos 3 --semente 1" },
+  { "nome": "vidro_barro", "vai_mostrar": "O mesmo vidro com barro seco: sobra um buraco limpo do tamanho de uma mão.", "plano": "aberto", "tam": [1200, 900], "opcoes": "--hora 16 --acha banco_do_lado --dist 0 --segundos 180 --semente 1" }
+]

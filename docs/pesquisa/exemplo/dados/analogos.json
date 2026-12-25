@@ -1,0 +1,164 @@
+{
+  "exemplo": "Dados inventados para mostrar o formato. Nenhum jogo, site ou número daqui é real.",
+  "lido_em": "2026-12-20",
+  "jogos": [
+    {
+      "nome": "Torre Muda", "grupo": "Voz e ordem", "appid": 9000001, "loja": "https://loja-inventada.invalid/app/9000001",
+      "lancamento": "2025-04-24", "preco": "R$ 32,90", "avaliacoes": 8412, "pct_positivas": 94, "capa": null, "imagens": [],
+      "licao": "Quem fala não pilota",
+      "mecanica": "Pousar um avião só pelo rádio",
+      "como_funciona": "Você vê o radar; o piloto, só nuvem. Cada ordem demora a chegar, e ele repete o que entendeu antes de cumprir.",
+      "o_que_levamos": "Ele repete a nota em voz alta, e dá para ouvir o erro",
+      "o_que_evitar": "Ordem com cinco palavras",
+      "confianca": "alta",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Torre Muda", "url": "https://loja-inventada.invalid/app/9000001", "data": "2026-12-20" }, { "quem": "Boletim Inventado", "titulo": "Torre Muda, um ano depois", "url": "https://boletim-inventado.invalid/torre-muda", "data": "2026-05-08" }]
+    },
+    {
+      "nome": "Alô, Base", "grupo": "Voz e ordem", "appid": 9000002, "loja": "https://loja-inventada.invalid/app/9000002",
+      "lancamento": "2025-10-09", "preco": "R$ 27,90", "avaliacoes": 5120, "pct_positivas": 91, "capa": null, "imagens": [],
+      "licao": "Obediência é piada",
+      "mecanica": "Cumprir a ordem exata, mesmo burra",
+      "como_funciona": "A base manda, e o soldado faz ao pé da letra. A graça mora no segundo entre a ordem e o estrago.",
+      "o_que_levamos": "Um silêncio de meio segundo antes de cada desastre",
+      "o_que_evitar": "Repetir a mesma ordem por uma hora",
+      "confianca": "alta",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Alô, Base", "url": "https://loja-inventada.invalid/app/9000002", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Rádio Pirata 88", "grupo": "Voz e ordem", "appid": 9000015, "loja": "https://loja-inventada.invalid/app/9000015",
+      "lancamento": "2024-08-15", "preco": "R$ 24,90", "avaliacoes": 1120, "pct_positivas": 92, "capa": null, "imagens": [],
+      "licao": "Chiado também avisa",
+      "mecanica": "Som ruim que diz a distância",
+      "como_funciona": "Quanto mais longe o ouvinte, mais chiado na voz. O jogador aprende a medir de ouvido, sem número na tela.",
+      "o_que_levamos": "O motor muda de tom antes de cada curva",
+      "o_que_evitar": "Legenda que cobre o som",
+      "confianca": "media",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Rádio Pirata 88", "url": "https://loja-inventada.invalid/app/9000015", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Carta Náutica 9", "grupo": "Papel na mão", "appid": 9000003, "loja": "https://loja-inventada.invalid/app/9000003",
+      "lancamento": "2025-09-18", "preco": "R$ 44,90", "avaliacoes": 3870, "pct_positivas": 96, "capa": null, "imagens": [],
+      "licao": "A letra é sua",
+      "mecanica": "Desenhar o mapa que se vai usar",
+      "como_funciona": "O navio não tem mapa. Você marca pedra e corrente num papel, e a viagem de volta depende do que marcou.",
+      "o_que_levamos": "A nota errada de ontem continua no papel de hoje",
+      "o_que_evitar": "Papel que se corrige sozinho",
+      "confianca": "alta",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Carta Náutica 9", "url": "https://loja-inventada.invalid/app/9000003", "data": "2026-12-20" }, { "quem": "Revista de Mentira", "titulo": "O mapa que ninguém entende", "url": "https://revista-de-mentira.invalid/mapa", "data": "2025-11-03" }]
+    },
+    {
+      "nome": "Vento Contra", "grupo": "Papel na mão", "appid": 9000004, "loja": "https://loja-inventada.invalid/app/9000004",
+      "lancamento": "2024-05-30", "preco": "R$ 19,90", "avaliacoes": 1460, "pct_positivas": 88, "capa": null, "imagens": [],
+      "licao": "Chuva come tinta",
+      "mecanica": "Informação que se gasta",
+      "como_funciona": "A folha molha, e a tinta escorre. O que não foi decorado se perde no pior momento.",
+      "o_que_levamos": "No último rali, a chuva apaga uma nota por vez",
+      "o_que_evitar": "Apagar tudo de uma vez",
+      "confianca": "media",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Vento Contra", "url": "https://loja-inventada.invalid/app/9000004", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Faroleiro", "grupo": "Papel na mão", "appid": 9000014, "loja": "https://loja-inventada.invalid/app/9000014",
+      "lancamento": "2023-11-02", "preco": "R$ 29,90", "avaliacoes": 2640, "pct_positivas": 95, "capa": null, "imagens": [],
+      "licao": "Luz é ferramenta",
+      "mecanica": "Só se vê onde a luz bate",
+      "como_funciona": "A lanterna mostra um pedaço da ilha por vez, e o diário guarda o que se viu. Escuro não é castigo, é pergunta.",
+      "o_que_levamos": "O facho do farol recorta a estrada, e a nota completa",
+      "o_que_evitar": "Escuro total por minutos",
+      "confianca": "media",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Faroleiro", "url": "https://loja-inventada.invalid/app/9000014", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Compasso Torto", "grupo": "Tempo certo", "appid": 9000006, "loja": "https://loja-inventada.invalid/app/9000006",
+      "lancamento": "2025-11-27", "preco": "R$ 22,90", "avaliacoes": 2905, "pct_positivas": 93, "capa": null, "imagens": [],
+      "licao": "Atraso dá susto",
+      "mecanica": "Ação que só vale em uma janela curta",
+      "como_funciona": "Acertar o tempo segue em frente; errar por pouco dá um tranco, e errar feio repete o compasso.",
+      "o_que_levamos": "Três resultados por nota: certo, susto e mato",
+      "o_que_evitar": "Barra de tempo na tela",
+      "confianca": "alta",
+      "fontes": [{ "quem": "Boletim Inventado", "titulo": "Perder e apertar de novo", "url": "https://boletim-inventado.invalid/compasso", "data": "2026-03-30" }]
+    },
+    {
+      "nome": "Cozinha de Guerra", "grupo": "Tempo certo", "appid": 9000007, "loja": "https://loja-inventada.invalid/app/9000007",
+      "lancamento": "2024-03-14", "preco": "R$ 37,90", "avaliacoes": 14380, "pct_positivas": 92, "capa": null, "imagens": [],
+      "licao": "Pressa organiza",
+      "mecanica": "Pedido demais para o tempo",
+      "como_funciona": "Os pedidos chegam mais depressa do que dá para fazer. A graça é escolher o que vai atrasar.",
+      "o_que_levamos": "Na oficina sempre sobra uma peça quebrada",
+      "o_que_evitar": "Exigir quatro pessoas",
+      "confianca": "alta",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Cozinha de Guerra", "url": "https://loja-inventada.invalid/app/9000007", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Último Semáforo", "grupo": "Tempo certo", "appid": 9000013, "loja": "https://loja-inventada.invalid/app/9000013",
+      "lancamento": "2026-02-19", "preco": "R$ 14,90", "avaliacoes": 1705, "pct_positivas": 90, "capa": null, "imagens": [],
+      "licao": "Três minutos bastam",
+      "mecanica": "Partida curta com começo e fim",
+      "como_funciona": "Cada cruzamento dura três minutos e termina em um resumo com uma piada. Quase ninguém joga um só.",
+      "o_que_levamos": "Trecho curto, com chegada, tempo e bronca do piloto",
+      "o_que_evitar": "Tela de números sem graça",
+      "confianca": "media",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Último Semáforo", "url": "https://loja-inventada.invalid/app/9000013", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Curva Cega", "grupo": "Estrada e cabine", "appid": 9000010, "loja": "https://loja-inventada.invalid/app/9000010",
+      "lancamento": "2025-02-06", "preco": "R$ 39,90", "avaliacoes": 3310, "pct_positivas": 85, "capa": null, "imagens": [],
+      "licao": "Poeira vira fase",
+      "mecanica": "Clima que esconde o caminho",
+      "como_funciona": "Seis estradas, cada uma com poeira, neblina, noite e chuva. O traçado é igual; o que muda é quanto se enxerga.",
+      "o_que_levamos": "Um jeito de tampar a estrada por rali",
+      "o_que_evitar": "Lama que muda o volante",
+      "confianca": "media",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Curva Cega", "url": "https://loja-inventada.invalid/app/9000010", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Caminhão da Madrugada", "grupo": "Estrada e cabine", "appid": 9000009, "loja": "https://loja-inventada.invalid/app/9000009",
+      "lancamento": "2024-10-17", "preco": "R$ 59,90", "avaliacoes": 7215, "pct_positivas": 87, "capa": null, "imagens": [],
+      "licao": "Cabine é casa",
+      "mecanica": "Lugar pequeno cheio de coisa",
+      "como_funciona": "O painel guarda bilhete, santo e café. Cada viagem deixa uma marca, e a cabine conta a história.",
+      "o_que_levamos": "O painel ganha um objeto a cada rali vencido",
+      "o_que_evitar": "Mapa enorme e vazio",
+      "confianca": "alta",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Caminhão da Madrugada", "url": "https://loja-inventada.invalid/app/9000009", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Mão de Graxa", "grupo": "Estrada e cabine", "appid": 9000008, "loja": "https://loja-inventada.invalid/app/9000008",
+      "lancamento": "2025-01-23", "preco": "R$ 29,90", "avaliacoes": 6040, "pct_positivas": 89, "capa": null, "imagens": [],
+      "licao": "Remendo conta história",
+      "mecanica": "Conserto com pouco tempo",
+      "como_funciona": "Cada peça tem conserto certo e conserto rápido. O rápido aguenta uma corrida, e fica feio para sempre.",
+      "o_que_levamos": "Fita, arame e pancada, uma tecla para cada",
+      "o_que_evitar": "Menu de peça para comprar",
+      "confianca": "alta",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Mão de Graxa", "url": "https://loja-inventada.invalid/app/9000008", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Meia-Noite no Posto", "grupo": "Gente teimosa", "appid": 9000005, "loja": "https://loja-inventada.invalid/app/9000005",
+      "lancamento": "2025-10-31", "preco": "R$ 24,90", "avaliacoes": 2230, "pct_positivas": 90, "capa": null, "imagens": [],
+      "licao": "Mania pede truque",
+      "mecanica": "Um defeito por personagem",
+      "como_funciona": "Seis fregueses, seis regras. O corpo mostra qual é antes da primeira palavra.",
+      "o_que_levamos": "Quem dirige se reconhece pelo jeito de sentar",
+      "o_que_evitar": "Barra de humor",
+      "confianca": "media",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Meia-Noite no Posto", "url": "https://loja-inventada.invalid/app/9000005", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Copa do Quintal", "grupo": "Gente teimosa", "appid": 9000011, "loja": "https://loja-inventada.invalid/app/9000011",
+      "lancamento": "2025-07-10", "preco": "R$ 19,90", "avaliacoes": 1890, "pct_positivas": 86, "capa": null, "imagens": [],
+      "licao": "Fantasma chama revanche",
+      "mecanica": "Correr contra a gravação de um amigo",
+      "como_funciona": "A melhor partida do amigo vira um boneco transparente. Não dá para encostar, só para passar.",
+      "o_que_levamos": "Ler as notas de outra pessoa e rir da letra",
+      "o_que_evitar": "Placar mundial",
+      "confianca": "media",
+      "fontes": [{ "quem": "Boletim Inventado", "titulo": "Fantasmas no quintal", "url": "https://boletim-inventado.invalid/fantasma", "data": "2025-08-21" }]
+    }
+  ],
+  "padroes": [
+    { "padrao": "O erro tem um segundo de silêncio antes do estrago.", "jogos": ["Torre Muda", "Alô, Base", "Compasso Torto"] },
+    { "padrao": "A partida cabe em menos de dez minutos.", "jogos": ["Último Semáforo", "Compasso Torto", "Copa do Quintal", "Cozinha de Guerra"] }
+  ]
+}

@@ -1,0 +1,527 @@
+{
+  "lido_em": "2026-12-24",
+  "jogos": [
+    {
+      "nome": "Dome Keeper", "grupo": "Defender um lugar", "appid": 1637320, "loja": "https://store.steampowered.com/app/1637320/",
+      "lancamento": "2022-09-27", "preco": "R$ 54,99", "avaliacoes": 19873, "pct_positivas": 92,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637320/334439c379674a719de3f12028f76977aeb176c6/header.jpg?t=1793963388",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637320/ss_f2a52537a6dc3458eadd0cfc40b3916b4eb70bae.1920x1080.jpg?t=1793963388",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637320/ss_b3718daa8a5e9bc8deddf5057a4723f36d73c83f.1920x1080.jpg?t=1793963388"
+      ],
+      "licao": "O relógio chama",
+      "mecanica": "Sair entre ataques e voltar a tempo",
+      "como_funciona": "Entre um ataque e outro, você cava embaixo da cúpula e arrasta o minério de volta. Cavar mais fundo rende mais, e a volta demora mais. Quem erra a conta chega com os monstros já batendo no vidro.",
+      "o_que_levamos": "O sino toca 3 s antes da batida e chama a luz de volta",
+      "o_que_evitar": "Rodada igual à anterior, com só duas armas",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Steam", "titulo": "Dome Keeper", "url": "https://store.steampowered.com/app/1637320/", "data": "2026-12-24", "diz": "Lançado em 27/09/2022, preço cheio R$ 54,99. A loja manda cavar entre os ataques e voltar antes que a cúpula seja destruída." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1637320%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "19.873 avaliações, 92% positivas." },
+        { "quem": "Comunidade Steam", "titulo": "Críticas negativas de Dome Keeper", "url": "https://steamcommunity.com/app/1637320/negativereviews/?browsefilter=toprated&p=1&l=english&filterLanguage=english", "data": "2026-12-24", "diz": "Crítica de 29/09/2022: fora a escolha entre laser e espada, as rodadas não mudam. A de 21/12/2026 diz que toda rodada é igual." }
+      ]
+    },
+    {
+      "nome": "Wall World", "grupo": "Defender um lugar", "appid": 2187290, "loja": "https://store.steampowered.com/app/2187290/",
+      "lancamento": "2023-04-05", "preco": "R$ 16,99", "avaliacoes": 11643, "pct_positivas": 90,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187290/header.jpg?t=1794398990",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187290/ss_b2c9b7a74d9cf175043683f497bd28cb088c1ef0.1920x1080.jpg?t=1794398990",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187290/ss_bc9ea91eb3d9b56e11d1995d8d9c919e695c3753.1920x1080.jpg?t=1794398990"
+      ],
+      "licao": "Perder também paga",
+      "mecanica": "Derrota que deixa melhoria para a próxima",
+      "como_funciona": "Você cava a muralha, volta ao robô-aranha antes do ataque e aguenta até cair. A rodada acaba, mas os pontos de cavar ficam e compram melhoria permanente. A próxima descida começa mais forte.",
+      "o_que_levamos": "Noite perdida também paga: as lanternas ganhas ficam",
+      "o_que_evitar": "Noite impossível de vencer sem perder outras antes",
+      "confianca": "media",
+      "fontes": [
+        { "quem": "Steam", "titulo": "Wall World", "url": "https://store.steampowered.com/app/2187290/", "data": "2026-12-24", "diz": "Lançado em 05/04/2023, preço cheio R$ 16,99. Minerar a muralha e voltar ao robô-aranha a tempo do próximo ataque." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A2187290%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "11.643 avaliações, 90% positivas." },
+        { "quem": "Comunidade Steam", "titulo": "Críticas negativas de Wall World", "url": "https://steamcommunity.com/app/2187290/negativereviews/?browsefilter=toprated&p=1&l=english&filterLanguage=english", "data": "2026-12-24", "diz": "Crítica de 14/04/2023: melhoria permanente se compra com pontos de quebrar bloco. Crítica de 03/09/2026: não há como vencer em uma rodada só." }
+      ]
+    },
+    {
+      "nome": "Thronefall", "grupo": "Defender um lugar", "appid": 2239150, "loja": "https://store.steampowered.com/app/2239150/",
+      "lancamento": "2024-10-11", "preco": "R$ 41,99", "avaliacoes": 23607, "pct_positivas": 95,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2239150/0b5a0dd5c4d70c6032542afc3972c22cb94ddec3/header.jpg?t=1794930251",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2239150/ss_b11d1fc23cbf78bf154c7c3d8bed1be1859c2183.1920x1080.jpg?t=1794930251",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2239150/ss_7755da74d905e510998b08d36eb9758869e2f768.1920x1080.jpg?t=1794930251"
+      ],
+      "licao": "Você chama a noite",
+      "mecanica": "O jogador decide quando anoitece",
+      "como_funciona": "De dia, você gasta o ouro em muro, torre e casa, sem relógio. A noite só cai quando você manda. Quem aguenta recebe tudo de pé de novo, e cada prédio que sobrou paga ouro.",
+      "o_que_levamos": "De manhã ninguém apressa: três peças na bancada, leva-se uma",
+      "o_que_evitar": "Uma única ordem de compras que vence",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Steam", "titulo": "Thronefall", "url": "https://store.steampowered.com/app/2239150/", "data": "2026-12-24", "diz": "Versão final em 11/10/2024, preço cheio R$ 41,99. Construir de dia e defender à noite." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A2239150%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "23.607 avaliações, 95% positivas." },
+        { "quem": "Wikipédia", "titulo": "Thronefall", "url": "https://en.wikipedia.org/wiki/Thronefall", "data": "2026-10-22", "diz": "O jogador escolhe quando a noite chega. Vencida a noite, prédios e tropas voltam, e o ouro depende dos prédios que sobraram." },
+        { "quem": "Comunidade Steam", "titulo": "Críticas negativas de Thronefall", "url": "https://steamcommunity.com/app/2239150/negativereviews/?browsefilter=toprated&p=1&l=english&filterLanguage=english", "data": "2026-12-24", "diz": "Críticas de 02/08/2023 e 16/11/2026: para vencer tudo, é preciso seguir uma fórmula exata de vantagens e de ordem de construção." }
+      ]
+    },
+    {
+      "nome": "Missile Command: Recharged", "grupo": "Defender um lugar", "appid": 2114990, "loja": "https://store.steampowered.com/app/2114990/",
+      "lancamento": "2022-11-01", "preco": "R$ 20,69", "avaliacoes": 51, "pct_positivas": 88,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114990/header.jpg?t=1669666512",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114990/ss_de16662aaf6a56bc85b6ac3167390ecf076884d3.1920x1080.jpg?t=1669666512",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114990/ss_8af3c901356b081cb78e0c653ea0fddbddfa0a2d.1920x1080.jpg?t=1669666512"
+      ],
+      "licao": "Mire aonde ele vai",
+      "mecanica": "Mirar à frente de muitos alvos",
+      "como_funciona": "Mísseis descem de vários lados sobre as suas cidades. Você clica no céu; o tiro viaja, explode ali, e o clarão fica uns segundos destruindo o que entrar nele. Acerta quem clica no caminho, não no míssil.",
+      "o_que_levamos": "Barco demora a virar: ilumine a água livre, não a proa",
+      "o_que_evitar": "Clarão que tampa o alvo; clicar sem parar",
+      "confianca": "media",
+      "fontes": [
+        { "quem": "Steam", "titulo": "Missile Command: Recharged", "url": "https://store.steampowered.com/app/2114990/", "data": "2026-12-24", "diz": "Lançado em 01/11/2022, preço cheio R$ 20,69. Defender cidades de mísseis, aviões e tanques, com 32 desafios e modo sem fim." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A2114990%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "51 avaliações, 88% positivas." },
+        { "quem": "Wikipédia", "titulo": "Missile Command", "url": "https://en.wikipedia.org/wiki/Missile_Command", "data": "2026-11-28", "diz": "No original de 1980, o contramíssil explode ao chegar à mira e deixa um clarão de alguns segundos, que destrói o que entrar nele." },
+        { "quem": "Comunidade Steam", "titulo": "Críticas negativas de Missile Command: Recharged", "url": "https://steamcommunity.com/app/2114990/negativereviews/?browsefilter=toprated&p=1&l=english&filterLanguage=english", "data": "2026-12-24", "diz": "Crítica de 01/10/2026: as explosões tampam a visão. Crítica de 21/10/2024: clicar sem parar para sobreviver machuca o pulso." }
+      ]
+    },
+    {
+      "nome": "Mini Metro", "grupo": "Tráfego que se acumula", "appid": 287980, "loja": "https://store.steampowered.com/app/287980/",
+      "lancamento": "2015-11-06", "preco": "R$ 19,99", "avaliacoes": 12934, "pct_positivas": 95,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287980/header_brazilian.jpg?t=1724386220",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287980/ss_bf8b62fb3461b7c81fd0d940ec89fc0059287c0b.1920x1080.jpg?t=1724386220",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287980/ss_71dc45977697e639ab74c306e4c0f36ff02da04f.1920x1080.jpg?t=1724386220"
+      ],
+      "licao": "O mapa cresce sozinho",
+      "mecanica": "Cidade que cresce durante a partida",
+      "como_funciona": "A cidade começa com três estações, e outras vão abrindo enquanto você joga. A rede que servia no começo já não dá conta. Quando uma estação fica lotada por tempo demais, acabou.",
+      "o_que_levamos": "O raio muda três ou quatro pedras de lugar, duas vezes por noite",
+      "o_que_evitar": "Azar no sorteio que decide a derrota",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Steam", "titulo": "Mini Metro", "url": "https://store.steampowered.com/app/287980/", "data": "2026-12-24", "diz": "Lançado em 06/11/2015, preço cheio R$ 19,99. A cidade começa com três estações, outras vão abrindo, e a rede uma hora falha." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A287980%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "12.934 avaliações, 95% positivas." },
+        { "quem": "Wikipédia", "titulo": "Mini Metro", "url": "https://en.wikipedia.org/wiki/Mini_Metro_(video_game)", "data": "2026-11-18", "diz": "Cada estação aguenta em geral seis passageiros. A partida acaba quando uma fica lotada por tempo demais." },
+        { "quem": "Comunidade Steam", "titulo": "Críticas negativas de Mini Metro", "url": "https://steamcommunity.com/app/287980/negativereviews/?browsefilter=mostrecent&p=1&l=english&filterLanguage=english", "data": "2026-12-24", "diz": "Críticas de 23/08/2026 e 10/09/2026: ir bem depende demais da sorte. Das 18 que reunimos, 5 reclamam de sorte." }
+      ]
+    },
+    {
+      "nome": "Mini Motorways", "grupo": "Tráfego que se acumula", "appid": 1127500, "loja": "https://store.steampowered.com/app/1127500/",
+      "lancamento": "2021-07-20", "preco": "R$ 20,69", "avaliacoes": 23965, "pct_positivas": 96,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127500/cb2bf5e828d15bf9c2fc46effd248badfccb3df2/header.jpg?t=1796092230",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127500/ss_517080b971b4b3e5643b481107847f22f055094f.1920x1080.jpg?t=1796092230",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127500/c6811006a7a4b07600e8502c8f1671fe56ab006a/ss_c6811006a7a4b07600e8502c8f1671fe56ab006a.1920x1080.jpg?t=1796092230"
+      ],
+      "licao": "O perigo enche devagar",
+      "mecanica": "Relógio que enche e também esvazia",
+      "como_funciona": "Cada prédio junta pinos à espera de carro. Com sete nos quadrados, ou dez nos redondos, abre um relógio. Cada carro que chega faz o relógio voltar um pouco; se ele encher, acabou.",
+      "o_que_levamos": "A chave do casco para em 8 s; a luz dá corda de novo",
+      "o_que_evitar": "Cinco pedidos de uma vez, sem tempo de resposta",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Steam", "titulo": "Mini Motorways", "url": "https://store.steampowered.com/app/1127500/", "data": "2026-12-24", "diz": "Lançado em 20/07/2021, preço cheio R$ 20,69." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1127500%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "23.965 avaliações, 96% positivas." },
+        { "quem": "Wikipédia", "titulo": "Mini Motorways", "url": "https://en.wikipedia.org/wiki/Mini_Motorways", "data": "2026-12-03", "diz": "Sete pinos no prédio quadrado ou dez no redondo abrem um relógio de aviso. Carro que chega o reduz; relógio cheio encerra a partida." },
+        { "quem": "Comunidade Steam", "titulo": "Críticas negativas de Mini Motorways", "url": "https://steamcommunity.com/app/1127500/negativereviews/?browsefilter=toprated&p=1&l=english&filterLanguage=english", "data": "2026-12-24", "diz": "Críticas de 23/07/2021: cinco lojas nascem de uma vez, e o jogo parece decidir que você perdeu. Das 20 que reunimos, 9 reclamam de sorte." }
+      ]
+    },
+    {
+      "nome": "Flight Control HD", "grupo": "Tráfego que se acumula", "appid": 62000, "loja": "https://store.steampowered.com/app/62000/",
+      "lancamento": "2010-11-18", "preco": "R$ 8,49", "avaliacoes": 487, "pct_positivas": 91,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/62000/header.jpg?t=1447353739",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/62000/ss_1b9bf9a081c41b4e7b10ec1811aafc725cb3d7dd.1920x1080.jpg?t=1447353739",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/62000/ss_8bc17051d52ad8cad09270ddac9180c73eb99f0a.1920x1080.jpg?t=1447353739"
+      ],
+      "licao": "Traçou, pode largar",
+      "mecanica": "Desenhar a rota e soltar",
+      "como_funciona": "Você puxa uma linha do avião até a pista, e ele segue sozinho. A mão fica livre para o próximo. Quanto mais aviões pousam, mais chegam juntos, e dois que se tocam encerram a partida.",
+      "o_que_levamos": "O barco iluminado guarda o rumo por uns segundos depois da luz",
+      "o_que_evitar": "Primeiro e último pouso iguais, sem nada a conquistar",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Steam", "titulo": "Flight Control HD", "url": "https://store.steampowered.com/app/62000/", "data": "2026-12-24", "diz": "Lançado em 18/11/2010, preço R$ 8,49. Apontar e arrastar cada avião até a pista, com o mouse." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A62000%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "487 avaliações, 91% positivas." },
+        { "quem": "Wikipédia", "titulo": "Flight Control", "url": "https://en.wikipedia.org/wiki/Flight_Control", "data": "2026-05-29", "diz": "O jogador desenha o caminho de cada avião. Com mais pontos, mais aviões ao mesmo tempo. Dois que batem encerram a partida." },
+        { "quem": "Comunidade Steam", "titulo": "Críticas negativas de Flight Control HD", "url": "https://steamcommunity.com/app/62000/negativereviews/?browsefilter=toprated&p=1&l=english&filterLanguage=english", "data": "2026-12-24", "diz": "Crítica de 07/11/2012, com 31 horas de jogo: o primeiro pouso e o último são iguais, e nada muda." }
+      ]
+    },
+    {
+      "nome": "911 Operator", "grupo": "Tráfego que se acumula", "appid": 503560, "loja": "https://store.steampowered.com/app/503560/",
+      "lancamento": "2017-02-24", "preco": "R$ 27,99", "avaliacoes": 14430, "pct_positivas": 88,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503560/2e5e6b78b36586e2a8fc7e0fa3bf80dc5a94a6fb/header.jpg?t=1794824168",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503560/ss_61cf91a927908f98a5d668522e20cfa48d9add0a.1920x1080.jpg?t=1794824168",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503560/ss_3d972cb7edaeee5d8e42af015200f3e7281b422f.1920x1080.jpg?t=1794824168"
+      ],
+      "licao": "Alguém vai esperar",
+      "mecanica": "Escolher quem fica sem socorro",
+      "como_funciona": "As chamadas pipocam no mapa da cidade, e as equipes são poucas. Você ouve, pergunta e decide: manda polícia, bombeiro ou ambulância, orienta por voz ou ignora. Atender um é deixar outro na fila.",
+      "o_que_levamos": "Dois barcos em apuro, um de cada lado: a luz escolhe",
+      "o_que_evitar": "Voz repetida já na primeira hora",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Steam", "titulo": "911 Operator", "url": "https://store.steampowered.com/app/503560/", "data": "2026-12-24", "diz": "Lançado em 24/02/2017, preço cheio R$ 27,99. Atender chamadas, orientar, despachar equipes ou ignorar. Traz mais de 50 diálogos gravados." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A503560%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "14.430 avaliações, 88% positivas." },
+        { "quem": "Comunidade Steam", "titulo": "Críticas negativas de 911 Operator", "url": "https://steamcommunity.com/app/503560/negativereviews/?browsefilter=toprated&p=1&l=english&filterLanguage=english", "data": "2026-12-24", "diz": "Crítica de 27/02/2017: as situações se repetem em menos de uma hora. Das 18 que reunimos, 10 reclamam de repetição." }
+      ]
+    },
+    {
+      "nome": "Alan Wake", "grupo": "Luz como ferramenta", "appid": 108710, "loja": "https://store.steampowered.com/app/108710/",
+      "lancamento": "2012-02-16", "preco": "R$ 39,99", "avaliacoes": 47393, "pct_positivas": 89,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/9c1728f937c2a7e632b447b02e442f6a5d88515c/header.jpg?t=1769717716",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/ss_959a9a23bba22c366f3addac83689a958c600082.1920x1080.jpg?t=1769717716",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/ss_d38ba82c0dbd317ac8c44c79c31dd3463486f313.1920x1080.jpg?t=1769717716"
+      ],
+      "licao": "Foco custa pilha",
+      "mecanica": "Concentrar o facho gasta a lanterna",
+      "como_funciona": "A luz queima a escuridão que protege o inimigo; só depois a bala pega. Concentrar o facho queima mais depressa e gasta a pilha, que volta devagar ou se troca. Poste aceso é lugar seguro.",
+      "o_que_levamos": "Parar a luz custa: quem ficou de fora vai esquecendo o caminho",
+      "o_que_evitar": "Segurar a luz trinta segundos no mesmo alvo",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Steam", "titulo": "Alan Wake", "url": "https://store.steampowered.com/app/108710/", "data": "2026-12-24", "diz": "Lançado na Steam em 16/02/2012, preço cheio R$ 39,99." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A108710%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "47.393 avaliações, 89% positivas." },
+        { "quem": "Wikipédia", "titulo": "Alan Wake", "url": "https://en.wikipedia.org/wiki/Alan_Wake", "data": "2026-12-13", "diz": "Reforçar a lanterna destrói a escuridão mais depressa e gasta a pilha, que se troca ou recarrega devagar. Postes são abrigo onde o inimigo não entra." },
+        { "quem": "Comunidade Steam", "titulo": "Críticas negativas de Alan Wake", "url": "https://steamcommunity.com/app/108710/negativereviews/?browsefilter=toprated&p=1&l=english&filterLanguage=english", "data": "2026-12-24", "diz": "Crítica de 25/11/2026: a lanterna diverte na primeira hora e irrita quando são 30 segundos de luz por inimigo." }
+      ]
+    },
+    {
+      "nome": "Amnesia: The Bunker", "grupo": "Luz como ferramenta", "appid": 1944430, "loja": "https://store.steampowered.com/app/1944430/",
+      "lancamento": "2023-06-06", "preco": "R$ 73,99", "avaliacoes": 10903, "pct_positivas": 93,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944430/header.jpg?t=1786607210",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944430/ss_53781c56e0213c9651fb4d8bc6c2e52bfc16134b.1920x1080.jpg?t=1786607210",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944430/ss_aefa02b00622834d9dc4dc63e63c34f60fcb8521.1920x1080.jpg?t=1786607210"
+      ],
+      "licao": "Combustível é relógio",
+      "mecanica": "A luz dura o que o gerador tem",
+      "como_funciona": "Um gerador ilumina o abrigo e bebe combustível sem parar. Um relógio de bolso mostra quanto falta. Quando seca, tudo apaga, e o monstro sai para caçar. Cada lata achada compra mais tempo de luz.",
+      "o_que_levamos": "Uma chave de corda no rochedo é o relógio da noite",
+      "o_que_evitar": "Óleo tão curto que compensa recarregar o jogo",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Steam", "titulo": "Amnesia: The Bunker", "url": "https://store.steampowered.com/app/1944430/", "data": "2026-12-24", "diz": "Lançado em 06/06/2023, preço cheio R$ 73,99. A loja manda manter as luzes acesas a todo custo." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1944430%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "10.903 avaliações, 93% positivas." },
+        { "quem": "Wikipédia", "titulo": "Amnesia: The Bunker", "url": "https://en.wikipedia.org/wiki/Amnesia:_The_Bunker", "data": "2026-10-11", "diz": "Um relógio indica quando o gerador vai secar. Sem combustível, a base fica no escuro e o monstro passa a caçar. O combustível é limitado." },
+        { "quem": "Comunidade Steam", "titulo": "Críticas negativas de Amnesia: The Bunker", "url": "https://steamcommunity.com/app/1944430/negativereviews/?browsefilter=toprated&p=1&l=english&filterLanguage=english", "data": "2026-12-24", "diz": "Crítica de 15/11/2025, no modo difícil: o combustível acaba tão rápido que morrer e recarregar vale mais a pena." }
+      ]
+    },
+    {
+      "nome": "Five Nights at Freddy's 2", "grupo": "Luz como ferramenta", "appid": 332800, "loja": "https://store.steampowered.com/app/332800/",
+      "lancamento": "2014-11-10", "preco": "R$ 16,59", "avaliacoes": 24233, "pct_positivas": 93,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/332800/header.jpg?t=1579635993",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/332800/ss_ed9a7e583267f5d9ff58a34ab5ff2f1735fb7346.1920x1080.jpg?t=1579635993",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/332800/ss_37ca29be698a27080bcec8a8481d28dd53b43f2a.1920x1080.jpg?t=1579635993"
+      ],
+      "licao": "Corda não espera",
+      "mecanica": "Dar corda sem parar de vigiar",
+      "como_funciona": "Uma caixa de música prende um boneco que, solto, ninguém para. Ela perde corda a noite toda, e você dá corda segurando um botão numa câmera. Enquanto a mão está ali, ninguém olha o corredor.",
+      "o_que_levamos": "A onda apagou a lâmpada: 4 s de manivela, sem ver o mar",
+      "o_que_evitar": "Virar receita decorada: caixa, máscara, lanterna, caixa de novo",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Steam", "titulo": "Five Nights at Freddy's 2", "url": "https://store.steampowered.com/app/332800/", "data": "2026-12-24", "diz": "Lançado em 10/11/2014, preço R$ 16,59." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A332800%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "24.233 avaliações, 93% positivas." },
+        { "quem": "Wikipédia", "titulo": "Five Nights at Freddy's 2", "url": "https://en.wikipedia.org/wiki/Five_Nights_at_Freddy%27s_2", "data": "2026-11-29", "diz": "A lanterna precisa bater no corredor várias vezes, e a caixa de música precisa de corda o tempo todo, pela câmera." },
+        { "quem": "Freddy Fazbear's Pizza Wiki", "titulo": "Music Box", "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Music_Box", "data": "2026-12-24", "diz": "Uma placa avisa quando a corda está no fim. A corda acaba mais depressa a cada noite, e o ataque do boneco não tem defesa." },
+        { "quem": "Comunidade Steam", "titulo": "Críticas negativas de Five Nights at Freddy's 2", "url": "https://steamcommunity.com/app/332800/negativereviews/?browsefilter=mostrecent&p=1&l=english&filterLanguage=english", "data": "2026-12-24", "diz": "Crítica de 30/11/2026: a noite vira uma sequência decorada de caixa, máscara e lanterna por sete minutos." }
+      ]
+    },
+    {
+      "nome": "Darkest Dungeon", "grupo": "Luz como ferramenta", "appid": 262060, "loja": "https://store.steampowered.com/app/262060/",
+      "lancamento": "2016-01-19", "preco": "R$ 73,99", "avaliacoes": 143204, "pct_positivas": 91,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/262060/58cc9af814f8767242167a3f8ad013c1ac471074/header.jpg?t=1789168187",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/262060/ss_c9d41e74d574f6fa9bf53c0cf74f8430c2072cc2.1920x1080.jpg?t=1789168187",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/262060/ss_799c78932c87f2be0cbd45dd1b80ebd0a355e575.1920x1080.jpg?t=1789168187"
+      ],
+      "licao": "Escuro paga mais",
+      "mecanica": "Menos luz, mais perigo e mais prêmio",
+      "como_funciona": "A tocha começa em 100 e cai 6 pontos a cada trecho novo. Com luz alta, o grupo sofre menos e surpreende o inimigo. Com luz baixa, apanha mais e volta com mais tesouro.",
+      "o_que_levamos": "Pagar uma peça tira lanternas da parede, e o mar perto escurece",
+      "o_que_evitar": "Sorte que apaga horas de trabalho bem feito",
+      "confianca": "media",
+      "fontes": [
+        { "quem": "Steam", "titulo": "Darkest Dungeon", "url": "https://store.steampowered.com/app/262060/", "data": "2026-12-24", "diz": "Lançado em 19/01/2016, preço cheio R$ 73,99." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A262060%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "143.204 avaliações, 91% positivas." },
+        { "quem": "Darkest Dungeon Wiki", "titulo": "Light Meter", "url": "https://darkestdungeon.fandom.com/wiki/Light_Meter", "data": "2026-12-24", "diz": "A luz começa em 100 e perde 6 pontos em trecho novo, 1 em trecho conhecido. Pouca luz traz mais perigo, mais golpe crítico e mais tesouro." },
+        { "quem": "Comunidade Steam", "titulo": "Críticas negativas de Darkest Dungeon", "url": "https://steamcommunity.com/app/262060/negativereviews/?browsefilter=toprated&p=1&l=english&filterLanguage=english", "data": "2026-12-24", "diz": "Crítica de 23/11/2024: o plano é ótimo até a sorte estragar tudo. Das 19 que reunimos, 7 reclamam de sorte." }
+      ]
+    },
+    {
+      "nome": "DREDGE", "grupo": "Mar que dá medo", "appid": 1562430, "loja": "https://store.steampowered.com/app/1562430/",
+      "lancamento": "2023-03-30", "preco": "R$ 89,99", "avaliacoes": 49161, "pct_positivas": 95,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/header.jpg?t=1793158823",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/ss_1ec12a463daaad36d8675cb193f14a33a5025441.1920x1080.jpg?t=1793158823",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/ss_00ce76c4796919378af70f8b64897829e55745ba.1920x1080.jpg?t=1793158823"
+      ],
+      "licao": "A noite inventa obstáculo",
+      "mecanica": "Medo que põe perigo no caminho",
+      "como_funciona": "À noite, longe de cais e de luz, o pânico sobe. A partir do segundo estágio aparecem obstáculos fantasmas, navios falsos e olhos vermelhos. Perto de uma luz, o pânico volta a descer, devagar.",
+      "o_que_levamos": "No escuro, duas luzes iguais parecem barco e são asa",
+      "o_que_evitar": "Susto que perde a graça depois de três horas",
+      "confianca": "media",
+      "fontes": [
+        { "quem": "Steam", "titulo": "DREDGE", "url": "https://store.steampowered.com/app/1562430/", "data": "2026-12-24", "diz": "Lançado em 30/03/2023, preço cheio R$ 89,99. A loja avisa para ter cuidado com o cair da noite." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1562430%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "49.161 avaliações, 95% positivas." },
+        { "quem": "DREDGE Wiki", "titulo": "Panic", "url": "https://dredge.fandom.com/wiki/Panic", "data": "2026-12-24", "diz": "O pânico sobe à noite, longe de luz e cais. No estágio 2 surgem obstáculos e navios fantasmas. Uma noite inteira leva do estágio 0 ao 3." },
+        { "quem": "Comunidade Steam", "titulo": "Críticas negativas de DREDGE", "url": "https://steamcommunity.com/app/1562430/negativereviews/?browsefilter=toprated&p=1&l=english&filterLanguage=english", "data": "2026-12-24", "diz": "Crítica de 14/04/2023: as primeiras 2 ou 3 horas são as melhores, e depois o jogo despenca." }
+      ]
+    },
+    {
+      "nome": "SUNLESS SEA", "grupo": "Mar que dá medo", "appid": 304650, "loja": "https://store.steampowered.com/app/304650/",
+      "lancamento": "2015-02-06", "preco": "R$ 35,99", "avaliacoes": 7661, "pct_positivas": 83,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304650/header.jpg?t=1787828488",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304650/ss_8306631f4ab9919756b346f8a48b1d35ef29a8d4.1920x1080.jpg?t=1787828488",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304650/ss_8969a7855d1d5c73d01e9798f702cfe4ee7902fc.1920x1080.jpg?t=1787828488"
+      ],
+      "licao": "Luz também denuncia",
+      "mecanica": "Lanterna que acalma e entrega o navio",
+      "como_funciona": "De lanterna apagada, o terror da tripulação sobe. Acesa, ela segura o terror, gasta combustível e deixa o inimigo ver você de mais longe. O facho giratório de um farol também acalma.",
+      "o_que_levamos": "A luz também chama a mariposa: olhar demais acorda",
+      "o_que_evitar": "Ir e voltar pelas mesmas ilhas até perder o clima",
+      "confianca": "media",
+      "fontes": [
+        { "quem": "Steam", "titulo": "SUNLESS SEA", "url": "https://store.steampowered.com/app/304650/", "data": "2026-12-24", "diz": "Lançado em 06/02/2015, preço cheio R$ 35,99." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A304650%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "7.661 avaliações, 83% positivas." },
+        { "quem": "Sunless Sea Wiki", "titulo": "Terror", "url": "https://sunlesssea.fandom.com/wiki/Terror", "data": "2026-12-24", "diz": "Navegar de luz apagada aumenta o terror. Luz acesa custa combustível e segura o aumento, assim como boia ou o cone giratório de um farol." },
+        { "quem": "Sunless Sea Wiki", "titulo": "Combat", "url": "https://sunlesssea.fandom.com/wiki/Combat", "data": "2026-12-24", "diz": "Com a luz ligada, o inimigo enxerga o navio de mais longe. Para fugir, o conselho é apagar." },
+        { "quem": "PC Gamer", "titulo": "Sunless Sea review", "url": "https://www.pcgamer.com/sunless-sea-review/", "data": "2015-02-11", "diz": "Nota 80. Reclama que voltar às mesmas ilhas deixa a história mecânica e desgasta o clima." }
+      ]
+    },
+    {
+      "nome": "Static Dread: The Lighthouse", "grupo": "Mar que dá medo", "appid": 3298940, "loja": "https://store.steampowered.com/app/3298940/",
+      "lancamento": "2025-08-06", "preco": "R$ 25,95", "avaliacoes": 1479, "pct_positivas": 90,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3298940/392544f82e0fe693148652c8e1e362e880a6fb18/header.jpg?t=1795529063",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3298940/9b9e1107c78d36d3979d8a39d3102ace676282b6/ss_9b9e1107c78d36d3979d8a39d3102ace676282b6.1920x1080.jpg?t=1795529063",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3298940/5aa303fef00771e9927e12c8885987c817f74ce1/ss_5aa303fef00771e9927e12c8885987c817f74ce1.1920x1080.jpg?t=1795529063"
+      ],
+      "licao": "A voz vem antes",
+      "mecanica": "Orientar navio por rádio, mapa e papel",
+      "como_funciona": "O faroleiro sintoniza o navio, confere o documento e escolhe o porto certo pela rota mais segura. Toda noite muda alguma regra. No meio disso, ele religa o gerador, atende a porta e briga com o sono.",
+      "o_que_levamos": "Um apito de um lado anuncia o barco antes da luz",
+      "o_que_evitar": "Quinze noites: teve quem largasse na décima",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Steam", "titulo": "Static Dread: The Lighthouse", "url": "https://store.steampowered.com/app/3298940/", "data": "2026-12-24", "diz": "Lançado em 06/08/2025, preço cheio R$ 25,95. Um faroleiro guia navios até o porto pelo rádio." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A3298940%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "1.479 avaliações, 90% positivas." },
+        { "quem": "GamingTrend", "titulo": "Static Dread: The Lighthouse review", "url": "https://gamingtrend.com/reviews/static-dread-the-lighthouse-review-beckoning-from-the-brine", "data": "2025-08-06", "diz": "Nota 70. Elogia a regra nova por noite. Reclama do terror fraco e de comer e beber a cada poucos minutos para não dormir." },
+        { "quem": "Comunidade Steam", "titulo": "Críticas negativas de Static Dread", "url": "https://steamcommunity.com/app/3298940/negativereviews/?browsefilter=toprated&p=1&l=english&filterLanguage=english", "data": "2026-12-24", "diz": "Crítica de 08/03/2026: são 15 dias, e no décimo a pessoa já estava farta e largou." }
+      ]
+    },
+    {
+      "nome": "Iron Lung", "grupo": "Mar que dá medo", "appid": 1846170, "loja": "https://store.steampowered.com/app/1846170/",
+      "lancamento": "2022-03-09", "preco": "R$ 26,49", "avaliacoes": 10375, "pct_positivas": 92,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846170/header.jpg?t=1791916490",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846170/ss_8f6028d45627c23f4818e881860aec6ef029fbbf.1920x1080.jpg?t=1791916490",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846170/ss_2356416dc8749fb2ec956e83b7b714dab974b69a.1920x1080.jpg?t=1791916490"
+      ],
+      "licao": "O que falta assusta",
+      "mecanica": "Navegar às cegas, por mapa e foto",
+      "como_funciona": "A única janela do submarino fica fechada. Você segue um mapa incompleto, sensores e som, e tira fotos granuladas para saber o que há lá fora. Cabe em menos de uma hora.",
+      "o_que_levamos": "Fora do facho, só três luzinhas, apito e vulto",
+      "o_que_evitar": "Cobrar US$ 7,99 por 45 minutos sem volta",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Steam", "titulo": "Iron Lung", "url": "https://store.steampowered.com/app/1846170/", "data": "2026-12-24", "diz": "Lançado em 09/03/2022, preço cheio R$ 26,49. Navegação só por mapa incompleto, sensores, som e câmera. Feito para acabar em menos de uma hora." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1846170%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "10.375 avaliações, 92% positivas." },
+        { "quem": "Comunidade Steam", "titulo": "Críticas negativas de Iron Lung", "url": "https://steamcommunity.com/app/1846170/negativereviews/?browsefilter=toprated&p=1&l=english&filterLanguage=english", "data": "2026-12-24", "diz": "Crítica de 09/12/2024: US$ 7,99 por um jogo de 45 minutos, sem motivo para jogar de novo. Das 18 que reunimos, 5 reclamam de duração ou preço." }
+      ]
+    },
+    {
+      "nome": "Papers, Please", "grupo": "Ofício solitário e ritual", "appid": 239030, "loja": "https://store.steampowered.com/app/239030/",
+      "lancamento": "2013-08-08", "preco": "R$ 32,99", "avaliacoes": 74006, "pct_positivas": 97,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/header.jpg?t=1678266428",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_4b50458fbc4afe2917803b59a35afb3e5d61c960.1920x1080.jpg?t=1678266428",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_9a3659d39c5099e2e1689a83d90adb0c985bf7a0.1920x1080.jpg?t=1678266428"
+      ],
+      "licao": "Um dia, uma regra",
+      "mecanica": "Regra nova a cada dia de trabalho",
+      "como_funciona": "O gesto é sempre conferir papel e carimbar. O que muda é a lista: no dia 2, estrangeiro entra só com passaporte; no dia 3, precisa também de um bilhete que vale só naquela data.",
+      "o_que_levamos": "Cada noite da primeira lua, até a 7, traz novidade",
+      "o_que_evitar": "Rotina que só atrasa a história",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Steam", "titulo": "Papers, Please", "url": "https://store.steampowered.com/app/239030/", "data": "2026-12-24", "diz": "Lançado em 08/08/2013, preço cheio R$ 32,99." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A239030%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "74.006 avaliações, 97% positivas." },
+        { "quem": "Wikipédia", "titulo": "Papers, Please", "url": "https://en.wikipedia.org/wiki/Papers,_Please", "data": "2026-12-18", "diz": "A cada dia o jogador recebe regras de entrada, que ficam mais difíceis com o tempo." },
+        { "quem": "Papers Please Wiki", "titulo": "Day 2", "url": "https://papersplease.fandom.com/wiki/Day_2", "data": "2026-12-24", "diz": "No dia 2, estrangeiro com passaporte válido passa a poder entrar." },
+        { "quem": "Papers Please Wiki", "titulo": "Day 3", "url": "https://papersplease.fandom.com/wiki/Day_3", "data": "2026-12-24", "diz": "Depois do ataque do dia 2, todo estrangeiro precisa de um bilhete de entrada, válido só para aquela data." },
+        { "quem": "GamingBolt", "titulo": "Papers, Please Review", "url": "https://gamingbolt.com/papers-please-review", "data": "2013-08-16", "diz": "Nota 8,5. Nos pontos fracos: fica repetitivo para quem só quer chegar às partes boas da história." }
+      ]
+    },
+    {
+      "nome": "Firewatch", "grupo": "Ofício solitário e ritual", "appid": 383870, "loja": "https://store.steampowered.com/app/383870/",
+      "lancamento": "2016-02-09", "preco": "R$ 59,99", "avaliacoes": 94689, "pct_positivas": 90,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383870/41a7d0ff4c2dab4ed69c53c9a29c931e6f62948d/header.jpg?t=1755789801",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383870/ss_570bc87288b5ab4e235ba270e1d2ae30312d5b82.1920x1080.jpg?t=1755789801",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383870/ss_c7e16bc8d5a6d40ab1f7c339395d26d8f6eb57ff.1920x1080.jpg?t=1755789801"
+      ],
+      "licao": "A voz faz companhia",
+      "mecanica": "Conversar pelo rádio enquanto se trabalha",
+      "como_funciona": "Henry vigia a floresta sozinho. Quem está com ele é Delilah, só pela voz do rádio: ela passa tarefas, puxa conversa, e você escolhe a resposta ou fica calado. As escolhas mudam o tom entre os dois.",
+      "o_que_levamos": "Caixinha de música e apito fazem companhia; ninguém fala",
+      "o_que_evitar": "Mistério comprido com final apressado",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Steam", "titulo": "Firewatch", "url": "https://store.steampowered.com/app/383870/", "data": "2026-12-24", "diz": "Lançado em 09/02/2016, preço R$ 59,99. A única companhia é a pessoa do outro lado do rádio." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A383870%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "94.689 avaliações, 90% positivas." },
+        { "quem": "Wikipédia", "titulo": "Firewatch", "url": "https://en.wikipedia.org/wiki/Firewatch", "data": "2026-12-18", "diz": "O rádio é o único contato, e dá para não responder. O final dividiu a crítica: parte achou abrupto ou pouco satisfatório." }
+      ]
+    },
+    {
+      "nome": "No, I'm not a Human", "grupo": "Ofício solitário e ritual", "appid": 3180070, "loja": "https://store.steampowered.com/app/3180070/",
+      "lancamento": "2025-09-15", "preco": "R$ 46,99", "avaliacoes": 29235, "pct_positivas": 93,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3180070/bd0f5b797769bd293ce0a05690e361853e7060d2/header_alt_assets_0.jpg?t=1797610692",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3180070/20a1516849b25cb3e1de4609642510f8d8375122/ss_20a1516849b25cb3e1de4609642510f8d8375122.1920x1080.jpg?t=1797610692",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3180070/c29456566294430d2f5ac95cd4e97e09765acdd1/ss_c29456566294430d2f5ac95cd4e97e09765acdd1.1920x1080.jpg?t=1797610692"
+      ],
+      "licao": "Nem todo pedido presta",
+      "mecanica": "Descobrir quem finge pedir ajuda",
+      "como_funciona": "Toda noite alguém bate e pede abrigo. A TV ensina um sinal novo por dia, como dente perfeito ou unha suja. A energia do dia é contada, e gente de verdade também pode ter o sinal.",
+      "o_que_levamos": "Duas luzes da mesma cor entregam a mariposa",
+      "o_que_evitar": "Pista que não segue regra: acertar vira sorte",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Steam", "titulo": "No, I'm not a Human", "url": "https://store.steampowered.com/app/3180070/", "data": "2026-12-24", "diz": "Lançado em 15/09/2025, preço cheio R$ 46,99. A ordem é deixar entrar só humanos." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A3180070%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "29.235 avaliações, 93% positivas." },
+        { "quem": "Wikipédia", "titulo": "No, I'm Not a Human", "url": "https://en.wikipedia.org/wiki/No,_I%27m_Not_a_Human", "data": "2026-11-10", "diz": "Um sinal novo por dia, na televisão. Humanos também podem ter alguns sinais, e a energia de cada dia é limitada." },
+        { "quem": "Comunidade Steam", "titulo": "Críticas negativas de No, I'm not a Human", "url": "https://steamcommunity.com/app/3180070/negativereviews/?browsefilter=toprated&p=1&l=english&filterLanguage=english", "data": "2026-12-24", "diz": "Crítica de 16/09/2025: a dedução não segue a lógica do jogo, e saber quem é quem vira acaso. Das 20 que reunimos, 4 reclamam de sorte." }
+      ]
+    },
+    {
+      "nome": "Not For Broadcast", "grupo": "Ofício solitário e ritual", "appid": 1147550, "loja": "https://store.steampowered.com/app/1147550/",
+      "lancamento": "2022-01-25", "preco": "R$ 73,99", "avaliacoes": 10424, "pct_positivas": 94,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147550/header.jpg?t=1775228781",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147550/ss_ff7034a33c8dc1bbc25390118200c8c0991810fb.1920x1080.jpg?t=1775228781",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147550/ss_4ebe37776f49bed6d48a6fa66559d0d0b00fa582.1920x1080.jpg?t=1775228781"
+      ],
+      "licao": "Três tarefas, duas mãos",
+      "mecanica": "Operar uma mesa ao vivo",
+      "como_funciona": "Você escolhe a câmera, cobre palavrão com um bipe e corrige a interferência, tudo junto. O que você corta vai ao ar dois segundos depois. Errar derruba a audiência, e audiência zerada encerra o programa.",
+      "o_que_levamos": "Onda, sino e barco pedem a mesma luz: um sempre espera",
+      "o_que_evitar": "Parte entre turnos feita só de texto parado",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Steam", "titulo": "Not For Broadcast", "url": "https://store.steampowered.com/app/1147550/", "data": "2026-12-24", "diz": "Versão final em 25/01/2022, preço cheio R$ 73,99." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1147550%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "10.424 avaliações, 94% positivas." },
+        { "quem": "Wikipédia", "titulo": "Not For Broadcast", "url": "https://en.wikipedia.org/wiki/Not_For_Broadcast", "data": "2026-12-11", "diz": "Escolher a câmera, cobrir palavrão e corrigir interferência, com dois segundos de atraso. Audiência em zero é derrota." },
+        { "quem": "GameGrin", "titulo": "Not For Broadcast Review", "url": "https://www.gamegrin.com/reviews/not-for-broadcast-review", "data": "2022-02-01", "diz": "Nota 9,5. Uma das poucas queixas: entre as transmissões, a história é tela parada com texto, sem a força do estúdio." }
+      ]
+    },
+    {
+      "nome": "Vampire Survivors", "grupo": "Só mais uma partida", "appid": 1794680, "loja": "https://store.steampowered.com/app/1794680/",
+      "lancamento": "2022-10-20", "preco": "R$ 12,99", "avaliacoes": 254996, "pct_positivas": 98,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/2ca07b690dde645771125ed9d9206c4c5fde4dd4/header.jpg?t=1797451797",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/ss_054159adc52856d066d48bda02866da524c43439.1920x1080.jpg?t=1797451797",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/ss_6c55afe36be2a7784bf18cb9b3218321ae2d10e5.1920x1080.jpg?t=1797451797"
+      ],
+      "licao": "Um comando basta",
+      "mecanica": "Só andar; a arma atira sozinha",
+      "como_funciona": "Você só move o personagem, e as armas disparam sozinhas. Subir de nível oferece três ou quatro melhorias, e você fica com uma. A fase tem hora para acabar: 15, 20 ou 30 minutos.",
+      "o_que_levamos": "A mão só aponta; vidro, boia e bote trabalham sozinhos",
+      "o_que_evitar": "Deixar o jogador só olhando número subir",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Steam", "titulo": "Vampire Survivors", "url": "https://store.steampowered.com/app/1794680/", "data": "2026-12-24", "diz": "Versão final em 20/10/2022, preço cheio R$ 12,99. O objetivo é sobreviver até o amanhecer." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1794680%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "254.996 avaliações, 98% positivas." },
+        { "quem": "Wikipédia", "titulo": "Vampire Survivors", "url": "https://en.wikipedia.org/wiki/Vampire_Survivors", "data": "2026-12-21", "diz": "As armas atacam sozinhas. Cada nível oferece três ou quatro melhorias. O limite da fase é de 15, 20 ou 30 minutos." },
+        { "quem": "Comunidade Steam", "titulo": "Críticas negativas de Vampire Survivors", "url": "https://steamcommunity.com/app/1794680/negativereviews/?browsefilter=toprated&p=1&l=english&filterLanguage=english", "data": "2026-12-24", "diz": "Crítica de 02/12/2022: não há controle sobre os ataques. Crítica de 28/04/2024: é um jogo que não se joga, mas prende." },
+        { "quem": "Comunidade Steam", "titulo": "Críticas negativas recentes de Vampire Survivors", "url": "https://steamcommunity.com/app/1794680/negativereviews/?browsefilter=mostrecent&p=1&l=english&filterLanguage=english", "data": "2026-12-24", "diz": "Crítica de 17/12/2026: a sensação é de só olhar número subir na tela." }
+      ]
+    },
+    {
+      "nome": "Nodebuster", "grupo": "Só mais uma partida", "appid": 3107330, "loja": "https://store.steampowered.com/app/3107330/",
+      "lancamento": "2024-08-13", "preco": "R$ 10,49", "avaliacoes": 14022, "pct_positivas": 97,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3107330/header.jpg?t=1746551295",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3107330/ss_e3142b38150fbc49492892fdaae6e4e76f1207a3.1920x1080.jpg?t=1746551295",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3107330/ss_1d341bdf6f45eb492a3e1aa75c24a241668e319f.1920x1080.jpg?t=1746551295"
+      ],
+      "licao": "Passar já é agir",
+      "mecanica": "O cursor age sozinho onde passa",
+      "como_funciona": "A mira segue o mouse e atira sozinha, em intervalos, no que estiver embaixo dela. O que cai vira moeda, e a árvore vende dano, vida e mira maior. A crítica terminou em pouco mais de quatro horas.",
+      "o_que_levamos": "Passar o facho já acha o barco; não há botão",
+      "o_que_evitar": "Última hora que se joga sozinha",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Steam", "titulo": "Nodebuster", "url": "https://store.steampowered.com/app/3107330/", "data": "2026-12-24", "diz": "Lançado em 13/08/2024, preço cheio R$ 10,49. A própria loja diz que é curto e experimental." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A3107330%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "14.022 avaliações, 97% positivas." },
+        { "quem": "The Mancunion", "titulo": "Nodebuster review: A short and sweet incremental game", "url": "https://mancunion.com/2025/05/08/nodebuster-review-a-short-and-sweet-incremental-game/", "data": "2025-05-08", "diz": "A mira atira sozinha em intervalos regulares. Terminou o jogo em pouco mais de quatro horas." },
+        { "quem": "Comunidade Steam", "titulo": "Críticas negativas de Nodebuster", "url": "https://steamcommunity.com/app/3107330/negativereviews/?browsefilter=toprated&p=1&l=english&filterLanguage=english", "data": "2026-12-24", "diz": "Crítica de 14/03/2025: o jogo tem 3 horas, e os últimos 45 minutos se jogam sozinhos. A de 16/09/2024 diz o mesmo da última hora." }
+      ]
+    },
+    {
+      "nome": "Ballionaire", "grupo": "Só mais uma partida", "appid": 2667120, "loja": "https://store.steampowered.com/app/2667120/",
+      "lancamento": "2024-12-10", "preco": "R$ 41,99", "avaliacoes": 2439, "pct_positivas": 85,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667120/header.jpg?t=1794830863",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667120/ss_13638183753bc69e719b8a1f6691c46d6e37ffee.1920x1080.jpg?t=1794830863",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667120/ss_5f836f54098937cc0acbd1c2db4e7d7418750fdc.1920x1080.jpg?t=1794830863"
+      ],
+      "licao": "Três cartas, uma fica",
+      "mecanica": "Escolher uma peça entre três por rodada",
+      "como_funciona": "A bola cai, bate nos pinos e rende dinheiro. Depois aparecem três pinos novos, e você prende um no tabuleiro para sempre. A meta sobe a cada etapa, e o tabuleiro vira uma máquina só sua.",
+      "o_que_levamos": "De manhã, três peças para o farol; leva uma, perde duas",
+      "o_que_evitar": "Liberar peça ruim que só atrapalha o sorteio",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Steam", "titulo": "Ballionaire", "url": "https://store.steampowered.com/app/2667120/", "data": "2026-12-24", "diz": "Lançado em 10/12/2024, preço cheio R$ 41,99." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A2667120%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "2.439 avaliações, 85% positivas." },
+        { "quem": "Wikipédia", "titulo": "Ballionaire", "url": "https://en.wikipedia.org/wiki/Ballionaire", "data": "2026-10-16", "diz": "Depois de cada vez, o jogador escolhe um entre três pinos e o prende no tabuleiro. A meta de dinheiro sempre sobe." },
+        { "quem": "Comunidade Steam", "titulo": "Críticas negativas de Ballionaire", "url": "https://steamcommunity.com/app/2667120/negativereviews/?browsefilter=toprated&p=1&l=english&filterLanguage=english", "data": "2026-12-24", "diz": "Crítica de 01/02/2025: vale mais não liberar peça nova, porque o sorteio fica pior. Das 19 que reunimos, 5 reclamam de sorte." }
+      ]
+    },
+    {
+      "nome": "20 Minutes Till Dawn", "grupo": "Só mais uma partida", "appid": 1966900, "loja": "https://store.steampowered.com/app/1966900/",
+      "lancamento": "2023-06-08", "preco": "R$ 16,99", "avaliacoes": 28030, "pct_positivas": 89,
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966900/header.jpg?t=1785102761",
+      "imagens": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966900/ss_0ee0797519f432d01614ff20027ccbf4568255b7.1920x1080.jpg?t=1785102761",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966900/ss_9c6155d820182d5f2e3298f38011e61cbd5f5966.1920x1080.jpg?t=1785102761"
+      ],
+      "licao": "Amanhecer é vitória",
+      "mecanica": "Aguentar no escuro até o relógio zerar",
+      "como_funciona": "A partida normal dura vinte minutos. No começo se enxerga pouco: dos monstros, só os olhos, até eles entrarem no seu campo de visão. A cada nível aparecem quatro melhorias, e você escolhe uma.",
+      "o_que_levamos": "Chegar ao amanhecer; a chave no rochedo mostra quanto falta",
+      "o_que_evitar": "Morrer no último minuto e não levar nada",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Steam", "titulo": "20 Minutes Till Dawn", "url": "https://store.steampowered.com/app/1966900/", "data": "2026-12-24", "diz": "Versão final em 08/06/2023, preço cheio R$ 16,99. A loja pede para sobreviver à noite." },
+        { "quem": "Steam", "titulo": "Total de avaliações", "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1966900%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22english%22%2C%22country_code%22%3A%22BR%22%7D%2C%22data_request%22%3A%7B%22include_reviews%22%3Atrue%7D%7D", "data": "2026-12-24", "diz": "28.030 avaliações, 89% positivas." },
+        { "quem": "Wikipédia", "titulo": "20 Minutes Till Dawn", "url": "https://en.wikipedia.org/wiki/20_Minutes_Till_Dawn", "data": "2026-11-07", "diz": "Vinte minutos no modo normal e dez no rápido. No escuro, só os olhos dos monstros aparecem. Cada nível oferece quatro melhorias." },
+        { "quem": "Comunidade Steam", "titulo": "Críticas negativas de 20 Minutes Till Dawn", "url": "https://steamcommunity.com/app/1966900/negativereviews/?browsefilter=mostrecent&p=1&l=english&filterLanguage=english", "data": "2026-12-24", "diz": "Crítica de 22/12/2026: a rodada é repetitiva, e morrer faltando menos de um minuto não rende nada." }
+      ]
+    }
+  ],
+  "padroes": [
+    { "padrao": "Luz tem preço: gasta pilha, tocha ou combustível, ou chama quem não devia vir.", "jogos": ["Alan Wake", "Amnesia: The Bunker", "SUNLESS SEA", "Darkest Dungeon"] },
+    { "padrao": "O perigo avisa antes, com relógio, som ou placa, e dá tempo de responder.", "jogos": ["Mini Motorways", "Five Nights at Freddy's 2", "Amnesia: The Bunker", "Dome Keeper"] },
+    { "padrao": "O gesto é um só; o que muda é a regra, o mapa ou a peça.", "jogos": ["Papers, Please", "Mini Metro", "Vampire Survivors", "Nodebuster", "Ballionaire"] },
+    { "padrao": "Cuidar de uma coisa é largar a outra: a atenção é o recurso.", "jogos": ["Dome Keeper", "Five Nights at Freddy's 2", "Not For Broadcast", "911 Operator", "Static Dread: The Lighthouse"] },
+    { "padrao": "Repetir cansa: ao menos 61 das 350 críticas negativas que reunimos reclamam disso.", "jogos": ["911 Operator", "Wall World", "DREDGE", "Alan Wake", "Dome Keeper", "Thronefall", "Nodebuster", "No, I'm not a Human", "Static Dread: The Lighthouse"] },
+    { "padrao": "Quando a sorte decide no lugar do jogador, ele reclama: ao menos 40 de 350 críticas.", "jogos": ["Mini Motorways", "Darkest Dungeon", "Wall World", "Mini Metro", "Ballionaire", "No, I'm not a Human"] }
+  ],
+  "lacunas": [
+    "Quanto tempo de luz um barco precisa para reagir: não achamos esse número em nenhum dos 24.",
+    "Em 24/12 o endereço de avaliações da Steam falhou. Usamos a contagem da loja; o histograma dá de 2% a 14% a mais.",
+    "SUNLESS SEA, Papers, Please, Firewatch e Not For Broadcast têm aviso de conteúdo na comunidade; o que evitar veio da imprensa ou da Wikipédia.",
+    "Queixas contadas por palavra em 350 críticas negativas de 20 jogos, das mais votadas e das recentes, em inglês: não é amostra geral.",
+    "Nenhum dos 24 tem alguém que anda atrás de um facho guiado à mão; a resposta só sai testando.",
+    "Luigi's Mansion ficou fora: não está na Steam, e não há total de avaliações para conferir.",
+    "Preço é o cheio. No dia da leitura havia promoção, e 21 dos 24 custavam menos.",
+    "Data é a da versão final. Ao menos seis venderam antes em acesso antecipado, como Thronefall, Mini Metro, Vampire Survivors e Darkest Dungeon."
+  ]
+}

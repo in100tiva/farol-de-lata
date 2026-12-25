@@ -1,0 +1,11 @@
+[package]
+name = "rochedo"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+forja = { path = "../forja" }
+
+[dev-dependencies]
+vitrine = { path = "../vitrine" }

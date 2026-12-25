@@ -1,0 +1,11 @@
+/target/
+# O jogo pronto, as fotos de conferir e as partidas de quem joga daqui.
+/pronto/
+/saida/
+/provas/
+/fotos-do-robo/
+/rascunho/
+/docs/pesquisa/rascunho/
+# Só valem na máquina de cada um.
+/.cargo/
+/.claude/

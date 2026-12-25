@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- Desenhos do tema. "emblema" é a marca do nosso jogo, enquanto ele não tem a sua. "solto-1", "solto-2"... é o que ficou
+       largado em cima da mesa: quadro.js põe cada um onde sobrou lugar, no tamanho do viewBox. -->
+  <defs>
+    <linearGradient id="aco" x2="0" y2="1"><stop stop-color="oklch(.95 .004 250)"/><stop offset=".45" stop-color="oklch(.86 .006 250)"/><stop offset=".55" stop-color="oklch(.80 .008 250)"/><stop offset="1" stop-color="oklch(.88 .006 250)"/></linearGradient>
+    <linearGradient id="cabo" x2="0" y2="1"><stop stop-color="oklch(.62 .008 255)"/><stop offset=".22" stop-color="oklch(.96 .003 250)"/><stop offset=".55" stop-color="oklch(.70 .008 255)"/><stop offset="1" stop-color="oklch(.42 .012 260)"/></linearGradient>
+    <filter id="sombra-na-mesa" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="7"/></filter>
+    <pattern id="paica" width="24" height="90" patternUnits="userSpaceOnUse"><path stroke="oklch(.32 .012 260)" stroke-width="1.500" d="M.800 0v26M6.800 0v12M12.800 0v18M18.800 0v12"/></pattern>
+    <pattern id="reticula" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="13" cy="13" r="8.500" fill="oklch(.28 .012 260)"/></pattern>
+    <pattern id="recartilha" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path stroke="oklch(.30 .012 260 / .55)" stroke-width="2.200" d="M0 0h7M0 0v7"/></pattern>
+  </defs>
+  <symbol id="emblema" viewBox="0 0 32 24"><g fill="none" stroke="currentColor" stroke-width="2.400"><circle cx="16" cy="12" r="7"/><path d="M16 0v24M4 12h24"/></g><circle cx="16" cy="12" r="2.600" fill="currentColor"/></symbol>
+
+  <!-- régua de aço -->
+  <symbol id="solto-1" viewBox="0 0 1180 190"><g transform="rotate(-4 590 95)">
+    <rect x="22" y="62" width="1140" height="84" rx="3" fill="oklch(.3 .03 250 / .42)" filter="url(#sombra-na-mesa)"/><rect x="20" y="50" width="1140" height="84" rx="3" fill="url(#aco)"/><path d="M20 51.500h1140" stroke="white" stroke-width="2"/><path d="M20 133h1140" stroke="oklch(.60 .010 255)" stroke-width="2"/>
+    <svg x="60" y="50" width="1090" height="84" viewBox="0 0 1090 84"><rect width="1090" height="40" fill="url(#paica)"/><g font-family="var(--letra-texto)" font-size="21" font-weight="700" fill="oklch(.28 .012 260)"><text x="98" y="47">4</text><text x="194" y="47">8</text><text x="290" y="47">12</text><text x="386" y="47">16</text><text x="482" y="47">20</text><text x="578" y="47">24</text><text x="674" y="47">28</text><text x="770" y="47">32</text><text x="866" y="47">36</text><text x="962" y="47">40</text><text x="1058" y="47">44</text></g></svg>
+    <circle cx="40" cy="92" r="9" fill="var(--mesa)" stroke="oklch(.60 .010 255)" stroke-width="2"/></g></symbol>
+
+  <!-- estilete -->
+  <symbol id="solto-2" viewBox="0 0 640 200"><g transform="rotate(11 320 100)">
+    <path d="M30 96h420l150 34-150 6H30z" transform="translate(4 14)" fill="oklch(.3 .03 250 / .42)" filter="url(#sombra-na-mesa)"/>
+    <path d="M462 88 604 112 598 118H462z" fill="oklch(.90 .004 250)" stroke="oklch(.55 .010 255)" stroke-width="1.500"/><path d="M470 112l128 5" stroke="white" stroke-width="2.500"/>
+    <rect x="26" y="82" width="330" height="40" rx="8" fill="url(#cabo)"/><rect x="356" y="80" width="84" height="44" rx="3" fill="url(#cabo)"/><rect x="356" y="80" width="84" height="44" rx="3" fill="url(#recartilha)"/><path d="M440 82l28 6v30l-28 5z" fill="url(#cabo)"/><path d="M70 82v40M78 82v40" stroke="oklch(.36 .012 260 / .6)" stroke-width="2"/></g></symbol>
+
+  <!-- rolo de fita crepe, com a ponta puxada -->
+  <symbol id="solto-3" viewBox="0 0 420 330">
+    <circle cx="172" cy="178" r="138" fill="oklch(.3 .03 250 / .42)" filter="url(#sombra-na-mesa)"/>
+    <path d="M164 26 396 34l-7 9 8 10-9 9 8 9-9 8-225-4z" fill="var(--papel)" stroke="oklch(.76 .06 84)" stroke-width="1.500"/>
+    <circle cx="164" cy="164" r="138" fill="oklch(.86 .055 86)"/><g fill="none" stroke="oklch(.70 .06 82 / .55)" stroke-width="1.400"><circle cx="164" cy="164" r="132"/><circle cx="164" cy="164" r="124"/><circle cx="164" cy="164" r="117"/><circle cx="164" cy="164" r="109"/><circle cx="164" cy="164" r="102"/><circle cx="164" cy="164" r="95"/></g>
+    <circle cx="164" cy="164" r="88" fill="oklch(.62 .05 68)"/><circle cx="164" cy="164" r="79" fill="oklch(.80 .014 245)"/><path d="M164 85a79 79 0 0 1 79 79 82 82 0 0 0-158 0 79 79 0 0 1 79-79z" fill="oklch(.3 .03 250 / .34)"/><path d="M66 74a132 132 0 0 1 84-41" fill="none" stroke="white" stroke-width="5" stroke-linecap="round" opacity=".55"/></symbol>
+
+  <!-- conta-fios em cima de um pedaço de retícula -->
+  <symbol id="solto-4" viewBox="0 0 330 330"><g transform="rotate(-9 165 165)">
+    <rect x="48" y="62" width="236" height="236" rx="12" fill="oklch(.3 .03 250 / .46)" filter="url(#sombra-na-mesa)"/><path fill-rule="evenodd" d="M52 40h226q10 0 10 10v226q0 10-10 10H52q-10 0-10-10V50q0-10 10-10zm45 55v136h136V95z" fill="oklch(.26 .012 260)"/>
+    <rect x="97" y="95" width="136" height="136" fill="white"/><rect x="97" y="95" width="136" height="136" fill="url(#reticula)"/><path d="M97 95h136v136H97z" fill="none" stroke="oklch(.72 .008 255)" stroke-width="5"/><path d="M104 224 226 102v46l-76 76z" fill="white" opacity=".28"/>
+    <path d="M42 44h246" stroke="oklch(.55 .012 260)" stroke-width="3"/><g fill="none" stroke="oklch(.86 .006 250)" stroke-width="2"><path d="M97 88v-9M114 88v-6M131 88v-6M148 88v-6M165 88v-9M182 88v-6M199 88v-6M216 88v-6M233 88v-9"/></g><rect x="118" y="30" width="94" height="16" rx="6" fill="oklch(.42 .012 260)"/></g></symbol>
+
+  <!-- lápis azul, o que a câmera não vê -->
+  <symbol id="solto-5" viewBox="0 0 560 210"><g transform="rotate(-17 280 105)">
+    <path d="M20 96h400l70 16-70 16H20z" transform="translate(4 12)" fill="oklch(.3 .03 250 / .42)" filter="url(#sombra-na-mesa)"/><path d="M20 86h390v12H20z" fill="oklch(.86 .06 232)"/><path d="M20 97h390v13H20z" fill="oklch(.74 .10 232)"/><path d="M20 109h390v11H20z" fill="oklch(.60 .11 236)"/>
+    <path d="M410 86q12 6 0 12 12 6 0 12 12 5 0 10l66-15q6-2 0-4z" fill="oklch(.86 .05 78)"/><path d="M456 97.500l24 4.500q6 1.500 0 3l-24 5q5-6 0-12.500z" fill="oklch(.62 .12 236)"/><rect x="20" y="86" width="16" height="34" fill="oklch(.95 .01 240)"/></g></symbol>
+</svg>

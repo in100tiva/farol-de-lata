@@ -1,0 +1,437 @@
+{
+  "exemplo": "Dados inventados para mostrar o formato. Nenhum jogo, site ou número daqui é real.",
+  "lido_em": "2026-12-20",
+  "veredito": "Vale fazer como jogo de comunicação, não como jogo de corrida. Corrida pequena quase não passa de mil avaliações; jogo em que se fala e alguém obedece passa bem mais. O recorte: uma pessoa no banco do lado, quatro pilotos teimosos, trechos de menos de quatro minutos. Preço perto de US$ 10. O volante fica fora, porque volante põe o jogo na prateleira errada e triplica o trabalho. O maior risco é a piada acabar antes da primeira hora.",
+  "reguas": [
+    {
+      "nome": "Régua larga",
+      "conta": "Todo jogo com a etiqueta, lançado de janeiro de 2024 a junho de 2025. Acerto é passar de mil avaliações.",
+      "media": 3.8,
+      "fontes": [{ "quem": "Índice Inventado", "titulo": "Gêneros medidos em 2026", "url": "https://indice-inventado.invalid/generos", "data": "2026-09-14", "diz": "Na loja inteira, 3,8% dos jogos passam de mil avaliações." }]
+    },
+    {
+      "nome": "Régua dura",
+      "conta": "Cada acerto fica em um gênero só, sem marca famosa. Lançados em 2025, contados em janeiro.",
+      "fontes": [{ "quem": "Boletim Inventado", "titulo": "Balanço de 2025", "url": "https://boletim-inventado.invalid/balanco-2025", "data": "2026-01-19" }]
+    }
+  ],
+  "generos": [
+    {
+      "nome": "Cooperativo caótico",
+      "taxas": [12.6, 4.4],
+      "por_ano": "188 em 2025, 240 até set/2026",
+      "receita": "US$ 200 a 600 mil",
+      "preco": "US$ 7 a 12",
+      "equipe": "3 a 6 pessoas, 14 meses",
+      "leitura": "Vence quem faz a falha render risada em vídeo curto. Quase todos cabem em uma frase que começa por um verbo.",
+      "levamos": "A falha engraçada: carro no mato, cabra no capô, piloto olhando para você.",
+      "evitamos": "Depender de quatro amigos com a noite livre.",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Índice Inventado", "titulo": "Cooperativo caótico", "url": "https://indice-inventado.invalid/generos/cooperativo", "data": "2026-09-14" },
+        { "quem": "Boletim Inventado", "titulo": "Balanço de 2025", "url": "https://boletim-inventado.invalid/balanco-2025", "data": "2026-01-19" }
+      ]
+    },
+    {
+      "nome": "Comunicação",
+      "taxas": [9.8, 3.7],
+      "por_ano": "41 em 2025",
+      "receita": "US$ 150 a 400 mil",
+      "preco": "US$ 8 a 15",
+      "equipe": "2 a 3 pessoas, 10 meses",
+      "leitura": "Pouca gente faz, e o público volta com um amigo do lado. Os acertos têm um papel na mão de quem joga.",
+      "nosso": true,
+      "levamos": "A prateleira. O papel de notas aparece na capa e no primeiro segundo.",
+      "evitamos": "Exigir microfone. A nota sai por tecla, e quem quiser fala junto.",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Índice Inventado", "titulo": "Comunicação", "url": "https://indice-inventado.invalid/generos/comunicacao", "data": "2026-09-14", "diz": "9,8% passam de mil avaliações; só 41 lançamentos em 2025." },
+        { "quem": "Boletim Inventado", "titulo": "Balanço de 2025", "url": "https://boletim-inventado.invalid/balanco-2025", "data": "2026-01-19", "diz": "Comunicação: 3,7% de acerto na contagem dura." }
+      ]
+    },
+    {
+      "nome": "Direção de caminhão",
+      "taxas": [7.7, null],
+      "por_ano": "29 em 2025",
+      "receita": "US$ 100 a 300 mil",
+      "leitura": "O público é fiel e paga mais, mas pede mapa enorme e veículo com nome de verdade.",
+      "levamos": "A cabine como casa: rádio, bilhete no painel, santo pendurado.",
+      "evitamos": "Mapa grande.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Índice Inventado", "titulo": "Direção de caminhão", "url": "https://indice-inventado.invalid/generos/caminhao", "data": "2026-09-14" }]
+    },
+    {
+      "nome": "Festa no sofá",
+      "taxas": [6.9, 2.6],
+      "por_ano": "97 em 2025",
+      "receita": "US$ 60 a 250 mil",
+      "leitura": "Funciona quando se aprende olhando o outro jogar. O que tem tutorial longo some.",
+      "nosso": true,
+      "levamos": "Quem está do lado ajuda a ler, sem precisar de segundo controle.",
+      "evitamos": "Modo que só presta com mais gente.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Índice Inventado", "titulo": "Festa no sofá", "url": "https://indice-inventado.invalid/generos/festa", "data": "2026-09-14" }]
+    },
+    {
+      "nome": "Simulador de direção",
+      "taxas": [5.2, 1.4],
+      "por_ano": "163 em 2025",
+      "receita": "US$ 50 a 200 mil",
+      "leitura": "O dono de volante compara tudo com os grandes. Quem é pequeno perde na física.",
+      "levamos": "O respeito pela nota de verdade: número, lado e distância.",
+      "evitamos": "Brigar em física e em licença de carro.",
+      "confianca": "alta",
+      "fontes": [{ "quem": "Índice Inventado", "titulo": "Simulador de direção", "url": "https://indice-inventado.invalid/generos/simulador", "data": "2026-09-14" }]
+    },
+    {
+      "nome": "Ritmo",
+      "taxas": [4.9, 1.1],
+      "por_ano": "120 em 2025",
+      "leitura": "A mão aprende o tempo certo e quer repetir. Música licenciada come o lucro.",
+      "levamos": "A janela de tempo para dizer a nota.",
+      "evitamos": "Música de terceiros.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Índice Inventado", "titulo": "Ritmo", "url": "https://indice-inventado.invalid/generos/ritmo", "data": "2026-09-14" }]
+    },
+    {
+      "nome": "Corrida de arcade",
+      "taxas": [3.1, 0.6],
+      "por_ano": "214 em 2025, 260 até set/2026",
+      "receita": "US$ 20 a 90 mil",
+      "leitura": "É onde a ideia cairia por engano: muita gente lançando e pouca chance.",
+      "levamos": "A etiqueta, em segundo lugar.",
+      "evitamos": "Pôr um carro de lado na capa.",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Índice Inventado", "titulo": "Corrida de arcade", "url": "https://indice-inventado.invalid/generos/corrida", "data": "2026-09-14", "diz": "3,1% passam de mil avaliações." },
+        { "quem": "Boletim Inventado", "titulo": "Balanço de 2025", "url": "https://boletim-inventado.invalid/balanco-2025", "data": "2026-01-19", "diz": "Corrida de arcade: 0,6% na contagem dura." }
+      ]
+    },
+    {
+      "nome": "Corrida de kart",
+      "taxas": [2.2, null],
+      "estimada": true,
+      "por_ano": "58 em 2025",
+      "leitura": "Todos são comparados com o mesmo jogo famoso, e perdem.",
+      "levamos": "Nada.",
+      "evitamos": "Casco, turbo e pista em volta.",
+      "confianca": "baixa",
+      "fontes": [{ "quem": "Índice Inventado", "titulo": "Corrida de kart", "url": "https://indice-inventado.invalid/generos/kart", "data": "2026-09-14" }]
+    }
+  ],
+  "precos": {
+    "mede": "% com mil avaliações, por preço em US$",
+    "series": ["comunicação", "corrida"],
+    "faixas": [
+      { "faixa": "até 5", "valores": [3.1, "<2"] },
+      { "faixa": "5 a 10", "valores": [13.4, "<2"], "nossa": true },
+      { "faixa": "10 a 15", "valores": [14.2, 3.0] },
+      { "faixa": "15 a 20", "valores": [8.8, 4.1] },
+      { "faixa": "mais de 20", "valores": [6.0, 12.5] }
+    ],
+    "confianca": "media",
+    "fontes": [{ "quem": "Índice Inventado", "titulo": "Preço e chance", "url": "https://indice-inventado.invalid/precos", "data": "2026-09-14" }]
+  },
+  "mecanicas": [
+    {
+      "nome": "Orientar quem não vê",
+      "titulo": "Falar já é jogar",
+      "o_que_e": "Uma pessoa sabe o caminho e não controla nada. A outra controla e não sabe o caminho.",
+      "por_que_paga": "Uma regra só, sem conteúdo novo, e cada erro vira história para contar.",
+      "prova": "Torre Muda: 310 mil cópias em um ano, com 2 pessoas na equipe.",
+      "evidencia": "Alô, Base chegou a 5.120 avaliações com o mesmo truque ao contrário: quem joga escuta e obedece. Os dois mostram o papel na capa.",
+      "exemplos": [
+        { "jogo": "Torre Muda", "appid": 9000001, "avaliacoes": 8412, "pct_positivas": 94, "url": "https://loja-inventada.invalid/app/9000001", "lido_em": "2026-12-20" },
+        { "jogo": "Alô, Base", "appid": 9000002, "avaliacoes": 5120, "pct_positivas": 91, "url": "https://loja-inventada.invalid/app/9000002", "lido_em": "2026-12-20" }
+      ],
+      "custo": "baixo",
+      "encaixe": 10,
+      "motivo_encaixe": "É o jogo inteiro: o copiloto sabe a estrada, e o piloto tem o volante.",
+      "levamos": "O papel na frente de tudo e o volante fora do alcance.",
+      "evitamos": "Dar um freio de emergência ao jogador. Sem controle, a nota importa.",
+      "confianca": "alta",
+      "fontes": [
+        { "quem": "Boletim Inventado", "titulo": "Torre Muda, um ano depois", "url": "https://boletim-inventado.invalid/torre-muda", "data": "2026-05-08", "diz": "310 mil cópias em um ano, com 2 pessoas na equipe." },
+        { "quem": "Loja Inventada", "titulo": "Alô, Base", "url": "https://loja-inventada.invalid/app/9000002", "data": "2026-12-20" }
+      ]
+    },
+    {
+      "nome": "Nota escrita por quem joga",
+      "titulo": "A letra é sua",
+      "o_que_e": "O jogador prepara, com calma, a informação de que vai precisar com pressa.",
+      "por_que_paga": "A culpa do erro é de quem escreveu, e isso dá vontade de tentar de novo.",
+      "prova": "Carta Náutica 9: metade dos jogadores refaz o próprio mapa.",
+      "evidencia": "Em Carta Náutica 9, 52% de quem termina uma viagem volta para corrigir o mapa que desenhou.",
+      "exemplos": [
+        { "jogo": "Carta Náutica 9", "appid": 9000003, "avaliacoes": 3870, "pct_positivas": 96, "url": "https://loja-inventada.invalid/app/9000003", "lido_em": "2026-12-20" },
+        { "jogo": "Vento Contra", "appid": 9000004, "avaliacoes": 1460, "pct_positivas": 88, "url": "https://loja-inventada.invalid/app/9000004", "lido_em": "2026-12-20" }
+      ],
+      "custo": "medio",
+      "encaixe": 10,
+      "motivo_encaixe": "Copiloto de verdade faz isso: levanta o trecho devagar e canta depressa.",
+      "levamos": "O levantamento a 40 km/h antes de todo trecho.",
+      "evitamos": "Editor com menu. São símbolos grandes, um dedo cada.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Revista de Mentira", "titulo": "O mapa que ninguém entende", "url": "https://revista-de-mentira.invalid/mapa", "data": "2025-11-03", "diz": "52% refazem o mapa depois da primeira viagem." }]
+    },
+    {
+      "nome": "Obedecer ao pé da letra",
+      "titulo": "Obediência é piada",
+      "o_que_e": "O personagem cumpre a ordem exata, mesmo quando ela é burra.",
+      "por_que_paga": "A graça vem de regra, e não de cena feita à mão.",
+      "prova": "Alô, Base: 5.120 avaliações, e o vídeo mais visto é uma ordem errada.",
+      "exemplos": [
+        { "jogo": "Alô, Base", "appid": 9000002, "avaliacoes": 5120, "pct_positivas": 91, "url": "https://loja-inventada.invalid/app/9000002", "lido_em": "2026-12-20" },
+        { "jogo": "Meia-Noite no Posto", "appid": 9000005, "avaliacoes": 2230, "pct_positivas": 90, "url": "https://loja-inventada.invalid/app/9000005", "lido_em": "2026-12-20" }
+      ],
+      "custo": "baixo",
+      "encaixe": 9,
+      "motivo_encaixe": "O piloto não discute. Disse direita, é direita, com cabra ou sem cabra.",
+      "levamos": "Ele obedece, sai da estrada e só depois olha para você.",
+      "evitamos": "Piloto que se corrige sozinho: tira a graça e a culpa.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Revista de Mentira", "titulo": "Por que rimos de quem obedece", "url": "https://revista-de-mentira.invalid/obedece", "data": "2026-02-11" }]
+    },
+    {
+      "nome": "Janela curta para agir",
+      "titulo": "Atraso dá susto",
+      "o_que_e": "A ação certa só vale dentro de um intervalo pequeno.",
+      "por_que_paga": "Sobe a tensão sem fase nova: basta apertar o tempo.",
+      "prova": "Compasso Torto: 81% dos que perdem tentam de novo na hora.",
+      "exemplos": [
+        { "jogo": "Compasso Torto", "appid": 9000006, "avaliacoes": 2905, "pct_positivas": 93, "url": "https://loja-inventada.invalid/app/9000006", "lido_em": "2026-12-20" },
+        { "jogo": "Cozinha de Guerra", "appid": 9000007, "avaliacoes": 14380, "pct_positivas": 92, "url": "https://loja-inventada.invalid/app/9000007", "lido_em": "2026-12-20" }
+      ],
+      "custo": "medio",
+      "encaixe": 9,
+      "motivo_encaixe": "A nota tem hora: cedo ele esquece, tarde ele não vira.",
+      "levamos": "De 1,5 a 3 segundos antes da curva, com folga para errar um pouco.",
+      "evitamos": "Barra de tempo na tela. Quem avisa é a estrada.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Boletim Inventado", "titulo": "Perder e apertar de novo", "url": "https://boletim-inventado.invalid/compasso", "data": "2026-03-30", "diz": "81% recomeçam em menos de 5 segundos." }]
+    },
+    {
+      "nome": "Conserto contra o relógio",
+      "titulo": "Remendo conta história",
+      "o_que_e": "Entre uma fase e outra, há pouco tempo para consertar muita coisa.",
+      "por_que_paga": "O mesmo carro fica diferente a cada partida, sem modelo novo.",
+      "prova": "Mão de Graxa: 6.040 avaliações com uma oficina só.",
+      "exemplos": [
+        { "jogo": "Mão de Graxa", "appid": 9000008, "avaliacoes": 6040, "pct_positivas": 89, "url": "https://loja-inventada.invalid/app/9000008", "lido_em": "2026-12-20" },
+        { "jogo": "Caminhão da Madrugada", "appid": 9000009, "avaliacoes": 7215, "pct_positivas": 87, "url": "https://loja-inventada.invalid/app/9000009", "lido_em": "2026-12-20" }
+      ],
+      "custo": "medio",
+      "encaixe": 9,
+      "motivo_encaixe": "Dá respiro entre dois trechos e põe o erro de volta na mesa.",
+      "levamos": "60 segundos, 5 peças, uma tecla para cada.",
+      "evitamos": "Loja de peças. Remendo é fita, arame e pancada.",
+      "confianca": "alta",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Mão de Graxa", "url": "https://loja-inventada.invalid/app/9000008", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Clima que muda a pista",
+      "titulo": "Poeira vira fase",
+      "o_que_e": "O mesmo caminho fica outro com poeira, neblina, noite ou chuva.",
+      "por_que_paga": "Uma estrada vale por quatro.",
+      "prova": "Curva Cega: 4 climas em 6 estradas, 3.310 avaliações.",
+      "exemplos": [
+        { "jogo": "Curva Cega", "appid": 9000010, "avaliacoes": 3310, "pct_positivas": 85, "url": "https://loja-inventada.invalid/app/9000010", "lido_em": "2026-12-20" },
+        { "jogo": "Vento Contra", "appid": 9000004, "avaliacoes": 1460, "pct_positivas": 88, "url": "https://loja-inventada.invalid/app/9000004", "lido_em": "2026-12-20" }
+      ],
+      "custo": "medio",
+      "encaixe": 8,
+      "motivo_encaixe": "Quanto menos se vê, mais a nota vale.",
+      "levamos": "Quatro ralis, cada um com um jeito de tampar a estrada.",
+      "evitamos": "Física de lama. O clima mexe no que se vê, não no volante.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Curva Cega", "url": "https://loja-inventada.invalid/app/9000010", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Personagem com mania",
+      "titulo": "Mania pede truque",
+      "o_que_e": "Cada personagem distorce a regra de um jeito que se aprende a prever.",
+      "por_que_paga": "Quatro pessoas valem quatro dificuldades.",
+      "prova": "Meia-Noite no Posto: 90% positivas, com 6 fregueses teimosos.",
+      "exemplos": [
+        { "jogo": "Meia-Noite no Posto", "appid": 9000005, "avaliacoes": 2230, "pct_positivas": 90, "url": "https://loja-inventada.invalid/app/9000005", "lido_em": "2026-12-20" },
+        { "jogo": "Cozinha de Guerra", "appid": 9000007, "avaliacoes": 14380, "pct_positivas": 92, "url": "https://loja-inventada.invalid/app/9000007", "lido_em": "2026-12-20" }
+      ],
+      "custo": "baixo",
+      "encaixe": 8,
+      "motivo_encaixe": "Muda o jeito de cantar sem mudar a estrada.",
+      "levamos": "Quatro pilotos, um defeito cada, visível no corpo.",
+      "evitamos": "Barra de humor.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Meia-Noite no Posto", "url": "https://loja-inventada.invalid/app/9000005", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Fantasma de outro jogador",
+      "titulo": "Fantasma chama revanche",
+      "o_que_e": "A partida de outra pessoa corre junto com a sua, sem encostar.",
+      "por_que_paga": "Dá companhia sem servidor em tempo real.",
+      "prova": "Copa do Quintal: 1 em cada 3 partidas é contra fantasma.",
+      "exemplos": [
+        { "jogo": "Copa do Quintal", "appid": 9000011, "avaliacoes": 1890, "pct_positivas": 86, "url": "https://loja-inventada.invalid/app/9000011", "lido_em": "2026-12-20" },
+        { "jogo": "Compasso Torto", "appid": 9000006, "avaliacoes": 2905, "pct_positivas": 93, "url": "https://loja-inventada.invalid/app/9000006", "lido_em": "2026-12-20" }
+      ],
+      "custo": "medio",
+      "encaixe": 7,
+      "motivo_encaixe": "Cabe depois: ouvir a nota do amigo no mesmo trecho é engraçado.",
+      "levamos": "A página de notas de outra pessoa, para rir e copiar.",
+      "evitamos": "Placar mundial no lançamento.",
+      "confianca": "baixa",
+      "fontes": [{ "quem": "Boletim Inventado", "titulo": "Fantasmas no quintal", "url": "https://boletim-inventado.invalid/fantasma", "data": "2025-08-21" }]
+    },
+    {
+      "nome": "Dois jogadores no mesmo carro",
+      "titulo": "Dupla dobra a conta",
+      "o_que_e": "Uma pessoa dirige e a outra lê, pela internet.",
+      "por_que_paga": "Amigo chama amigo.",
+      "prova": "Dois no Volante: 41% das notas ruins falam de conexão.",
+      "exemplos": [
+        { "jogo": "Dois no Volante", "appid": 9000012, "avaliacoes": 980, "pct_positivas": 61, "url": "https://loja-inventada.invalid/app/9000012", "lido_em": "2026-12-20" },
+        { "jogo": "Cozinha de Guerra", "appid": 9000007, "avaliacoes": 14380, "pct_positivas": 92, "url": "https://loja-inventada.invalid/app/9000007", "lido_em": "2026-12-20" }
+      ],
+      "custo": "alto",
+      "encaixe": 5,
+      "motivo_encaixe": "Pede dirigir bem, que é o trabalho que cortamos.",
+      "levamos": "Nada agora. Talvez uma expansão.",
+      "evitamos": "Prometer dupla na página da loja.",
+      "confianca": "alta",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Dois no Volante", "url": "https://loja-inventada.invalid/app/9000012", "data": "2026-12-20" }]
+    },
+    {
+      "nome": "Carro montado peça a peça",
+      "titulo": "Garagem engole tudo",
+      "o_que_e": "O jogador escolhe motor, pneu, pintura e suspensão.",
+      "por_que_paga": "Segura por horas quem gosta de mexer.",
+      "prova": "Mão de Graxa levou 3 anos, e a garagem tomou 2 deles.",
+      "exemplos": [
+        { "jogo": "Mão de Graxa", "appid": 9000008, "avaliacoes": 6040, "pct_positivas": 89, "url": "https://loja-inventada.invalid/app/9000008", "lido_em": "2026-12-20" },
+        { "jogo": "Caminhão da Madrugada", "appid": 9000009, "avaliacoes": 7215, "pct_positivas": 87, "url": "https://loja-inventada.invalid/app/9000009", "lido_em": "2026-12-20" }
+      ],
+      "custo": "alto",
+      "encaixe": 3,
+      "motivo_encaixe": "O carro não é seu. Quem lê não escolhe pneu.",
+      "levamos": "Só o remendo.",
+      "evitamos": "Menu de peças, moeda e loja.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Revista de Mentira", "titulo": "Três anos de graxa", "url": "https://revista-de-mentira.invalid/graxa", "data": "2025-06-17" }]
+    }
+  ],
+  "equipes": [
+    {
+      "jogo": "Torre Muda", "faz": "orientar pilotos por rádio", "pessoas": 2, "meses": 9, "copias": 310000, "em": "em um ano", "confianca": "alta",
+      "fontes": [{ "quem": "Boletim Inventado", "titulo": "Torre Muda, um ano depois", "url": "https://boletim-inventado.invalid/torre-muda", "data": "2026-05-08" }]
+    },
+    {
+      "jogo": "Meia-Noite no Posto", "faz": "atender fregueses teimosos", "pessoas": 1, "meses": 14, "copias": 88000, "em": "em 6 meses", "confianca": "media",
+      "fontes": [{ "quem": "Revista de Mentira", "titulo": "Sozinho no posto", "url": "https://revista-de-mentira.invalid/posto", "data": "2026-04-02" }]
+    },
+    {
+      "jogo": "Compasso Torto", "faz": "ritmo com regra que muda", "pessoas": 3, "meses": 8, "prazo": "8 meses e pouco", "copias": 97000, "em": "em 4 meses", "confianca": "media",
+      "fontes": [{ "quem": "Boletim Inventado", "titulo": "Perder e apertar de novo", "url": "https://boletim-inventado.invalid/compasso", "data": "2026-03-30" }]
+    },
+    {
+      "jogo": "Mão de Graxa", "faz": "oficina com garagem inteira", "pessoas": 5, "meses": 36, "copias": 240000, "em": "em dois anos", "confianca": "media",
+      "fontes": [{ "quem": "Revista de Mentira", "titulo": "Três anos de graxa", "url": "https://revista-de-mentira.invalid/graxa", "data": "2025-06-17" }]
+    },
+    {
+      "jogo": "Cozinha de Guerra", "faz": "cozinhar em bando", "pessoas": 6, "meses": 20, "receita_usd": 5200000, "estimada": true, "confianca": "baixa",
+      "fontes": [{ "quem": "Índice Inventado", "titulo": "Receita estimada", "url": "https://indice-inventado.invalid/receita", "data": "2026-09-14" }]
+    },
+    {
+      "jogo": "Caminhão da Madrugada", "faz": "entregar carga à noite", "pessoas": 4, "meses": 30, "receita_usd": 2900000, "estimada": true, "confianca": "baixa",
+      "fontes": [{ "quem": "Índice Inventado", "titulo": "Receita estimada", "url": "https://indice-inventado.invalid/receita", "data": "2026-09-14" }]
+    },
+    {
+      "jogo": "Alô, Base", "faz": "obedecer pelo rádio", "pessoas": 3, "meses": 11, "receita_usd": 1700000, "estimada": true, "confianca": "baixa",
+      "fontes": [{ "quem": "Índice Inventado", "titulo": "Receita estimada", "url": "https://indice-inventado.invalid/receita", "data": "2026-09-14" }]
+    }
+  ],
+  "lancamento": [
+    {
+      "tema": "Capa",
+      "titulo": "O papel vai na capa",
+      "linha": "Capa com a mão segurando alguma coisa teve 2,1 vezes mais cliques que capa com veículo.",
+      "dado": "Medição de 300 capas de jogos pequenos em 2026. As dez melhores mostram uma mão, um papel ou uma ferramenta; nenhuma mostra só um veículo.",
+      "levamos": "Mão, papel rabiscado e, atrás, a cerca chegando.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Boletim Inventado", "titulo": "300 capas", "url": "https://boletim-inventado.invalid/capas", "data": "2026-06-22" }]
+    },
+    {
+      "tema": "Demo",
+      "titulo": "Demo de um trecho",
+      "linha": "Torre Muda foi de 900 para 47 mil na lista de desejos depois da demo.",
+      "dado": "A demo tinha uma fase só, de 12 minutos, e ficou no ar por quatro meses. Metade de quem jogou mandou o endereço para alguém.",
+      "levamos": "Um trecho, um piloto e a página de notas em branco no fim.",
+      "confianca": "alta",
+      "fontes": [{ "quem": "Boletim Inventado", "titulo": "Torre Muda, um ano depois", "url": "https://boletim-inventado.invalid/torre-muda", "data": "2026-05-08" }]
+    },
+    {
+      "tema": "Vídeo",
+      "titulo": "Sete segundos bastam",
+      "linha": "Os vídeos que renderam mostram a ordem e o desastre em até 7 segundos.",
+      "dado": "De 40 vídeos curtos de Alô, Base, os 5 mais vistos têm a mesma forma: a ordem, um silêncio e a consequência.",
+      "levamos": "Nota errada, silêncio, cabra.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Revista de Mentira", "titulo": "Por que rimos de quem obedece", "url": "https://revista-de-mentira.invalid/obedece", "data": "2026-02-11" }]
+    },
+    {
+      "tema": "Idiomas",
+      "titulo": "Símbolo viaja sozinho",
+      "linha": "Jogo com menos de 500 palavras saiu em 11 idiomas por menos de US$ 900.",
+      "dado": "Levantamento com 18 equipes pequenas. O custo da tradução cresce com o texto do jogo, não com o da loja.",
+      "levamos": "Doze símbolos no lugar de frases. Traduzimos a loja e o nome dos pilotos.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Boletim Inventado", "titulo": "Quanto custa traduzir", "url": "https://boletim-inventado.invalid/idiomas", "data": "2026-02-03" }]
+    },
+    {
+      "tema": "Brasil",
+      "titulo": "Preço daqui, aqui",
+      "linha": "Com preço regional, o Brasil foi de 2% para 7% das cópias de Mão de Graxa.",
+      "dado": "O preço caiu de R$ 49,90 para R$ 29,90 em março de 2025. A receita daqui subiu 60% no semestre.",
+      "levamos": "R$ 32,90, com página, vídeo e pilotos falando daqui.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Revista de Mentira", "titulo": "Três anos de graxa", "url": "https://revista-de-mentira.invalid/graxa", "data": "2025-06-17" }]
+    }
+  ],
+  "avisos": [
+    {
+      "risco": "A piada pode acabar",
+      "linha": "Em Alô, Base, 38% param antes da primeira hora.",
+      "dado": "Quem parou disse, nas críticas, que já tinha visto todas as ordens. A equipe consertou com personagens de temperamento diferente, dois meses depois.",
+      "o_que_fazemos": "Um piloto novo por rali, e nota escrita por quem joga.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Revista de Mentira", "titulo": "Por que rimos de quem obedece", "url": "https://revista-de-mentira.invalid/obedece", "data": "2026-02-11", "diz": "38% dos jogadores param antes de 60 minutos." }]
+    },
+    {
+      "risco": "Etiqueta de corrida atrapalha",
+      "linha": "Só 0,6% das corridas pequenas passam de mil avaliações na régua dura.",
+      "dado": "Quem procura corrida espera volante, carro de marca e pista em volta. Três jogos sem volante receberam 30% de notas ruins só por isso.",
+      "o_que_fazemos": "Comunicação na frente, corrida em segundo.",
+      "confianca": "alta",
+      "fontes": [{ "quem": "Boletim Inventado", "titulo": "Balanço de 2025", "url": "https://boletim-inventado.invalid/balanco-2025", "data": "2026-01-19" }]
+    },
+    {
+      "risco": "Tem gente enjoada no carro",
+      "linha": "Câmera dentro de carro que balança dá enjoo em 1 de cada 5 pessoas.",
+      "dado": "Teste com 60 pessoas em três jogos de cabine. O enjoo caiu pela metade com o painel parado e a estrada tremendo, em vez do contrário.",
+      "o_que_fazemos": "Painel firme, estrada que treme, e um controle de balanço no menu.",
+      "confianca": "baixa",
+      "fontes": [{ "quem": "Museu Inventado", "titulo": "Enjoo em cabine", "url": "https://museu-inventado.invalid/enjoo", "data": "2024" }]
+    },
+    {
+      "risco": "Só olhamos quem venceu",
+      "linha": "Na loja inteira, a mediana é de 14 avaliações.",
+      "dado": "Os casos desta mesa deram certo. Para cada Torre Muda há dezenas de jogos de rádio que ninguém viu.",
+      "o_que_fazemos": "Teste com 10 pessoas antes de fazer o segundo piloto.",
+      "confianca": "alta",
+      "fontes": [{ "quem": "Índice Inventado", "titulo": "Gêneros medidos em 2026", "url": "https://indice-inventado.invalid/generos", "data": "2026-09-14", "diz": "Mediana de 14 avaliações." }]
+    }
+  ],
+  "lacunas": [
+    "Quantos jogos de comunicação saíram só em celular.",
+    "Se o público de rali aceita um jogo sem volante."
+  ]
+}

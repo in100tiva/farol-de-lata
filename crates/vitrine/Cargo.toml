@@ -1,0 +1,15 @@
+[package]
+name = "vitrine"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+forja = { path = "../forja" }
+motor = { path = "../motor" }
+glam.workspace = true
+rayon.workspace = true
+wgpu.workspace = true
+
+[dev-dependencies]
+tela = { path = "../tela" }

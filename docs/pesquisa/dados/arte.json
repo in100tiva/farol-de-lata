@@ -1,0 +1,1464 @@
+{
+  "lido_em": "2026-12-24",
+  "frase": "Mar de laca preta com ondas penteadas, um facho quente e, só dentro dele, barquinhos de lata impressa em cor viva.",
+  "principios": [
+    {
+      "titulo": "Cor só no facho",
+      "regra": "Fora da luz tudo é preto e cinza, menos as luzes de bordo; a cor acende quando o facho passa.",
+      "porque": "No escuro só os bastonetes do olho trabalham, e eles quase não reagem ao vermelho. White Night fez um jogo inteiro em preto e branco; aqui a cor é o prêmio de iluminar.",
+      "numero": "Pico do olho: 555 nm de dia, 507 no escuro. Nosso: saturação de 6% fora e 100% dentro; acende em 0,1 s, apaga em 1,5 s.",
+      "nao_fazer": "Noite azul em que tudo já tem cor antes da luz.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Wikipédia",
+          "titulo": "Purkinje effect",
+          "url": "https://en.wikipedia.org/wiki/Purkinje_effect",
+          "data": "2026-12-24",
+          "diz": "No escuro, o pico de sensibilidade do olho vai de cerca de 555 nm (verde) para 507 nm (azul-esverdeado)."
+        },
+        {
+          "quem": "Wikipédia",
+          "titulo": "Scotopic vision",
+          "url": "https://en.wikipedia.org/wiki/Scotopic_vision",
+          "data": "2026-12-24",
+          "diz": "Com pouca luz só os bastonetes trabalham, e eles não reagem a ondas acima de uns 640 nm, a faixa do vermelho."
+        }
+      ]
+    },
+    {
+      "titulo": "Preto aparece pelo brilho",
+      "regra": "O mar é laca: quase preto, sem cor de água, e a onda só se vê no reflexo.",
+      "porque": "Zeshin penteava a laca ainda mole para fazer onda preta em relevo baixo. Um estudo japonês viu que a laca que espalha menos luz parece mais preta e mais brilhante.",
+      "numero": "Reflexo de frente de 2%, como água. Nosso: cor de #0C0C0C a #1E1B17 e aspereza de 0,05 a 0,25.",
+      "nao_fazer": "Mar azul-petróleo, transparente e com cor própria.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Museu Victoria and Albert",
+          "titulo": "Caixa de tabaco de Shibata Zeshin (O234114)",
+          "url": "https://collections.vam.ac.uk/item/O234114",
+          "data": "2026-12-24",
+          "diz": "Zeshin redescobriu o seigaiha-nuri, onda penteada na laca em baixo-relevo, técnica atribuída a Seigai Kanshichi, de 1688 a 1704."
+        },
+        {
+          "quem": "KAKEN, Japão",
+          "titulo": "Relatório final sobre a textura da laca preta roiro",
+          "url": "https://kaken.nii.ac.jp/en/report/KAKENHI-PROJECT-19K02326/19K02326seika",
+          "data": "2022",
+          "diz": "No acabamento roiro, a película que espalha pouca luz e tem preto forte foi avaliada como preta e brilhante."
+        },
+        {
+          "quem": "Google Filament",
+          "titulo": "Physically Based Rendering in Filament",
+          "url": "https://google.github.io/filament/Filament.md.html",
+          "data": "2026-12-24",
+          "diz": "Água reflete 2% da luz de frente; nenhum material real fica abaixo de 2%."
+        }
+      ]
+    },
+    {
+      "titulo": "Mar penteado",
+      "regra": "A onda tem sulcos finos e paralelos, como laca passada no pente, e o facho acende um por um.",
+      "porque": "É a assinatura do nosso mar. O nome da técnica quer dizer onda do mar azul: a laca é penteada e fica em baixo-relevo. Uma caixa de Zeshin em Nova York junta barcos e aves.",
+      "numero": "Nosso: um sulco a cada 4 a 8 px em 1080p, paralelo à crista; só no relevo, sem mexer na malha.",
+      "nao_fazer": "Textura de ruído que parece plástico derretido.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Museu Victoria and Albert",
+          "titulo": "Caixa de tabaco de Shibata Zeshin (O234114)",
+          "url": "https://collections.vam.ac.uk/item/O234114",
+          "data": "2026-12-24",
+          "diz": "Seigaiha, a onda do mar azul, é a laca penteada em baixo-relevo, aqui sobre laca marrom quase preta."
+        },
+        {
+          "quem": "Metropolitan Museum",
+          "titulo": "Tiered Box with Design of Boats and Plovers",
+          "url": "https://www.metmuseum.org/art/collection/search/40491",
+          "data": "2026-12-24",
+          "diz": "Caixa de Zeshin em laca preta e marrom, com ouro, madrepérola e estanho; 41,9 cm de altura. Lido na API aberta do museu."
+        }
+      ]
+    },
+    {
+      "titulo": "Detalhe é impresso",
+      "regra": "Janela, rebite, nome e gente são desenho na chapa; volume é só casco, cabine, mastro, chaminé e chave.",
+      "porque": "O brinquedo era impresso na chapa plana, uma passada por cor, e só depois prensado. A cor um pouco fora do lugar é o que faz a gente reconhecer lata antiga.",
+      "numero": "Um jipe de lata japonês tem 8 cores. Nosso: 4 a 6 por barco, cada uma deslocada de 1 a 2 px na textura de 1.024.",
+      "nao_fazer": "Modelar vigia, corda e rebite um por um.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Wikipédia",
+          "titulo": "Tin toy",
+          "url": "https://en.wikipedia.org/wiki/Tin_toy",
+          "data": "2026-12-24",
+          "diz": "No fim dos anos 1880 o desenho passou a ser impresso na folha de flandres; só depois de impressa a chapa ganhava forma."
+        },
+        {
+          "quem": "CJ3B Page",
+          "titulo": "Litografia em lata no Japão",
+          "url": "https://www.cj3b.info/Toys/JapanTinLitho.html",
+          "data": "2026-12-24",
+          "diz": "Um jipe japonês do pós-guerra tem 8 cores com encaixe quase perfeito; os da Marx saíam com uma ou duas."
+        },
+        {
+          "quem": "The Silicon Underground",
+          "titulo": "What is tin lithography or tin litho",
+          "url": "https://dfarq.homeip.net/what-is-tin-lithography-or-tin-litho/",
+          "data": "2022-09-15",
+          "diz": "Cada cor pedia uma passada com chapa própria, alinhada com a anterior."
+        }
+      ]
+    },
+    {
+      "titulo": "Casco curto e gordo",
+      "regra": "O barco de lata é mais curto e mais gordo que o de verdade, com cabine e chaminé grandes.",
+      "porque": "O navio de lata de 1935 tem 14 por 4,5 cm; o cargueiro Liberty, 134,57 por 17,3 m. O brinquedo é duas vezes e meia mais gordo. Nem todo é assim: o da Bing, de 1912, é fino.",
+      "numero": "Comprimento sobre largura: 3,1 no brinquedo, 7,8 no cargueiro. Nosso: três para um, como no brinquedo.",
+      "nao_fazer": "Navio em escala real, comprido e fino, que some na tela.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Museu Victoria and Albert",
+          "titulo": "Toy Boat, Gebrüder Bing (O88439)",
+          "url": "https://collections.vam.ac.uk/item/O88439/toy-boat-gebruder-bing/",
+          "data": "2026-12-24",
+          "diz": "Torpedeiro de brinquedo de cerca de 1912: 71,4 cm de comprimento por 8,6 de largura, oito vezes mais comprido que largo."
+        },
+        {
+          "quem": "Powerhouse Museum",
+          "titulo": "Tinplate toy liner, c. 1935",
+          "url": "https://collection.powerhouse.com.au/object/41935",
+          "data": "2026-12-24",
+          "diz": "Navio de lata alemão com boa litografia: 40 mm de altura, 45 de largura e 140 de comprimento."
+        },
+        {
+          "quem": "Powerhouse Museum",
+          "titulo": "Hawk toy boat by Meccano, 1933-1939",
+          "url": "https://collection.powerhouse.com.au/object/41902",
+          "data": "2026-12-24",
+          "diz": "Lancha de corda, de lata: 80 mm de altura, 80 de largura e 259 de comprimento."
+        },
+        {
+          "quem": "Wikipédia",
+          "titulo": "Liberty ship",
+          "url": "https://en.wikipedia.org/wiki/Liberty_ship",
+          "data": "2026-12-24",
+          "diz": "Cargueiro de 134,57 m de comprimento, 17,3 m de boca e 8,5 m de calado."
+        }
+      ]
+    },
+    {
+      "titulo": "Facho com miolo",
+      "regra": "O facho tem miolo nítido e beirada mole; a beirada mostra o barco, mas não dá corda.",
+      "porque": "O facho de verdade é fino demais para procurar barco: com a lente antiga, de quatro faces, Fastnet piscava 0,14 s a cada 5 s, o que dá 2,5 graus.",
+      "numero": "Real: 2,5 graus. Nosso: miolo de 14, o que vale no jogo, e 2 de beirada mole.",
+      "nao_fazer": "Cone de borda dura, com o mesmo brilho de ponta a ponta.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Wikipédia",
+          "titulo": "Fastnet Lighthouse",
+          "url": "https://en.wikipedia.org/wiki/Fastnet_Lighthouse",
+          "data": "2026-12-24",
+          "diz": "Clarão branco de 0,14 s a cada 5 s, com 2.500 quilocandelas e lente de 1ª ordem."
+        },
+        {
+          "quem": "Irish Lights",
+          "titulo": "Fastnet Lighthouse",
+          "url": "https://www.irishlights.ie/tourism/our-lighthouses/fastnet.aspx",
+          "data": "2026-12-24",
+          "diz": "Óptica de quatro lados que girava sobre mercúrio, com quatro painéis em cada andar. Foi desligada em 2018; hoje a luz é de LED."
+        }
+      ]
+    },
+    {
+      "titulo": "Lâmpada quente, noite fria",
+      "regra": "O farol é a única luz quente e grande; lua, espuma e relâmpago ficam do lado frio.",
+      "porque": "Vela tem 1.850 K e lâmpada comum, 2.400 K. Contra um clarão azulado, o amarelo vira sinal de casa. No filme O Farol, uma lâmpada de 800 watts no lampião deixa a sombra preta e dura.",
+      "numero": "Nosso: farol a 2.400 K (#FFA23C) do começo ao fim, relâmpago a 10.000 K (#CFDAFF).",
+      "nao_fazer": "Farol de LED branco e mar com brilho laranja.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Wikipédia",
+          "titulo": "Color temperature",
+          "url": "https://en.wikipedia.org/wiki/Color_temperature",
+          "data": "2026-12-24",
+          "diz": "Chama de vela: 1.850 K. Lâmpada incandescente comum: 2.400 K. Fluorescente compacta e LED de branco suave: 2.700 K."
+        },
+        {
+          "quem": "Mitchell Charity",
+          "titulo": "Tabela de cor do corpo negro em RGB",
+          "url": "http://www.vendian.org/mncharity/dir3/blackbody/UnstableURLs/bbr_color.html",
+          "data": "2026-12-24",
+          "diz": "2.400 K: #FFA23C. 2.700 K: #FFAE54. 10.000 K: #CFDAFF."
+        },
+        {
+          "quem": "No Film School",
+          "titulo": "Entrevista com Robert Eggers e Jarin Blaschke, de O Farol (2019)",
+          "url": "https://nofilmschool.com/lighthouse-robert-eggers-blaschke-interview",
+          "data": "2026-12-24",
+          "diz": "Lâmpada de 800 watts dentro do lampião, perto do rosto."
+        }
+      ]
+    },
+    {
+      "titulo": "Três luzes dizem rumo",
+      "regra": "Todo barco mostra vermelho à esquerda, verde à direita e branco atrás, mesmo fora do facho.",
+      "porque": "É a regra do mar. Quem vê verde e vermelho juntos está na frente da proa. Um em cada 12 homens confunde cores, então a posição e o tamanho do ponto também contam.",
+      "numero": "Regra: 112,5 graus de cada lado e 135 atrás. Nosso: ponto de 3 px com halo de 12 em 1080p; o verde, 1 px maior.",
+      "nao_fazer": "Seta ou ícone flutuando em cima do barco.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Cornell Law School",
+          "titulo": "33 CFR 83.21, Definitions (Rule 21)",
+          "url": "https://www.law.cornell.edu/cfr/text/33/83.21",
+          "data": "2026-12-24",
+          "diz": "Verde a boreste e vermelho a bombordo, 112,5 graus cada; branco de popa em 135 graus; branco de mastro em 225."
+        },
+        {
+          "quem": "Colour Blind Awareness",
+          "titulo": "Colour Blindness",
+          "url": "https://www.colourblindawareness.org/colour-blindness/",
+          "data": "2026-12-24",
+          "diz": "Cerca de 1 em cada 12 homens (8%) e 1 em cada 200 mulheres têm deficiência na visão de cores."
+        }
+      ]
+    },
+    {
+      "titulo": "Barco salta do mar",
+      "regra": "Dentro do facho, barco e pedra contrastam com a água pelo menos 4,5 para 1.",
+      "porque": "É o mínimo que a Microsoft pede para o que importa em um jogo de Xbox. Vermelho escuro e laca preta não passam: barco leva faixa creme, pedra leva anel de espuma.",
+      "numero": "Sobre mar iluminado #1E1B17: vermelho #E8563F 4,8:1, creme #F2E3BF 13,5:1, espuma #BFC4C2 9,7:1; laca #0C0C0C, só 1,1:1. Alto contraste: 7:1.",
+      "nao_fazer": "Casco escuro em mar escuro, salvo só por um contorno branco.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Microsoft",
+          "titulo": "Xbox Accessibility Guideline 102: Contrast",
+          "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/102",
+          "data": "2026-12-24",
+          "diz": "Texto e elemento visual importante: 4,5:1 contra o fundo. Elemento grande: 3:1. Modo de alto contraste: 7:1."
+        },
+        {
+          "quem": "W3C",
+          "titulo": "Understanding SC 1.4.11: Non-text Contrast",
+          "url": "https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html",
+          "data": "2026-12-24",
+          "diz": "Imagem e controle que a pessoa precisa entender: pelo menos 3:1 contra a cor vizinha."
+        }
+      ]
+    },
+    {
+      "titulo": "Forma pequena, peso grande",
+      "regra": "O barco parece brinquedo, mas sobe e desce devagar, como navio de verdade.",
+      "porque": "No cinema, maquete de navio é filmada a 24 quadros vezes a raiz da escala, senão fica quicando na água. Em 1:16, são 96 quadros por segundo.",
+      "numero": "Onda de 60 m passa em 6,2 s (raiz de 2πL/g). Nosso: balanço de 4 a 6 s, nunca menos de 3.",
+      "nao_fazer": "Barquinho tremendo rápido como rolha na banheira.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Model Ships in the Cinema",
+          "titulo": "Camera, Lighting and Lens",
+          "url": "https://www.modelshipsinthecinema.com/p/blog-page.html",
+          "data": "2026-12-24",
+          "diz": "Regra antiga: a raiz da escala multiplica a velocidade da câmera. Maquete 1:16 pede uns 96 quadros por segundo; 1:4, 48."
+        }
+      ]
+    },
+    {
+      "titulo": "Foco curto encolhe tudo",
+      "regra": "O desfoque cresce para o alto e para a base da tela, e faz o mar parecer mesa.",
+      "porque": "Um estudo de 2010 pôs em cena a 785 m o desfoque de quem olha a 6 cm, e as pessoas a viram mais perto. O degradê simples, alinhado à distância, já deu resposta parecida.",
+      "numero": "Estudo: foco a 0,06 m, abertura de 60 m. Nosso: 0 px no miolo, até 6 px no quinto de cima e no de baixo.",
+      "nao_fazer": "Desfocar o barco que o jogador está guiando.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "PubMed Central",
+          "titulo": "Held e outros, Using Blur to Affect Perceived Distance and Size",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3088122/",
+          "data": "2010-03",
+          "diz": "Distância real de 785 m; para parecer 0,06 m, abertura simulada de 60 m. Degradê vertical chegou perto, com mais variação. Lido pela API aberta do NCBI."
+        }
+      ]
+    },
+    {
+      "titulo": "Monstro em tamanho real",
+      "regra": "A criatura que segue a luz é uma mariposa de verdade em um mundo de brinquedo.",
+      "porque": "Todo mundo já sabe que mariposa vai na lâmpada. A mariposa-imperador brasileira chega a quase 30 cm de asa a asa; a lancha de lata do Powerhouse tem 25,9 cm.",
+      "numero": "Quase 30 cm de asa para 25,9 de casco. Nosso: pousada, ela tem o tamanho do barco de pesca.",
+      "nao_fazer": "Polvo gigante com tentáculo em volta do farol.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Wikipédia",
+          "titulo": "Thysania agrippina",
+          "url": "https://en.wikipedia.org/wiki/Thysania_agrippina",
+          "data": "2026-12-24",
+          "diz": "Um exemplar brasileiro com quase 30 cm de envergadura parece ter o recorde."
+        },
+        {
+          "quem": "Powerhouse Museum",
+          "titulo": "Hawk toy boat by Meccano, 1933-1939",
+          "url": "https://collection.powerhouse.com.au/object/41902",
+          "data": "2026-12-24",
+          "diz": "Lancha de corda, de lata: 259 mm de comprimento."
+        }
+      ]
+    },
+    {
+      "titulo": "Barco salvo vira quadro",
+      "regra": "Cada barco que chega vira um quadrinho de lata: barco enorme, onda maior ainda, clarão no alto e nome embaixo.",
+      "porque": "É a composição de sempre do ex-voto de mar: três faixas, proporção fora do real e uma inscrição. Em Portugal há ex-voto pintado em folha de flandres, a mesma lata dos barcos.",
+      "numero": "Três faixas: céu, barco e texto. O de Hyères, de 1841, tem 31,5 por 39,5 cm; o nosso guarda essa proporção.",
+      "nao_fazer": "Tabela de pontos em papel de carta náutica bege.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "Ministério da Cultura da França",
+          "titulo": "Le navire l'Eliza de Bordeaux engagé dans une mer déchaînée",
+          "url": "https://www.pop.culture.gouv.fr/notice/joconde/00640069726",
+          "data": "2026-12-24",
+          "diz": "Ex-voto de 1821 em três registros, a composição habitual do ex-voto pintado, com dedicatória embaixo."
+        },
+        {
+          "quem": "Ministério da Cultura da França",
+          "titulo": "Ex-voto: Bateau dans la tempête (n° 6)",
+          "url": "https://pop.culture.gouv.fr/notice/palissy/IM83001529",
+          "data": "2004-08-26",
+          "diz": "Quadro de 1841 com 31,5 cm por 39,5. Embaixo, a inscrição: Célestin Solard, salvo em 19 de fevereiro de 1841, a bordo do brigue Alerte."
+        },
+        {
+          "quem": "Figaro Nautisme",
+          "titulo": "Les ex-voto marins: ces objets qui racontent les périls et les miracles en mer",
+          "url": "https://figaronautisme.meteoconsult.fr/actus-nautisme-lifestyle/2026-09-16/92334-les-ex-voto-marins-ces-objets-qui-racontent-les-perils-et-les-miracles-en-mer",
+          "data": "2026-09-16",
+          "diz": "As proporções não precisam ser reais: a onda pode ser gigantesca e o barco, grande demais. Embaixo o navio, em cima o santo."
+        },
+        {
+          "quem": "Wikimedia Commons",
+          "titulo": "Ex-voto, óleo sobre folha-de-flandres, Portugal, século XIX",
+          "url": "https://commons.wikimedia.org/wiki/File:Ex-voto_(%C3%B3leo_sobre_folha-de-flandres;_Portugal,_s%C3%A9c._XIX).png",
+          "data": "2026-12-24",
+          "diz": "Ex-voto português do século 19 pintado a óleo sobre folha de flandres."
+        }
+      ]
+    },
+    {
+      "titulo": "Três manchas por quadro",
+      "regra": "Apertando os olhos, a tela vira três manchas: rochedo, mar e facho; o barco é o único detalhe.",
+      "porque": "Ryder pintava barco, onda e nuvem como recortes lisos em painel de 29,2 por 30,5 cm. A cena inteira cabe em poucas formas e se lê de longe.",
+      "numero": "Nosso: o facho cobre até 4,5% da tela; fora dele, luminância até 6% e nenhum detalhe menor que 8 px, salvo luz de bordo.",
+      "nao_fazer": "Nuvem, gaivota e destroço disputando o olho no escuro.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Metropolitan Museum",
+          "titulo": "Moonlight Marine, Albert Pinkham Ryder",
+          "url": "https://www.metmuseum.org/art/collection/search/11979",
+          "data": "2026-12-24",
+          "diz": "Óleo, talvez com cera, sobre madeira: 29,2 por 30,5 cm, de 1870 a 1890. Lido na API aberta do museu."
+        }
+      ]
+    },
+    {
+      "titulo": "Quina dobrada e clara",
+      "regra": "Toda borda de lata aparece dobrada, grossa demais para a escala, com um fio de metal na quina.",
+      "porque": "Chapa com menos de meio milímetro, posta em escala, some da tela. Engrossar a dobra é o que separa lata de plástico.",
+      "numero": "Real: 0,10 a 0,49 mm. Nosso: dobra grossa demais para a escala, com fio claro de 1 a 2 px.",
+      "nao_fazer": "Chapa sem espessura ou canto redondo de plástico.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Wikipédia",
+          "titulo": "Weißblech",
+          "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fblech",
+          "data": "2026-12-24",
+          "diz": "Folha de flandres tem hoje, em geral, de 0,10 a 0,49 mm de espessura."
+        }
+      ]
+    },
+    {
+      "titulo": "Espuma é risco",
+      "regra": "Espuma é pincelada clara no sentido do vento, e a quantidade dela conta a força da noite.",
+      "porque": "Na força 8 da escala Beaufort, a espuma sai em riscos bem marcados na direção do vento. A fórmula de Monahan diz quanto do mar fica branco.",
+      "numero": "Branco no mar: 3,9% com vento de 15 m/s e 10,5% com 20 m/s, na fórmula 3,84 × 10⁻⁶ × vento^3,41.",
+      "nao_fazer": "Ruído branco espalhado por igual no mar inteiro.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Wikipédia",
+          "titulo": "Beaufort scale",
+          "url": "https://en.wikipedia.org/wiki/Beaufort_scale",
+          "data": "2026-12-24",
+          "diz": "Força 8: espuma soprada em riscos bem marcados na direção do vento. Força 9: riscos densos e borrifo que atrapalha a vista."
+        },
+        {
+          "quem": "PubMed Central",
+          "titulo": "Validation of an Improved Statistical Theory for Sea Surface Whitecap Coverage",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6209970/",
+          "data": "2018",
+          "diz": "A tabela traz Monahan e O'Muircheartaigh, 1980: W = 3,84 × 10⁻⁶ × U^3,41, com U a 10 m de altura. Lido pela API aberta do NCBI."
+        }
+      ]
+    },
+    {
+      "titulo": "Onda tem teto",
+      "regra": "A onda vai até um sétimo do próprio comprimento e fecha em 120 graus; depois disso, quebra.",
+      "porque": "É o limite físico da onda em água funda; o ângulo de 120 graus foi mostrado por Stokes em 1880. Passou disso, parece gelatina.",
+      "numero": "Altura até 0,14 do comprimento, com crista de 120 graus. Vale da noite 1 à 24.",
+      "nao_fazer": "Onda pontuda e alta em mar de pouco vento.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Wikipédia",
+          "titulo": "Stokes wave",
+          "url": "https://en.wikipedia.org/wiki/Stokes_wave",
+          "data": "2026-12-24",
+          "diz": "Altura máxima de 0,141 do comprimento, perto de um sétimo; a onda mais alta tem crista de 120 graus."
+        },
+        {
+          "quem": "Met Office",
+          "titulo": "Beaufort wind force scale",
+          "url": "https://www.metoffice.gov.uk/weather/guides/coast-and-sea/beaufort-scale",
+          "data": "2026-12-24",
+          "diz": "Força 8: altura provável de 5,5 m e máxima de 7,5. Força 10: 9 m e 12,5."
+        }
+      ]
+    },
+    {
+      "titulo": "Quatro ondas bastam",
+      "regra": "Quatro ondas movem a malha do mar e quinze ficam só no relevo.",
+      "porque": "É a receita do primeiro capítulo de GPU Gems, de 2004, feita para as placas da época. O teatro barroco já fazia mar com poucos parafusos pintados girando.",
+      "numero": "4 ondas na malha, 15 no relevo de 256 por 256; comprimentos entre a metade e o dobro do médio.",
+      "nao_fazer": "Calcular água de verdade, que custa caro e ninguém vê no escuro.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "NVIDIA",
+          "titulo": "GPU Gems, capítulo 1: Effective Water Simulation from Physical Models",
+          "url": "https://developer.nvidia.com/gpugems/gpugems/part-i-natural-effects/chapter-1-effective-water-simulation-physical-models",
+          "data": "2004",
+          "diz": "Quatro ondas geométricas e cerca de 15 em uma textura de 256 por 256; comprimentos sorteados entre a metade e o dobro do médio."
+        },
+        {
+          "quem": "Wikipédia",
+          "titulo": "Drottningholm Palace Theatre",
+          "url": "https://en.wikipedia.org/wiki/Drottningholm_Palace_Theatre",
+          "data": "2026-12-24",
+          "diz": "A máquina de ondas do teatro são parafusos gigantes pintados, girados para imitar mar bravo."
+        }
+      ]
+    },
+    {
+      "titulo": "Uma luz com sombra",
+      "regra": "Só a lâmpada do farol projeta sombra; o resto da luz é mancha posta à mão.",
+      "porque": "INSIDE não usa iluminação global nem oclusão automática: rebatida, brilho e sombra são decalques feitos para uma câmera que já se conhece. A nossa também não sai do lugar.",
+      "numero": "INSIDE: nenhuma luz global. Nosso: uma sombra só, a da lâmpada; lanterna e luz de bordo não projetam.",
+      "nao_fazer": "Luz com sombra em cada barco, boia e relâmpago.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Playdead",
+          "titulo": "The Lighting of INSIDE",
+          "url": "https://blog.playdead.com/articles/the_lighting_of_inside/lighting_of_inside.html",
+          "data": "2016",
+          "diz": "Sem iluminação global nem oclusão automática: rebatidas, brilhos e sombras são efeitos postos à mão. Saber onde está a câmera deixou afinar cada um."
+        }
+      ]
+    },
+    {
+      "titulo": "Névoa presa no farol",
+      "regra": "A névoa se mede a partir do rochedo, nunca da câmera, e só brilha onde o facho passa.",
+      "porque": "A névoa padrão não servia para DREDGE: a equipe fez outra, centrada no barco e não na câmera, e é ela que fecha o mundo quando anoitece.",
+      "numero": "Nosso: o facho alcança dez barcos de pesca (30 u), e 23 u no nevoeiro; some em degradê na ponta.",
+      "nao_fazer": "Parede de neblina roxa que gira junto com a câmera.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Game Developer",
+          "titulo": "Turning players' worst fears against them in Dredge",
+          "url": "https://www.gamedeveloper.com/production/leveraging-the-unseen-to-turn-players-worst-fears-against-them-in-dredge",
+          "data": "2023-10-04",
+          "diz": "A névoa da Unity limitava demais; a de Dredge ficou centrada no jogador e não na câmera. De dia, vista aberta; de noite, claustrofobia."
+        }
+      ]
+    },
+    {
+      "titulo": "Chuva só na luz",
+      "regra": "Gota só é desenhada dentro do facho, como risco inclinado pelo vento.",
+      "porque": "Gota grande cai a uns 9 m/s: em um quadro de 1/60 s ela anda 15 cm e vira risco. Fora do facho ninguém a veria, e a placa folga.",
+      "numero": "Real: gota de 5 mm anda 15 cm por quadro. Nosso: risco esticado 8 vezes e até 600 riscos na tela.",
+      "nao_fazer": "Cortina de chuva na tela inteira, na frente de tudo.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Wikipédia",
+          "titulo": "Rain",
+          "url": "https://en.wikipedia.org/wiki/Rain",
+          "data": "2026-12-24",
+          "diz": "Gota grande, de 5 mm, chega ao chão a cerca de 9 m/s; garoa de 0,5 mm, a 2 m/s."
+        }
+      ]
+    },
+    {
+      "titulo": "Relâmpago com freio",
+      "regra": "O relâmpago clareia uma vez e apaga devagar; nunca pisca em sequência.",
+      "porque": "Mais de três clarões por segundo podem causar convulsão em quem tem epilepsia fotossensível. A norma da web vale como piso para o jogo.",
+      "numero": "Teto da norma: 3 clarões por segundo. Nosso: dois raios por noite, 0,5 s cada um, com chave de desligar.",
+      "nao_fazer": "Estroboscópio branco em tela cheia.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "W3C",
+          "titulo": "Understanding SC 2.3.1: Three Flashes or Below Threshold",
+          "url": "https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold.html",
+          "data": "2026-12-24",
+          "diz": "No máximo três clarões em um segundo, ou área abaixo de 25% de um campo de 10 graus. Clarão é mudança de 10% ou mais na luminância."
+        }
+      ]
+    },
+    {
+      "titulo": "Preto sem degrau",
+      "regra": "No último passo, junte um ruído fino à imagem para o escuro não virar faixa.",
+      "porque": "Em tela de 8 bits, degradê escuro aparece em degraus. Um ruído de um nível resolve em uma linha, e Call of Duty: Advanced Warfare já fazia parecido.",
+      "numero": "Ruído de 1/255, menos 0,5/255 para não clarear; uma linha no fim do desenho, uma vez só.",
+      "nao_fazer": "Aplicar o ruído duas vezes ou usar grão de filme grosso.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "FrostKiwi's Secrets",
+          "titulo": "How to (and how not to) fix color banding",
+          "url": "https://blog.frost.kiwi/GLSL-noise-and-radial-gradient/",
+          "data": "2024-08-15",
+          "diz": "Somar ruído de 1/255 e tirar 0,5/255 apaga as faixas do degradê. A fórmula do ruído veio de Call of Duty: Advanced Warfare."
+        }
+      ]
+    }
+  ],
+  "paletas": [
+    {
+      "momento": "Mar manso",
+      "luz": "#FFA23C",
+      "sombra": "#0A0D12",
+      "neblina": "#1E2733",
+      "chao": "#14181D",
+      "destaque": "#E8563F",
+      "clima": "Mar quase parado; a lua risca a laca de cinza frio.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Mitchell Charity",
+          "titulo": "Tabela de cor do corpo negro em RGB",
+          "url": "http://www.vendian.org/mncharity/dir3/blackbody/UnstableURLs/bbr_color.html",
+          "data": "2026-12-24",
+          "diz": "2.400 K, a lâmpada comum: #FFA23C. As outras quatro cores são escolha nossa."
+        }
+      ]
+    },
+    {
+      "momento": "Temporal",
+      "luz": "#FFA23C",
+      "sombra": "#0E1214",
+      "neblina": "#2B3231",
+      "chao": "#1A1F21",
+      "destaque": "#F2E3BF",
+      "clima": "Chuva deitada no facho e espuma em riscos a favor do vento.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Mitchell Charity",
+          "titulo": "Tabela de cor do corpo negro em RGB",
+          "url": "http://www.vendian.org/mncharity/dir3/blackbody/UnstableURLs/bbr_color.html",
+          "data": "2026-12-24",
+          "diz": "2.400 K, a mesma lâmpada: #FFA23C. As outras quatro cores são escolha nossa."
+        },
+        {
+          "quem": "Wikipédia",
+          "titulo": "Beaufort scale",
+          "url": "https://en.wikipedia.org/wiki/Beaufort_scale",
+          "data": "2026-12-24",
+          "diz": "Força 9: riscos densos de espuma na direção do vento, e borrifo que atrapalha a vista."
+        }
+      ]
+    },
+    {
+      "momento": "Relâmpago",
+      "luz": "#CFDAFF",
+      "sombra": "#1B2334",
+      "neblina": "#55617A",
+      "chao": "#2C3444",
+      "destaque": "#FFA23C",
+      "clima": "Meio segundo azulado em que se vê tudo: toda pedra e todo barco.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Mitchell Charity",
+          "titulo": "Tabela de cor do corpo negro em RGB",
+          "url": "http://www.vendian.org/mncharity/dir3/blackbody/UnstableURLs/bbr_color.html",
+          "data": "2026-12-24",
+          "diz": "10.000 K: #CFDAFF. Usar essa temperatura para o relâmpago é escolha nossa."
+        }
+      ]
+    },
+    {
+      "momento": "Nevoeiro",
+      "luz": "#FFA23C",
+      "sombra": "#15171A",
+      "neblina": "#5A4A38",
+      "chao": "#1D1F21",
+      "destaque": "#5FD08A",
+      "clima": "O facho vira parede; só as luzes de bordo furam.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Mitchell Charity",
+          "titulo": "Tabela de cor do corpo negro em RGB",
+          "url": "http://www.vendian.org/mncharity/dir3/blackbody/UnstableURLs/bbr_color.html",
+          "data": "2026-12-24",
+          "diz": "2.400 K, a mesma lâmpada: #FFA23C. As outras quatro cores são escolha nossa."
+        },
+        {
+          "quem": "Cornell Law School",
+          "titulo": "33 CFR 83.21, Definitions (Rule 21)",
+          "url": "https://www.law.cornell.edu/cfr/text/33/83.21",
+          "data": "2026-12-24",
+          "diz": "Luz verde a boreste, visível em arco de 112,5 graus. O tom de verde é escolha nossa."
+        }
+      ]
+    },
+    {
+      "momento": "Bancada",
+      "luz": "#FFA23C",
+      "sombra": "#15120E",
+      "neblina": "#1E2733",
+      "chao": "#2C5F8A",
+      "destaque": "#F2E3BF",
+      "clima": "A tampa da caixa do brinquedo, em lata litografada, com três peças em cima.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Mitchell Charity",
+          "titulo": "Tabela de cor do corpo negro em RGB",
+          "url": "http://www.vendian.org/mncharity/dir3/blackbody/UnstableURLs/bbr_color.html",
+          "data": "2026-12-24",
+          "diz": "2.400 K: #FFA23C. As outras quatro cores são escolha nossa."
+        }
+      ]
+    },
+    {
+      "momento": "Amanhecer",
+      "luz": "#FFD7A6",
+      "sombra": "#16191D",
+      "neblina": "#8C8078",
+      "chao": "#33373C",
+      "destaque": "#F2E3BF",
+      "clima": "O mar fica cor de chumbo, riscado pela luz da noite inteira.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Mitchell Charity",
+          "titulo": "Tabela de cor do corpo negro em RGB",
+          "url": "http://www.vendian.org/mncharity/dir3/blackbody/UnstableURLs/bbr_color.html",
+          "data": "2026-12-24",
+          "diz": "4.100 K: #FFD7A6. As outras quatro cores são escolha nossa."
+        }
+      ]
+    }
+  ],
+  "personagem": {
+    "nome": "Faroleiro de lata",
+    "altura_cm": 3.2,
+    "largura_cm": 1.5,
+    "cabecas": 4.5,
+    "silhueta": "Boné, bigode impresso, chave nas costas e um braço na manivela.",
+    "proporcao": "Cabeça e mãos crescem: 4,5 cabeças de altura em vez de 7,5. O casaco de lata vira um sino e esconde as pernas.",
+    "confianca": "baixa",
+    "fontes": [
+      {
+        "quem": "Powerhouse Museum",
+        "titulo": "Hawk toy boat by Meccano, 1933-1939",
+        "url": "https://collection.powerhouse.com.au/object/41902",
+        "data": "2026-12-24",
+        "diz": "Lancha de corda, de lata: 259 mm. Se o nosso barco de pesca tem esse comprimento e 3 u, um boneco de 0,37 u tem 3,2 cm. Conta nossa."
+      },
+      {
+        "quem": "Wikipédia",
+        "titulo": "Body proportions",
+        "url": "https://en.wikipedia.org/wiki/Body_proportions",
+        "data": "2026-12-24",
+        "diz": "Uma pessoa comum tem cerca de sete cabeças e meia de altura; a figura ideal, oito."
+      }
+    ]
+  },
+  "objetos": [
+    {
+      "nome": "Torre do farol",
+      "vira": "centro da tela e placar",
+      "altura_cm": 94,
+      "largura_cm": 28,
+      "detalhe": "No jogo, 9 u até a lâmpada: três barcos de pesca de altura. O molde é Ar-Men, de 1881, com 33,5 m por 7,2; Fastnet é mais larga.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Wikipédia",
+          "titulo": "Phare d'Ar-Men",
+          "url": "https://fr.wikipedia.org/wiki/Phare_d%27Ar-Men",
+          "data": "2026-12-24",
+          "diz": "Torre de granito com 33,50 m de altura e 7,20 m de diâmetro, em serviço desde 1881."
+        },
+        {
+          "quem": "Wikipédia",
+          "titulo": "Fastnet Lighthouse",
+          "url": "https://en.wikipedia.org/wiki/Fastnet_Lighthouse",
+          "data": "2026-12-24",
+          "diz": "Torre de 54 m com base de 16 m de diâmetro."
+        },
+        {
+          "quem": "Powerhouse Museum",
+          "titulo": "Hawk toy boat by Meccano, 1933-1939",
+          "url": "https://collection.powerhouse.com.au/object/41902",
+          "data": "2026-12-24",
+          "diz": "Lancha de corda, de lata: 259 mm. É a régua que passa o nosso u para centímetro: 3 u são 25,9 cm. Conta nossa."
+        }
+      ]
+    },
+    {
+      "nome": "Cargueiro",
+      "vira": "barco três vezes maior, vira devagar",
+      "altura_cm": 22.2,
+      "largura_cm": 77.7,
+      "detalhe": "Três vezes o barco de pesca. O navio Liberty é fino demais para a tela: a altura vem do navio de lata de 1935, 4 para 14.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Wikipédia",
+          "titulo": "Liberty ship",
+          "url": "https://en.wikipedia.org/wiki/Liberty_ship",
+          "data": "2026-12-24",
+          "diz": "Comprimento de 134,57 m, boca de 17,3 m e calado de 8,5 m."
+        },
+        {
+          "quem": "Powerhouse Museum",
+          "titulo": "Tinplate toy liner, c. 1935",
+          "url": "https://collection.powerhouse.com.au/object/41935",
+          "data": "2026-12-24",
+          "diz": "40 mm de altura para 140 mm de comprimento."
+        }
+      ]
+    },
+    {
+      "nome": "Lancha de lata",
+      "vira": "molde do nosso barco de pesca",
+      "altura_cm": 8,
+      "largura_cm": 25.9,
+      "detalhe": "Hawk, da Meccano, 1933 a 1939, de corda. Tem 8 cm de largura: pouco mais de três vezes mais comprida que larga.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "Powerhouse Museum",
+          "titulo": "Hawk toy boat by Meccano, 1933-1939",
+          "url": "https://collection.powerhouse.com.au/object/41902",
+          "data": "2026-12-24",
+          "diz": "Lata, motor de corda, casco verde e convés branco: 80 mm de altura, 80 de largura e 259 de comprimento."
+        }
+      ]
+    },
+    {
+      "nome": "Navio de lata",
+      "vira": "molde do desenho impresso",
+      "altura_cm": 4,
+      "largura_cm": 14,
+      "detalhe": "Brinquedo alemão de cerca de 1935: casco azul, convés amarelo, chaminé vermelha. Uma vela acesa dentro solta fumaça pela chaminé.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "Powerhouse Museum",
+          "titulo": "Tinplate toy liner, c. 1935",
+          "url": "https://collection.powerhouse.com.au/object/41935",
+          "data": "2026-12-24",
+          "diz": "Casco azul, convés amarelo, chaminés vermelhas, boa litografia; vela e queimador dentro, fumaça pela chaminé. 40 por 45 por 140 mm."
+        }
+      ]
+    },
+    {
+      "nome": "Torpedeiro de brinquedo",
+      "vira": "contraexemplo: fino, some na tela",
+      "altura_cm": 16.5,
+      "largura_cm": 71.4,
+      "detalhe": "Bing, cerca de 1912: brinquedo de luxo, de chapa pintada, cópia de um torpedeiro japonês. Só 8,6 cm de largura, fino como navio de verdade.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "Museu Victoria and Albert",
+          "titulo": "Toy Boat, Gebrüder Bing (O88439)",
+          "url": "https://collections.vam.ac.uk/item/O88439/toy-boat-gebruder-bing/",
+          "data": "2026-12-24",
+          "diz": "Brinquedo de luxo, de corda, feito na Alemanha por volta de 1912, copia um torpedeiro japonês: 71,4 cm de comprimento, 16,5 de altura e 8,6 de largura."
+        }
+      ]
+    },
+    {
+      "nome": "Mariposa-imperador",
+      "vira": "a única coisa viva",
+      "altura_cm": 12,
+      "largura_cm": 30,
+      "detalhe": "Quase 30 cm de ponta a ponta em exemplar brasileiro. A altura, de asas abertas, é estimativa nossa.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Wikipédia",
+          "titulo": "Thysania agrippina",
+          "url": "https://en.wikipedia.org/wiki/Thysania_agrippina",
+          "data": "2026-12-24",
+          "diz": "Exemplar brasileiro com envergadura de quase 30 cm."
+        },
+        {
+          "quem": "Wikipédia",
+          "titulo": "Mariposa-imperador",
+          "url": "https://pt.wikipedia.org/wiki/Thysania_agrippina",
+          "data": "2026-12-24",
+          "diz": "O nome em português da Thysania agrippina."
+        }
+      ]
+    },
+    {
+      "nome": "Ex-voto",
+      "vira": "molde do quadrinho da manhã",
+      "altura_cm": 31.5,
+      "largura_cm": 39.5,
+      "detalhe": "Quadro de Hyères, de 1841: veleiro na tempestade, a Virgem e uma inscrição com o nome de quem se salvou, o dia e o barco.",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "quem": "Ministério da Cultura da França",
+          "titulo": "Ex-voto: Bateau dans la tempête (n° 6)",
+          "url": "https://pop.culture.gouv.fr/notice/palissy/IM83001529",
+          "data": "2004-08-26",
+          "diz": "31,5 cm de altura por 39,5 de largura, medidos por dentro da moldura."
+        }
+      ]
+    },
+    {
+      "nome": "Gota de chuva",
+      "vira": "risco dentro do facho",
+      "altura_cm": 15,
+      "largura_cm": 0.5,
+      "detalhe": "Gota de 5 mm que anda 15 cm em um quadro de 1/60 s, caindo a 9 m/s.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Wikipédia",
+          "titulo": "Rain",
+          "url": "https://en.wikipedia.org/wiki/Rain",
+          "data": "2026-12-24",
+          "diz": "Gota de 5 mm chega ao chão a cerca de 9 m/s."
+        }
+      ]
+    }
+  ],
+  "materiais": [
+    {
+      "nome": "Laca preta do mar",
+      "uso": "mar inteiro, fora e dentro do facho",
+      "cor_de": "#0C0C0C",
+      "cor_ate": "#1E1B17",
+      "rugosidade": [
+        0.05,
+        0.25
+      ],
+      "metal": 0,
+      "desgaste": "Riscos de pente e um craquelado fino nas cristas, como verniz que secou depressa.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "KAKEN, Japão",
+          "titulo": "Relatório final sobre a textura da laca preta roiro",
+          "url": "https://kaken.nii.ac.jp/en/report/KAKENHI-PROJECT-19K02326/19K02326seika",
+          "data": "2022",
+          "diz": "Pouca luz espalhada e preto forte: é o que faz a laca roiro parecer preta e brilhante."
+        },
+        {
+          "quem": "Tobunken, Japão",
+          "titulo": "Medição de cor de laca preta envelhecida",
+          "url": "https://www.tobunken.go.jp/ccr/pdf/45/04524.pdf",
+          "data": "2026-12-24",
+          "diz": "Claridade L de cerca de 3,4 a 15, que convertida dá de #0C0C0C a #262626; escurecemos o topo para #1E1B17. Lido só no resumo da busca; a tabela não foi conferida."
+        },
+        {
+          "quem": "Google Filament",
+          "titulo": "Physically Based Rendering in Filament",
+          "url": "https://google.github.io/filament/Filament.md.html",
+          "data": "2026-12-24",
+          "diz": "Água reflete 2% de frente."
+        }
+      ]
+    },
+    {
+      "nome": "Lata impressa",
+      "uso": "casco, cabine e chaminé dos barcos",
+      "cor_de": "#E8563F",
+      "cor_ate": "#F2E3BF",
+      "rugosidade": [
+        0.25,
+        0.5
+      ],
+      "metal": 0,
+      "desgaste": "Tinta riscada na quina, nome gasto na proa e cor meio fora do contorno.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "The Silicon Underground",
+          "titulo": "What is tin lithography or tin litho",
+          "url": "https://dfarq.homeip.net/what-is-tin-lithography-or-tin-litho/",
+          "data": "2022-09-15",
+          "diz": "Os mais baratos ficavam só na tinta; os um pouco mais caros levavam verniz transparente, que protege a tinta e segura a ferrugem."
+        },
+        {
+          "quem": "CJ3B Page",
+          "titulo": "Litografia em lata no Japão",
+          "url": "https://www.cj3b.info/Toys/JapanTinLitho.html",
+          "data": "2026-12-24",
+          "diz": "Encaixar uma cor com a outra é o segredo: qualquer chapa irregular desalinha a impressão."
+        }
+      ]
+    },
+    {
+      "nome": "Metal nu",
+      "uso": "dobra, lingueta, risco e borda da lata",
+      "cor_de": "#C4C6C6",
+      "cor_ate": "#E8EAEA",
+      "rugosidade": [
+        0.2,
+        0.45
+      ],
+      "metal": 1,
+      "desgaste": "Fosco onde a mão pegou; pontinho de ferrugem onde a lata furou.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Google Filament",
+          "titulo": "Physically Based Rendering in Filament",
+          "url": "https://google.github.io/filament/Filament.md.html",
+          "data": "2026-12-24",
+          "diz": "Ferro: #C4C6C6. Alumínio: #E8EAEA. Não achamos cor medida do estanho; ficamos entre os dois."
+        }
+      ]
+    },
+    {
+      "nome": "Lata da tampa",
+      "uso": "a caixa do brinquedo: bancada, botões e quadrinhos",
+      "cor_de": "#2C5F8A",
+      "cor_ate": "#F2E3BF",
+      "rugosidade": [
+        0.25,
+        0.5
+      ],
+      "metal": 0,
+      "desgaste": "Canto amassado, risco de unha e tinta fora do contorno.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "CJ3B Page",
+          "titulo": "Litografia em lata no Japão",
+          "url": "https://www.cj3b.info/Toys/JapanTinLitho.html",
+          "data": "2026-12-24",
+          "diz": "Encaixar uma cor com a outra é o segredo: qualquer chapa irregular desalinha a impressão."
+        }
+      ]
+    },
+    {
+      "nome": "Latão da lente",
+      "uso": "armação da lente, manivela e sino",
+      "cor_de": "#7A5A2A",
+      "cor_ate": "#F9E596",
+      "rugosidade": [
+        0.12,
+        0.45
+      ],
+      "metal": 1,
+      "desgaste": "Polido onde a mão gira, escuro e esverdeado nos cantos.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Google Filament",
+          "titulo": "Physically Based Rendering in Filament",
+          "url": "https://google.github.io/filament/Filament.md.html",
+          "data": "2026-12-24",
+          "diz": "Latão polido: #F9E596. O tom escuro é escolha nossa."
+        }
+      ]
+    },
+    {
+      "nome": "Vidro da lente",
+      "uso": "anéis da lente, vigias e lampião",
+      "cor_de": "#E6EFE6",
+      "cor_ate": "#FFFFFF",
+      "rugosidade": [
+        0,
+        0.05
+      ],
+      "metal": 0,
+      "desgaste": "Sal seco nas bordas e um anel lascado que quebra o facho.",
+      "confianca": "media",
+      "fontes": [
+        {
+          "quem": "Physically Based",
+          "titulo": "Base aberta de materiais",
+          "url": "https://api.physicallybased.info/materials",
+          "data": "2026-12-24",
+          "diz": "Vidro: cor 1, 1, 1, aspereza 0, índice de refração 1,52."
+        }
+      ]
+    },
+    {
+      "nome": "Laca da pedra",
+      "uso": "rochedo e pedras",
+      "cor_de": "#0C0C0C",
+      "cor_ate": "#1E1B17",
+      "rugosidade": [
+        0.1,
+        0.35
+      ],
+      "metal": 0,
+      "desgaste": "Quina viva que pega a luz e um fio de espuma pintado na linha d'água.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Sébastien Lagarde",
+          "titulo": "Water drop 3b: Physically based wet surfaces",
+          "url": "https://seblagarde.wordpress.com/2013/04/14/water-drop-3b-physically-based-wet-surfaces/",
+          "data": "2013-04-14",
+          "diz": "Superfície molhada fica mais escura e mais lisa. A laca no lugar do granito é escolha nossa."
+        }
+      ]
+    },
+    {
+      "nome": "Espuma pintada",
+      "uso": "riscos no mar e anel em volta da pedra",
+      "cor_de": "#BFC4C2",
+      "cor_ate": "#F2EEDF",
+      "rugosidade": [
+        0.75,
+        0.95
+      ],
+      "metal": 0,
+      "desgaste": "Falha no meio, como pincel seco, e some em quatro segundos.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Wikipédia",
+          "titulo": "Beaufort scale",
+          "url": "https://en.wikipedia.org/wiki/Beaufort_scale",
+          "data": "2026-12-24",
+          "diz": "Espuma em riscos na direção do vento. Cor e duração são escolha nossa."
+        }
+      ]
+    },
+    {
+      "nome": "Lata do faroleiro",
+      "uso": "o boneco que roda a manivela",
+      "cor_de": "#8A6416",
+      "cor_ate": "#E0A92E",
+      "rugosidade": [
+        0.3,
+        0.55
+      ],
+      "metal": 0,
+      "desgaste": "Vinco claro na dobra e tinta gasta no ombro da manivela.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "The Silicon Underground",
+          "titulo": "What is tin lithography or tin litho",
+          "url": "https://dfarq.homeip.net/what-is-tin-lithography-or-tin-litho/",
+          "data": "2022-09-15",
+          "diz": "Os mais baratos ficavam só na tinta; os um pouco mais caros levavam verniz transparente, que protege a tinta e segura a ferrugem."
+        }
+      ]
+    },
+    {
+      "nome": "Asa de mariposa",
+      "uso": "a criatura que segue a luz",
+      "cor_de": "#5B5348",
+      "cor_ate": "#E9E3D3",
+      "rugosidade": [
+        0.6,
+        0.9
+      ],
+      "metal": 0,
+      "desgaste": "Ponta da asa roída, e pó claro que solta dentro do facho.",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "quem": "Wikipédia",
+          "titulo": "Thysania agrippina",
+          "url": "https://en.wikipedia.org/wiki/Thysania_agrippina",
+          "data": "2026-12-24",
+          "diz": "O lado de baixo da asa é furta-cor. As cores em código são escolha nossa."
+        }
+      ]
+    }
+  ],
+  "camera": {
+    "resumo": "Fixa, alta e de lente fechada, como quem olha uma mesa: o farol um pouco acima do meio e o mar em volta.",
+    "abertura_graus": 28,
+    "posicoes": [
+      {
+        "nome": "Noite",
+        "distancia_cm": 760,
+        "inclinacao_graus": 50,
+        "uso": "A noite inteira. Mais perto que isso, barco nasceria fora da tela."
+      },
+      {
+        "nome": "Capa da loja",
+        "distancia_cm": 121,
+        "inclinacao_graus": 2,
+        "uso": "Só na capa: rente ao mar, barco na frente e farol atrás."
+      }
+    ],
+    "movimento": [
+      "Escorrega até 4% da tela para o lado do facho e nunca gira.",
+      "O barco parece brinquedo e balança como navio: de 4 a 6 s por balanço."
+    ],
+    "nao_fazer": "Primeira pessoa dentro da lanterna: some o mar em volta e a noite vira corredor.",
+    "confianca": "baixa",
+    "fontes": [
+      {
+        "quem": "Riot Games",
+        "titulo": "Some background on our camera decisions for the updated Summoner's Rift",
+        "url": "https://archive.runeterra.net/na/summoners-rift/OEMWXfi9",
+        "data": "2014-11-11",
+        "diz": "Depois de meses de teste, a Riot manteve o zoom, fechou a lente e afastou a câmera do chão. Texto do fórum, guardado no League Boards Archive."
+      },
+      {
+        "quem": "PubMed Central",
+        "titulo": "Held e outros, Using Blur to Affect Perceived Distance and Size",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3088122/",
+        "data": "2010-03",
+        "diz": "Desfoque forte, alinhado à distância, faz cena grande parecer maquete."
+      },
+      {
+        "quem": "MobileSyrup",
+        "titulo": "Entrevista com Lee Petty, diretor criativo de Keeper",
+        "url": "https://mobilesyrup.com/2025/10/13/xbox-double-fine-lee-petty-creative-director-interview/",
+        "data": "2025-10-13",
+        "diz": "As câmeras de Keeper são montadas à mão e seguem o facho e o farol, para mostrar aonde ir sem palavras."
+      }
+    ]
+  },
+  "referencias": [
+    {
+      "titulo": "Onda preta no preto",
+      "licao": "Onda escura em fundo escuro se lê só pelo brilho da linha.",
+      "no_nosso_jogo": "Mar de laca, com sulcos que o facho acende ao passar.",
+      "nao_copiar": "O ouro em pó: aqui quem brilha é a lâmpada.",
+      "obra": "Waves, painel de Shibata Zeshin, 1888 a 1890",
+      "grupo": "mar",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/60/Khalili_Collection_Japanese_Meijji_waves_panel.jpg",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Khalili_Collection_Japanese_Meijji_waves_panel.jpg",
+      "credito": "Khalili Collections, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+      "titulo": "Três massas e pronto",
+      "licao": "Vela, onda e nuvem viram recortes lisos, sem detalhe sobrando.",
+      "no_nosso_jogo": "Fora do facho, tudo é mancha lisa de contorno redondo.",
+      "nao_copiar": "A tinta rachada e amarelada como filtro na tela toda.",
+      "obra": "With Sloping Mast and Dipping Prow, Albert Pinkham Ryder",
+      "grupo": "mar",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Albert_Pinkham_Ryder_-_With_Sloping_Mast_and_Dipping_Prow_-_1929.6.102_-_Smithsonian_American_Art_Museum.jpg",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Albert_Pinkham_Ryder_-_With_Sloping_Mast_and_Dipping_Prow_-_1929.6.102_-_Smithsonian_American_Art_Museum.jpg",
+      "credito": "Smithsonian American Art Museum, domínio público, Wikimedia Commons"
+    },
+    {
+      "titulo": "Crista acende por dentro",
+      "licao": "Contra a luz, o alto da onda fica claro e a base, escura.",
+      "no_nosso_jogo": "Quando o facho vem por trás, só a crista da onda acende.",
+      "nao_copiar": "O céu inteiro dourado: lá é manhã, aqui é noite.",
+      "obra": "A Nona Onda, Ivan Aivazovsky, 1850",
+      "grupo": "mar",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg/1280px-Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg",
+      "credito": "Museu Russo, domínio público, Wikimedia Commons"
+    },
+    {
+      "titulo": "Onda é rolo girando",
+      "licao": "Rolos torcidos, lado a lado, girando juntos já parecem mar bravo.",
+      "no_nosso_jogo": "Fileiras de onda fora de compasso, sem simular água.",
+      "nao_copiar": "As fileiras retas de palco: o nosso mar se vê de todo lado.",
+      "obra": "Mar de olas de Nicola Sabbatini, Alcalá de Henares",
+      "grupo": "mar",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Alcal%C3%A1_de_Henares_%28RPS_15-06-2024%29_Mar_de_olas_de_Nicola_Sabbatini.png/1280px-Alcal%C3%A1_de_Henares_%28RPS_15-06-2024%29_Mar_de_olas_de_Nicola_Sabbatini.png",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Alcal%C3%A1_de_Henares_(RPS_15-06-2024)_Mar_de_olas_de_Nicola_Sabbatini.png",
+      "credito": "Raimundo Pastor, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+      "titulo": "Torre nasce da água",
+      "licao": "Sem praia nem ilha, a torre sozinha dá a medida do mar.",
+      "no_nosso_jogo": "Rochedo pouco maior que a base da torre; a onda lava a porta.",
+      "nao_copiar": "A vista de lado, com horizonte no meio.",
+      "obra": "Phare de la Jument em 1912, Daniel Bellet",
+      "grupo": "mar",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Phare_de_la_Jument_1912.jpg",
+      "foco": "inteira",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Phare_de_la_Jument_1912.jpg",
+      "credito": "Daniel Bellet, domínio público, Wikimedia Commons"
+    },
+    {
+      "titulo": "Porto claro no breu",
+      "licao": "Visto de cima, o porto abre um buraco claro no escuro.",
+      "no_nosso_jogo": "O rochedo no centro é a única coisa sempre acesa.",
+      "nao_copiar": "O mar verde e o texto em volta da tela.",
+      "obra": "SUNLESS SEA, Failbetter Games, 2015",
+      "grupo": "mar",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304650/ss_ae2b617e2ca6d55caeb38e833f1f15000d57e5d7.1920x1080.jpg",
+      "pagina": "https://store.steampowered.com/app/304650/",
+      "credito": "Failbetter Games, loja da Steam"
+    },
+    {
+      "titulo": "Névoa segue o barco",
+      "licao": "Pouca vista em volta do casco assusta mais que o monstro.",
+      "no_nosso_jogo": "No Nevoeiro, o facho alcança 23 u em vez de 30. Um barco tem 3.",
+      "nao_copiar": "As formas facetadas, de poucos lados, e o mar azul-petróleo.",
+      "obra": "DREDGE, Black Salt Games, 2023",
+      "grupo": "mar",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/ss_00ce76c4796919378af70f8b64897829e55745ba.1920x1080.jpg?t=1793158823",
+      "pagina": "https://store.steampowered.com/app/1562430/",
+      "credito": "Black Salt Games, loja da Steam"
+    },
+    {
+      "titulo": "Janela é tinta",
+      "licao": "Porta, janela e roda são desenho na chapa, sem volume nenhum.",
+      "no_nosso_jogo": "Uma textura por barco, desenhada em código, com 4 a 6 cores.",
+      "nao_copiar": "Marca ou nome de fabricante de verdade.",
+      "obra": "Vapor de rodas de lata litografada",
+      "grupo": "lata",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Litho_tin_toy_radar_boat_pic1.JPG/1280px-Litho_tin_toy_radar_boat_pic1.JPG",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Litho_tin_toy_radar_boat_pic1.JPG",
+      "credito": "Alf van Beem, CC0, Wikimedia Commons"
+    },
+    {
+      "titulo": "A chave fica à mostra",
+      "licao": "Espetada no convés e maior que a chaminé, ela conta que é de corda.",
+      "no_nosso_jogo": "Cada tipo de barco tem uma peça exagerada: chaminé, cabine ou chave.",
+      "nao_copiar": "A ferrugem geral, que apaga a cor.",
+      "obra": "Navio de corda de lata, cerca de 1930",
+      "grupo": "lata",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Old_tin_toy_clock_work_ship%2C_pic1.JPG/1280px-Old_tin_toy_clock_work_ship%2C_pic1.JPG",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Old_tin_toy_clock_work_ship,_pic1.JPG",
+      "credito": "Alf van Beem, CC0, Wikimedia Commons"
+    },
+    {
+      "titulo": "Navio anda com corda",
+      "licao": "Motor de corda dentro do casco: o navio anda sozinho e um dia para.",
+      "no_nosso_jogo": "A luz dá corda na chave do casco; parada, o barco esqueceu o caminho.",
+      "nao_copiar": "Corrimão e cordame finos, que somem de longe.",
+      "obra": "Vapor Jupiter, Märklin, 1904 a 1913",
+      "grupo": "lata",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/M%C3%A4rklin_Passagierdampfer_Jupiter_mit_Uhrwerkantrieb_1904%E2%80%931913_im_M%C3%A4rklineum%2C_2024.JPG/1280px-M%C3%A4rklin_Passagierdampfer_Jupiter_mit_Uhrwerkantrieb_1904%E2%80%931913_im_M%C3%A4rklineum%2C_2024.JPG",
+      "pagina": "https://commons.wikimedia.org/wiki/File:M%C3%A4rklin_Passagierdampfer_Jupiter_mit_Uhrwerkantrieb_1904%E2%80%931913_im_M%C3%A4rklineum,_2024.JPG",
+      "credito": "Bourbaki 2021, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+      "titulo": "Chama dentro do casco",
+      "licao": "Barco pop-pop anda com uma vela acesa dentro da lata.",
+      "no_nosso_jogo": "A luz é o combustível: quem dá corda no barco é o facho.",
+      "nao_copiar": "Vapor branco saindo atrás: confunde com espuma.",
+      "obra": "Traineira pop-pop de lata, Loguivy-de-la-Mer, 2009",
+      "grupo": "lata",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/9/91/Pop-Pop_chalutier.jpg",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Pop-Pop_chalutier.jpg",
+      "credito": "Barbetorte, CC BY-SA 3.0, Wikimedia Commons"
+    },
+    {
+      "titulo": "Barco maior que mar",
+      "licao": "O pintor aumenta o navio e a onda; o resto encolhe.",
+      "no_nosso_jogo": "O quadrinho de lata de cada barco salvo, na manhã.",
+      "nao_copiar": "Santo e reza: no nosso, quem aparece no alto é o farol.",
+      "obra": "Ex-voto Vascello, Marcello Baschenis, Gênova, 1881",
+      "grupo": "lata",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Marcello_Baschenis%2C_ex_voto_Vascello%2C_1881_%282%29.jpg/1280px-Marcello_Baschenis%2C_ex_voto_Vascello%2C_1881_%282%29.jpg",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Marcello_Baschenis,_ex_voto_Vascello,_1881_(2).jpg",
+      "credito": "Marcello Baschenis, domínio público, Wikimedia Commons"
+    },
+    {
+      "titulo": "Salvo fica pendurado",
+      "licao": "Marinheiro agradecia com uma maquete de navio no teto da igreja.",
+      "no_nosso_jogo": "Cada barco salvo deixa uma lanterna pendurada na parede do farol.",
+      "nao_copiar": "Cordame fino e madeira escura.",
+      "obra": "Navio votivo da igreja de Pernå, Finlândia",
+      "grupo": "lata",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Pern%C3%A5_Church%2C_votive_ship.jpg/1280px-Pern%C3%A5_Church%2C_votive_ship.jpg",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Pern%C3%A5_Church,_votive_ship.jpg",
+      "credito": "Niera, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+      "titulo": "Cor chapada, lida de longe",
+      "licao": "Preto, verde e amarelo sem degradê: o trator se entende num relance.",
+      "no_nosso_jogo": "De 4 a 6 cores chapadas por barco; degradê, só o da luz.",
+      "nao_copiar": "Placa lotada de letrinha.",
+      "obra": "Placa esmaltada Kalidünger, Boos & Hahn, cerca de 1955",
+      "grupo": "lata",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/1955_circa_signiert_Boos_%26_Hahn_Emailleschild_%22Kalid%C3%BCnger_-_Erntebringer%22_Pyro-Email.jpg/1280px-1955_circa_signiert_Boos_%26_Hahn_Emailleschild_%22Kalid%C3%BCnger_-_Erntebringer%22_Pyro-Email.jpg",
+      "pagina": "https://commons.wikimedia.org/wiki/File:1955_circa_signiert_Boos_%26_Hahn_Emailleschild_%22Kalid%C3%BCnger_-_Erntebringer%22_Pyro-Email.jpg",
+      "credito": "Bernd Schwabe, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+      "titulo": "Ferrugem é desenho",
+      "licao": "Mancha e emenda foram postas à mão, onde contam alguma coisa.",
+      "no_nosso_jogo": "Gasto só em três lugares: quina, nome e linha d'água.",
+      "nao_copiar": "O marrom em tudo.",
+      "obra": "Machinarium, Amanita Design, 2009",
+      "grupo": "lata",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40700/f44684bc76b27d5b2b2ad4b9d5a02f50ce95da70/ss_f44684bc76b27d5b2b2ad4b9d5a02f50ce95da70.1920x1080.jpg",
+      "pagina": "https://store.steampowered.com/app/40700/",
+      "credito": "Amanita Design, loja da Steam"
+    },
+    {
+      "titulo": "Brinquedo é gente",
+      "licao": "Boneca russa sem braço já tem cara, profissão e jeito de andar.",
+      "no_nosso_jogo": "Barco com nome e balanço próprio, sem precisar de tripulante animado.",
+      "nao_copiar": "Cenário cheio de objeto caseiro, como palito e baralho.",
+      "obra": "Stacking, Double Fine Productions, 2012 na Steam",
+      "grupo": "lata",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/115110/ss_358be5c019fd7ef7143a0c7dd83d7e8cb84a88db.1920x1080.jpg",
+      "pagina": "https://store.steampowered.com/app/115110/",
+      "credito": "Double Fine Productions, loja da Steam"
+    },
+    {
+      "titulo": "Maquete com lâmpada",
+      "licao": "Papel, cartão e luz miúda de verdade dão calor que textura não dá.",
+      "no_nosso_jogo": "Cada lanterna mancha a chapa da torre com luz quente.",
+      "nao_copiar": "A textura de papel: nosso mundo é de lata.",
+      "obra": "Lumino City, State of Play, 2014",
+      "grupo": "lata",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/205020/ss_daabc8948a1af8f869be2e2096468e950a5d41c9.jpg?t=1717770049",
+      "pagina": "https://store.steampowered.com/app/205020/",
+      "credito": "State of Play, loja da Steam"
+    },
+    {
+      "titulo": "Lâmpada é colmeia",
+      "licao": "Anéis de vidro em volta de uma chama pequena viram um facho.",
+      "no_nosso_jogo": "Cada peça comprada muda o facho, e dá para ver qual foi.",
+      "nao_copiar": "Todos os prismas modelados: bastam 12 anéis.",
+      "obra": "Lente de 1ª ordem de Destruction Island, 1888",
+      "grupo": "luz",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/First-order_lens_from_Destruction_Island_WA.jpg/1280px-First-order_lens_from_Destruction_Island_WA.jpg",
+      "pagina": "https://commons.wikimedia.org/wiki/File:First-order_lens_from_Destruction_Island_WA.jpg",
+      "credito": "Byrnstar, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+      "titulo": "Uma fonte, sala escura",
+      "licao": "Uma lua só; na versão de 1880, conta-se, procuravam lâmpada atrás da tela.",
+      "no_nosso_jogo": "Uma fonte forte e nada que concorra com ela.",
+      "nao_copiar": "O verde da lua na cena inteira.",
+      "obra": "Noite no Dniepre, Arkhip Kuindzhi, versão de 1882",
+      "grupo": "luz",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Arkhip_Kuindzhi_-_%D0%9D%D0%BE%D1%87%D1%8C_%D0%BD%D0%B0_%D0%94%D0%BD%D0%B5%D0%BF%D1%80%D0%B5_-_Google_Art_Project.jpg/1280px-Arkhip_Kuindzhi_-_%D0%9D%D0%BE%D1%87%D1%8C_%D0%BD%D0%B0_%D0%94%D0%BD%D0%B5%D0%BF%D1%80%D0%B5_-_Google_Art_Project.jpg",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Arkhip_Kuindzhi_-_%D0%9D%D0%BE%D1%87%D1%8C_%D0%BD%D0%B0_%D0%94%D0%BD%D0%B5%D0%BF%D1%80%D0%B5_-_Google_Art_Project.jpg",
+      "credito": "Arkhip Kuindzhi, domínio público, Wikimedia Commons"
+    },
+    {
+      "titulo": "Faísca dá a escala",
+      "licao": "Pontinhos quentes em fundo quase preto fazem o escuro parecer enorme.",
+      "no_nosso_jogo": "Luzes de bordo de 3 px contam o tamanho da noite.",
+      "nao_copiar": "Fagulha espalhada à toa: cada ponto nosso é um barco.",
+      "obra": "Nocturne in Black and Gold, James McNeill Whistler, 1875",
+      "grupo": "luz",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Whistler-Nocturne_in_black_and_gold.jpg/1280px-Whistler-Nocturne_in_black_and_gold.jpg",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Whistler-Nocturne_in_black_and_gold.jpg",
+      "credito": "James McNeill Whistler, domínio público, Wikimedia Commons"
+    },
+    {
+      "titulo": "Bicho de verdade assusta",
+      "licao": "Perto de um brinquedo, uma mariposa de quase 30 cm vira monstro.",
+      "no_nosso_jogo": "Voa para a lâmpada e cobre a luz: a asa apaga o mar.",
+      "nao_copiar": "Olho brilhando e boca cheia de dente.",
+      "obra": "Thysania agrippina no Brasil, foto de 2025",
+      "grupo": "luz",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Thysania_agrippina_466258926.jpg/1280px-Thysania_agrippina_466258926.jpg",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Thysania_agrippina_466258926.jpg",
+      "credito": "B. Phalan, CC BY 4.0, Wikimedia Commons"
+    },
+    {
+      "titulo": "Só existe o iluminado",
+      "licao": "Em preto e branco puro, o que a luz não toca some.",
+      "no_nosso_jogo": "Mesma regra, com a cor como prêmio dentro do facho.",
+      "nao_copiar": "Preto total: quem joga precisa do cinza para se achar.",
+      "obra": "White Night, OSome Studio, 2015",
+      "grupo": "luz",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/301560/ss_07fab93a23a1c8860a083e29a5b282fb9d0b8280.1920x1080.jpg",
+      "pagina": "https://store.steampowered.com/app/301560/",
+      "credito": "OSome Studio, loja da Steam"
+    },
+    {
+      "titulo": "Luz posta à mão",
+      "licao": "Rebatida e sombra são decalques feitos para aquela câmera.",
+      "no_nosso_jogo": "Câmera fixa: dá para pintar brilho no rochedo sem calcular nada.",
+      "nao_copiar": "O cinza-azulado frio em todo lugar.",
+      "obra": "INSIDE, Playdead, 2016",
+      "grupo": "luz",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_d23769199f1e3d498f8293892f0456696458c717.1920x1080.jpg",
+      "pagina": "https://store.steampowered.com/app/304430/",
+      "credito": "Playdead, loja da Steam"
+    },
+    {
+      "titulo": "Silhueta mete medo",
+      "licao": "Forma preta sobre névoa clara diz tudo, sem rosto nem textura.",
+      "no_nosso_jogo": "Pedra e asa passam em preto na frente do facho.",
+      "nao_copiar": "Cinza em tudo: o nosso barco precisa de cor.",
+      "obra": "LIMBO, Playdead, 2011 na Steam",
+      "grupo": "luz",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/48000/ss_a62bc173abb93fbc12dbb6b8d366524a43c1356f.1920x1080.jpg",
+      "pagina": "https://store.steampowered.com/app/48000/",
+      "credito": "Playdead, loja da Steam"
+    },
+    {
+      "titulo": "Dois tons bastam",
+      "licao": "Um navio inteiro se entende com claro, escuro e linha.",
+      "no_nosso_jogo": "Testar toda cena em dois tons antes de pôr cor.",
+      "nao_copiar": "O pontilhado de um bit como estilo.",
+      "obra": "Return of the Obra Dinn, Lucas Pope, 2018",
+      "grupo": "luz",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_996fca2ef1e1f9cf16fd71f06c00919a61b1a2cc.jpg?t=1686697594",
+      "pagina": "https://store.steampowered.com/app/653530/",
+      "credito": "Lucas Pope, loja da Steam"
+    },
+    {
+      "titulo": "Lanterna é mira",
+      "licao": "O círculo de luz mostra para onde se aponta, sem mira na tela.",
+      "no_nosso_jogo": "O miolo do facho é o cursor do jogador.",
+      "nao_copiar": "O clarão que estoura em branco no contato.",
+      "obra": "Alan Wake, Remedy Entertainment, 2012 na Steam",
+      "grupo": "luz",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/ss_d38ba82c0dbd317ac8c44c79c31dd3463486f313.1920x1080.jpg?t=1769717716",
+      "pagina": "https://store.steampowered.com/app/108710/",
+      "credito": "Remedy Entertainment, loja da Steam"
+    },
+    {
+      "titulo": "Farol sozinho basta",
+      "licao": "Torre contra o céu, sem gente nem letreiro: o farol é a personagem.",
+      "no_nosso_jogo": "O farol fica no meio; a câmera escorrega 4% para a luz e não gira.",
+      "nao_copiar": "O farol que anda e o mundo colorido de sonho.",
+      "obra": "Keeper, Double Fine Productions, 2025",
+      "grupo": "luz",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3043580/11e0d589997badbcc6d62c672df126e49df95523/ss_11e0d589997badbcc6d62c672df126e49df95523.1920x1080.jpg",
+      "pagina": "https://store.steampowered.com/app/3043580/",
+      "credito": "Double Fine Productions, loja da Steam"
+    }
+  ],
+  "lacunas": [
+    "Os números ditos nossos (saturação, pixels, alcance, sombra) são ponto de partida, sem teste em tela nem em placa integrada.",
+    "Câmera de 28 graus e inclinação de 50 saíram de conta de enquadramento; não achamos ângulo publicado de jogo com câmera parecida.",
+    "A claridade da laca preta (L de 3,4 a 15) veio do resumo da busca; a tabela do Tobunken não foi conferida.",
+    "Medida de placa esmaltada e de navio votivo: não achamos em fonte aberta.",
+    "A espessura da lata (0,10 a 0,49 mm) é a de hoje; não achamos a dos brinquedos de 1930.",
+    "Só a cor da luz e a do latão vêm de tabela; o resto das paletas é proposta nossa, sem medir quadro nenhum.",
+    "Não procuramos por este lado se já existe jogo que junte laca, brinquedo de lata e ex-voto; a parte dos vizinhos responde melhor."
+  ]
+}

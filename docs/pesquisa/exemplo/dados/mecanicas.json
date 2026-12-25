@@ -1,0 +1,113 @@
+{
+  "exemplo": "Dados inventados para mostrar o formato. Nenhum jogo, site ou número daqui é real.",
+  "lido_em": "2026-12-20",
+  "licoes": [
+    {
+      "tema": "Quando dizer a nota",
+      "evidencia": "Torre Muda testou três janelas com 40 pessoas, em março de 2025. Com menos de 1 segundo, elas desistiam. Com mais de 4, liam tudo no começo e largavam o papel.",
+      "regra_para_nos": "A nota vale de 1,5 a 3 segundos antes da curva. Cedo demais ele esquece; tarde demais ele não vira.",
+      "numero_sugerido": "Janela de 1,5 a 3 s, com 0,4 s de folga nas pontas.",
+      "confianca": "alta",
+      "fontes": [{ "quem": "Boletim Inventado", "titulo": "Torre Muda, um ano depois", "url": "https://boletim-inventado.invalid/torre-muda", "data": "2026-05-08" }]
+    },
+    {
+      "tema": "Quantos símbolos cabem na cabeça",
+      "evidencia": "Carta Náutica 9 começou com 31 símbolos e saiu com 14. A equipe conta, em novembro de 2025, que ninguém usava os outros 17.",
+      "regra_para_nos": "Poucos símbolos, do tamanho de um dedo, todos à vista. Nada de menu.",
+      "numero_sugerido": "12 símbolos, até 8 notas por página.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Revista de Mentira", "titulo": "O mapa que ninguém entende", "url": "https://revista-de-mentira.invalid/mapa", "data": "2025-11-03" }]
+    },
+    {
+      "tema": "Erro pequeno não pode matar",
+      "evidencia": "Compasso Torto tirou a derrota no primeiro erro depois do teste aberto. Quem passava de uma hora de jogo foi de 34% para 58%.",
+      "regra_para_nos": "Nota um pouco fora de hora vira susto: o carro escapa, raspa e volta sozinho.",
+      "numero_sugerido": "0,4 s de folga no desvio e 8 s parado depois do mato.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Boletim Inventado", "titulo": "Perder e apertar de novo", "url": "https://boletim-inventado.invalid/compasso", "data": "2026-03-30" }]
+    },
+    {
+      "tema": "Respiro entre dois trechos",
+      "evidencia": "Mão de Graxa abriu com 3 minutos de oficina e fechou em 90 segundos. Com tempo sobrando, contou a equipe, a oficina virava espera.",
+      "regra_para_nos": "Oficina curta, com mais peça quebrada do que tempo para consertar.",
+      "numero_sugerido": "60 s para 5 peças.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Revista de Mentira", "titulo": "Três anos de graxa", "url": "https://revista-de-mentira.invalid/graxa", "data": "2025-06-17" }]
+    },
+    {
+      "tema": "Um personagem, um defeito",
+      "evidencia": "Meia-Noite no Posto tem 6 fregueses, cada um com uma regra só. Dois que tinham duas regras foram cortados antes do lançamento, em 2025.",
+      "regra_para_nos": "Cada piloto distorce a nota de um jeito, e o corpo dele avisa antes.",
+      "numero_sugerido": "4 pilotos, 1 defeito cada.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Revista de Mentira", "titulo": "Sozinho no posto", "url": "https://revista-de-mentira.invalid/posto", "data": "2026-04-02" }]
+    },
+    {
+      "tema": "Clima que tampa, e não que escorrega",
+      "evidencia": "Em Curva Cega, 22% das críticas negativas falam da lama. Neblina e noite aparecem nos elogios, nas mesmas páginas.",
+      "regra_para_nos": "O clima só mexe no que se vê. O carro responde sempre igual.",
+      "numero_sugerido": "4 climas, 1 por rali.",
+      "confianca": "baixa",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Críticas de Curva Cega", "url": "https://loja-inventada.invalid/app/9000010", "data": "2026-12-20" }]
+    },
+    {
+      "tema": "Ninguém lê ajuda em movimento",
+      "evidencia": "Alô, Base trocou 9 telas de ajuda por 3 ordens faladas. O abandono nos primeiros 5 minutos caiu de 19% para 8%.",
+      "regra_para_nos": "O jogo começa com o carro andando e uma nota pronta no papel.",
+      "numero_sugerido": "Primeira nota aos 6 s de jogo.",
+      "confianca": "media",
+      "fontes": [{ "quem": "Revista de Mentira", "titulo": "Por que rimos de quem obedece", "url": "https://revista-de-mentira.invalid/obedece", "data": "2026-02-11" }]
+    }
+  ],
+  "progressao": [
+    { "passo": "Rali da Poeira", "quando": "no começo", "o_que_muda": "Dia claro e pista larga. Só se aprende a hora da nota.", "numero": "5 trechos" },
+    { "passo": "Rali da Serra", "quando": "com 2 vitórias", "o_que_muda": "Neblina: a curva aparece quando já é tarde, e o papel passa a valer mais que o vidro.", "numero": "visão de 30 m" },
+    { "passo": "Rali da Noite", "quando": "com 5 vitórias", "o_que_muda": "Só se vê o que o farol mostra. Farol quebrado é página inteira de memória.", "numero": "facho de 45 m" },
+    { "passo": "Rali do Fim do Mundo", "quando": "com 9 vitórias", "o_que_muda": "A chuva apaga a tinta das notas enquanto você lê.", "numero": "1 nota some a cada 20 s" }
+  ],
+  "ameacas": [
+    { "nome": "Tonho Pé-de-Chumbo", "faz": "Acelera a cada vez que ouve a palavra reta.", "pede": "Dizer a curva antes da reta." },
+    { "nome": "Dona Cida", "faz": "Freia assim que ouve a palavra curva.", "pede": "Cantar mais tarde." },
+    { "nome": "Juca Meio-Ouvido", "faz": "Só escuta na segunda vez.", "pede": "Repetir a nota curta." },
+    { "nome": "Gêmeos Pinto", "faz": "Um puxa para cada lado.", "pede": "Dar o número, nunca o lado sozinho." }
+  ],
+  "diferenciais": [
+    {
+      "titulo": "Sem volante na mão",
+      "ideia": "O jogador é o copiloto e não encosta no volante.",
+      "por_que_e_novo": "Dos 14 vizinhos lidos, 9 põem o volante na mão de quem joga, e os outros nem têm carro.",
+      "custo": "Baixo: tira trabalho, em vez de pôr.",
+      "risco": "Quem compra por engano reclama. A loja precisa dizer isso na primeira linha.",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Etiqueta corrida", "url": "https://loja-inventada.invalid/etiqueta/corrida", "data": "2026-12-20" }]
+    },
+    {
+      "titulo": "A nota é sua",
+      "ideia": "A nota é escrita por quem vai ler.",
+      "por_que_e_novo": "Nos jogos com papel na mão, o papel vem pronto. Só Carta Náutica 9 deixa desenhar, e lá ninguém tem pressa.",
+      "custo": "Médio: a página de notas e o levantamento do trecho.",
+      "risco": "Se anotar for chato, o jogo acaba antes de começar.",
+      "fontes": [{ "quem": "Revista de Mentira", "titulo": "O mapa que ninguém entende", "url": "https://revista-de-mentira.invalid/mapa", "data": "2025-11-03" }]
+    },
+    {
+      "titulo": "Obedece com defeito",
+      "ideia": "O piloto obedece ao pé da letra, com um defeito por cima.",
+      "por_que_e_novo": "Alô, Base tem obediência, e Meia-Noite no Posto tem mania. Não achamos jogo que junte as duas coisas.",
+      "custo": "Baixo: quatro regras e quatro jeitos de sentar.",
+      "risco": "Defeito que não se vê no corpo vira injustiça.",
+      "fontes": [{ "quem": "Loja Inventada", "titulo": "Etiqueta comunicação", "url": "https://loja-inventada.invalid/etiqueta/comunicacao", "data": "2026-12-20" }]
+    }
+  ],
+  "primeiros_5_minutos": [
+    { "segundo": 0, "o_que_acontece": "Você já está no banco do lado. O motor treme, e o papel está na sua mão.", "o_que_ensina": "Quem dirige não é você." },
+    { "segundo": 6, "o_que_acontece": "A primeira curva vem. O dedo encosta no símbolo, e ele vira.", "o_que_ensina": "Nota é ordem." },
+    { "segundo": 20, "o_que_acontece": "A segunda nota sai tarde. Mato. Ele volta sozinho e olha para você.", "o_que_ensina": "A nota tem hora." },
+    { "segundo": 48, "o_que_acontece": "Uma lombada tampa a estrada. Só o papel sabe o que vem depois.", "o_que_ensina": "Confiar no papel." },
+    { "segundo": 70, "o_que_acontece": "Sem nota nenhuma, ele segue reto. Direto para dentro de um galinheiro.", "o_que_ensina": "Silêncio também é ordem." },
+    { "segundo": 100, "o_que_acontece": "Chegada. Ele entrega o lápis.", "o_que_ensina": "Agora quem escreve é você." },
+    { "segundo": 120, "o_que_acontece": "O mesmo trecho, devagar. Você anota sete curvas.", "o_que_ensina": "Preparar com calma." },
+    { "segundo": 200, "o_que_acontece": "A sua página, lida a 140 km/h. A sua letra não se entende.", "o_que_ensina": "Escrever menos, e melhor." }
+  ],
+  "lacunas": [
+    "Quanto tempo uma pessoa aguenta ler em voz alta sem cansar."
+  ]
+}

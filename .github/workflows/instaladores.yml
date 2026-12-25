@@ -1,0 +1,142 @@
+name: Instaladores
+
+# Uma etiqueta v1.2.3 publica a versão. Pelo botão "Run workflow", só compila e prova.
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    env:
+      # O programa leva dentro o que o Windows de quem joga pode não ter.
+      RUSTFLAGS: -C target-feature=+crt-static
+    steps:
+      - uses: actions/checkout@v7
+      # O que já foi compilado volta na próxima rodada: minutos em vez de um quarto de hora.
+      - uses: actions/cache@v6
+        with:
+          path: |
+            ~/.cargo/registry/index
+            ~/.cargo/registry/cache
+            target
+          key: windows-${{ hashFiles('Cargo.lock') }}
+      - name: Licenças em dia
+        run: |
+          node instalador/licencas.mjs
+          git diff --exit-code -- instalador/LICENCAS.txt
+      - run: cargo build --release --locked -p jogo
+      - name: Instalador
+        run: |
+          $versao = (Select-String -Path Cargo.toml -Pattern '^version = "(.+)"').Matches[0].Groups[1].Value
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" /Q "/DVersao=$versao" "/DAutor=$env:GITHUB_REPOSITORY_OWNER" "/DPrograma=$pwd\target\release\farol-de-lata.exe" "/O$pwd\saida" instalador\windows.iss
+      - uses: actions/upload-artifact@v7
+        with:
+          name: instalador-windows
+          path: saida
+          retention-days: 7
+          if-no-files-found: error
+      - name: Instala, joga e desinstala
+        timeout-minutes: 25
+        run: ./instalador/provar-windows.ps1 (Get-Item saida\*.exe).FullName provas
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: provas-windows
+          path: provas
+          retention-days: 7
+
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    # O Mint mais antigo com suporte: o programa compilado nele abre também nos mais novos.
+    container: linuxmintd/mint21.3-amd64
+    strategy:
+      matrix:
+        parte: [testes, pacote]
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Ferramentas
+        run: |
+          apt-get update -q
+          apt-get install -yq --no-install-recommends build-essential ca-certificates curl git pkg-config libasound2-dev
+          curl -fsSL https://sh.rustup.rs | sh -s -- -y --profile minimal
+          echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with:
+          path: |
+            ~/.cargo/registry/index
+            ~/.cargo/registry/cache
+            target
+          key: mint-${{ matrix.parte }}-${{ hashFiles('Cargo.lock') }}
+      - if: matrix.parte == 'testes'
+        run: cargo test --workspace --locked
+      - if: matrix.parte == 'pacote'
+        run: |
+          cargo build --release --locked -p jogo
+          sh instalador/linux.sh target/release/farol-de-lata saida
+      - if: matrix.parte == 'pacote'
+        uses: actions/upload-artifact@v7
+        with:
+          name: pacote-linux
+          path: saida
+          retention-days: 7
+          if-no-files-found: error
+
+  mint:
+    needs: linux
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        # Os nomes estão em hub.docker.com/u/linuxmintd. Versão nova só entra depois de lançada.
+        sistema: [mint21.3, mint22.3, lmde7]
+    container: linuxmintd/${{ matrix.sistema }}-amd64
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: pacote-linux
+          path: saida
+      - name: Instala, joga e desinstala
+        run: bash instalador/provar-linux.sh saida/*.deb provas
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: provas-${{ matrix.sistema }}
+          path: provas
+          retention-days: 7
+
+  publicar:
+    if: github.ref_type == 'tag'
+    needs: [windows, mint]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: instalador-windows
+          path: saida
+      - uses: actions/download-artifact@v8
+        with:
+          name: pacote-linux
+          path: saida
+      - name: Publica a versão
+        run: |
+          versao=$(sed -n 's/^version = "\(.*\)"$/\1/p' Cargo.toml | head -n 1)
+          test "v$versao" = "$GITHUB_REF_NAME"
+          gh release create "$GITHUB_REF_NAME" --verify-tag --title "Farol de Lata $versao" --notes-file instalador/NOVIDADES.md saida/*

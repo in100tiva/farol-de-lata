@@ -1,0 +1,16 @@
+[package]
+name = "tela"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+forja = { path = "../forja" }
+motor = { path = "../motor" }
+glam.workspace = true
+bytemuck.workspace = true
+wgpu.workspace = true
+fontdue = "0.9.5"
+
+[dev-dependencies]
+vitrine = { path = "../vitrine" }
