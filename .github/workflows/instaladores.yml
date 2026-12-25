@@ -66,7 +66,7 @@ jobs:
       - name: Ferramentas
         run: |
           apt-get update -q
-          apt-get install -yq --no-install-recommends build-essential ca-certificates curl git pkg-config libasound2-dev
+          apt-get install -yq --no-install-recommends build-essential ca-certificates curl git pkg-config libasound2-dev libvulkan1 mesa-vulkan-drivers
           curl -fsSL https://sh.rustup.rs | sh -s -- -y --profile minimal
           echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
       - uses: actions/checkout@v7
@@ -78,7 +78,10 @@ jobs:
             target
           key: mint-${{ matrix.parte }}-${{ hashFiles('Cargo.lock') }}
       - if: matrix.parte == 'testes'
-        run: cargo test --workspace --locked
+        env:
+          # Os testes da interface pedem placa de vídeo, e aqui só há a simulada pelo processador.
+          ACEITA_PLACA_SIMULADA: 1
+        run: cargo test --workspace --locked --no-fail-fast
       - if: matrix.parte == 'pacote'
         run: |
           cargo build --release --locked -p jogo
