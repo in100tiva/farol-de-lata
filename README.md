@@ -57,8 +57,9 @@ Achou um defeito, ou quer contar até que noite chegou? Escreva em [Issues](../.
 ## Onde fica a partida
 
 O jogo grava sozinho. No Windows, tudo fica na pasta `dados`, ao lado do programa (instalado, em
-`%LOCALAPPDATA%\Programs\farol-de-lata\dados`). No Linux, em `~/.local/share/farol-de-lata`. Desinstalar não apaga a
-partida. O que não é partida nem opção são os modelos já esculpidos: se apagar, o jogo esculpe de novo.
+`%LOCALAPPDATA%\Programs\farol-de-lata\dados`), ou em `%APPDATA%\farol-de-lata`, se ali não der para gravar. No Linux, em
+`~/.local/share/farol-de-lata`. Desinstalar não apaga a partida. As fotos que você tira (`F` e um clique) ficam ali, na pasta
+`fotos`. O resto, fora a partida e as opções, são os modelos já esculpidos: se apagar, o jogo esculpe de novo.
 
 ## O que tem aqui
 

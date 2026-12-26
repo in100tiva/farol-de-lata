@@ -58,13 +58,13 @@ pub struct Jogo {
     pub sair: bool,
     /// Modo foto: mundo parado e sem interface; o clique guarda a imagem.
     pub foto: bool,
-    resumo: Option<Resumo>,
+    pub resumo: Option<Resumo>,
     confirma: bool,
     anda_menu: Vec2,
     /// Grava em disco? O robô joga sem encostar na partida do jogador.
     grava: bool,
     /// O que está sendo gravado em outro fio.
-    discos: Vec<(&'static str, JoinHandle<Result<(), String>>)>,
+    pub discos: Vec<(&'static str, JoinHandle<Result<(), String>>)>,
     /// O jogador já mandou fechar uma vez e a partida não gravou.
     insistiu: bool,
 }
@@ -188,7 +188,11 @@ impl Jogo {
         self.orb.pular(Olhar { dist: VISTA.dist * 1.25, ..VISTA });
         self.orb.quer = VISTA;
     }
-    fn ir_ao_titulo(&mut self) {
+    pub fn ir_ao_titulo(&mut self) {
+        // A que ficou no disco pode não ser a que se jogava, e é ela que "Continuar" abre.
+        if self.grava && let Some(Ok((p, _))) = guarda::abrir_partida() {
+            self.resumo = Some(Resumo::de(&p));
+        }
         self.trocar(partida_nova());
         self.fase = Fase::Titulo;
         self.orb.pular(titulo::OLHAR);
@@ -207,9 +211,13 @@ impl Jogo {
     fn conferir_discos(&mut self, todas: bool) -> bool {
         let mut certo = true;
         for (o_que, fio) in self.discos.extract_if(.., |d| todas || d.1.is_finished()) {
-            if let Err(e) = fio.join().unwrap_or_else(|_| Err("parou no meio".into())) {
-                certo = false;
-                self.painel.avisar(&format!("{o_que} não foi salvo: {e}"), 2);
+            match fio.join().unwrap_or_else(|_| Err("parou no meio".into())) {
+                // Gravou depois de ter falhado: o próximo "sair" volta a avisar antes de fechar.
+                Ok(()) => self.insistiu &= o_que != "O jogo",
+                Err(e) => {
+                    certo = false;
+                    self.painel.avisar(&format!("{o_que} não foi salvo: {e}."), 2);
+                }
             }
         }
         certo
@@ -218,9 +226,7 @@ impl Jogo {
     pub fn guardar(&mut self) -> bool {
         self.gravar(false);
         let certo = self.conferir_discos(true);
-        if certo {
-            self.insistiu = false;
-        } else {
+        if !certo {
             // Com um painel por cima ninguém leria o aviso.
             self.foto = false;
             self.painel.recolher();
@@ -245,8 +251,8 @@ impl Jogo {
     fn pedir(&mut self, p: Pedido) {
         match p {
             Pedido::Opcoes(o) => self.opcoes(o),
-            Pedido::Continuar => {
-                if let Some(Ok((p, de_ontem))) = guarda::abrir_partida() {
+            Pedido::Continuar => match guarda::abrir_partida() {
+                Some(Ok((p, de_ontem))) => {
                     // Fechou o jogo antes de escolher a peça da manhã: volta para a bancada, não para o mar. Derrota contada é da noite que
                     // acabou de se perder.
                     let (manha, ganhou) = (!p.bancada().is_empty() || p.venceu(), p.derrotas == 0);
@@ -256,12 +262,22 @@ impl Jogo {
                         self.m.eventos.clear();
                     }
                     if de_ontem {
-                        self.painel.avisar("A última gravação não abriu. Esta é a anterior.", 2);
+                        self.painel.avisar("A última gravação não abriu. Esta é a anterior. Tente de novo pelo título.", 2);
                     }
                 }
-            }
+                // Abria quando o título apareceu, e agora não. A caixa diz por quê, e o botão fica, para tentar de novo.
+                Some(Err(e)) => guarda::nao_abriu(&e),
+                // Tiraram o arquivo da pasta com o jogo aberto.
+                None => self.resumo = None,
+            },
             Pedido::Novo => {
                 if self.grava {
+                    // O título não mostrava partida porque ela não se deixava ler, e agora ela abre: mostra, em vez de tirar do caminho sem
+                    // perguntar.
+                    if self.resumo.is_none() && let Some(Ok((p, _))) = guarda::abrir_partida() {
+                        self.resumo = Some(Resumo::de(&p));
+                        return;
+                    }
                     guarda::aposentar_partida();
                 }
                 self.jogar(partida_nova());
@@ -288,7 +304,7 @@ impl Jogo {
     pub fn aponta(&mut self, p: Vec2) {
         let tela = vec2(self.mt.w as f32, self.mt.h as f32);
         if let Some((uv, _)) = self.orb.camera(self.t).na_tela(vec3(p.x, 0.0, p.y), tela.x / tela.y) {
-            self.e.px = uv * tela;
+            (self.e.px, self.dentro) = (uv * tela, true);
         }
     }
     /// O robô joga com o mouse: aponta para onde quer a luz e segura o botão quando falta manivela.
@@ -315,7 +331,9 @@ impl Jogo {
         self.orb.aspecto = w as f32 / h as f32;
         let e = &mut self.e;
         e.tela = vec2(w as f32, h as f32);
-        let rato = Rato { p: e.px, apertou: e.esq.apertou, segura: e.esq.segura, soltou: e.esq.soltou, roda: e.roda, anda: self.anda_menu, confirma: self.confirma };
+        // Fora da janela o mouse não está em cima de nada. Com o botão apertado ele continua: é a régua sendo arrastada.
+        let p = if self.dentro || e.esq.segura || e.esq.soltou { e.px } else { Vec2::splat(-1e4) };
+        let rato = Rato { p, apertou: e.esq.apertou, segura: e.esq.segura, soltou: e.esq.soltou, roda: e.roda, anda: self.anda_menu, confirma: self.confirma };
         self.tela.comecar(w, h, self.op.tamanho, dt, rato);
 
         let mut pedidos = vec![];
@@ -456,13 +474,13 @@ impl Jogo {
         let _ = std::fs::create_dir_all(&pasta);
         // Cria o arquivo já, para outra foto tirada em seguida não escolher o mesmo nome.
         let livre = (1..10_000).map(|k| pasta.join(format!("{}-{k:03}.png", sistema::PROGRAMA))).find(|p| !p.exists()).ok_or("a pasta de fotos está cheia".to_string());
-        let arq = livre.and_then(|p| std::fs::File::create(&p).map(|_| p).map_err(|e| e.to_string()));
+        let arq = livre.and_then(|p| std::fs::File::create(&p).map(|_| p).map_err(guarda::frase));
         let (w, h) = (self.mt.w, self.mt.h);
         self.mt.tamanho(w, h, 1.0);
         let px = self.mt.foto(c, 24);
         self.redimensionar(w, h);
         // Gravar PNG demora; a tela não espera.
-        self.discos.push(("O retrato", std::thread::spawn(move || motor::salvar_png(&arq?, w, h, &px).map_err(|e| e.to_string()))));
+        self.discos.push(("O retrato", std::thread::spawn(move || motor::salvar_png(&arq?, w, h, &px).map_err(guarda::frase))));
         self.sons.solto(Efeito::Passar, 1.0);
     }
 }

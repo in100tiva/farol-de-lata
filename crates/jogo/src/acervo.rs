@@ -155,10 +155,9 @@ impl Acervo {
                         let _ = std::fs::remove_file(e.path());
                     }
                 }
-                // Falha ao guardar só custa esculpir de novo na próxima vez.
-                if let Err(e) = gravar(&arq, &v) {
-                    eprintln!("não consegui guardar {}: {e}", arq.display());
-                }
+                // Falha ao guardar só custa esculpir de novo na próxima vez. Sem `eprintln!`: o disco cheio que recusa o arquivo recusa também
+                // a frase, e ela entraria em pânico.
+                let _ = gravar(&arq, &v);
                 v
             })
             .collect();

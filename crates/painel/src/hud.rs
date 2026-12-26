@@ -36,6 +36,10 @@ impl Painel {
             self.avisos.insert(onde, Aviso { texto: texto.into(), tom, t: 0.0 });
         }
     }
+    /// Há um aviso com este trecho na fila? É como o robô confere que se avisou.
+    pub fn avisa(&self, trecho: &str) -> bool {
+        self.avisos.iter().any(|a| a.texto.contains(trecho))
+    }
 
     /// `fora` de 0 a 1 tira tudo da tela atrás de um painel grande.
     pub(crate) fn hud(&mut self, t: &mut Tela, v: &Vista, fora: f32) {

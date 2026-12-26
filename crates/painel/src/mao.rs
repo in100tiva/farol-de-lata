@@ -439,6 +439,67 @@ fn clique_duplo_lento_em_opcoes_nao_mexe_em_nada() {
 }
 
 #[test]
+fn segundo_clique_de_quem_fechou_o_painel_nao_e_do_mundo() {
+    let (mut a, m) = (Mao::nova(), Mundo::novo(Partida::nova(3)));
+    let aperta = Rato { apertou: true, segura: true, ..Default::default() };
+    a.p.pausa();
+    a.espera(0.5, Some(&m));
+    a.aponta("Voltar ao jogo");
+    a.espera(0.1, Some(&m));
+    a.clica(Some(&m));
+    a.espera(0.15, Some(&m));
+    a.quadro(aperta, Some(&m));
+    assert!(!a.p.parado() && !a.t.livre, "o segundo clique mexeu no que estava atrás da pausa");
+    a.quadro(Rato { soltou: true, ..Default::default() }, Some(&m));
+    a.espera(0.6, Some(&m));
+    a.quadro(aperta, Some(&m));
+    assert!(a.t.livre, "o clique seguinte é do mundo");
+}
+
+/// Quem dá manivela clicando e aperta Espaço vê a pausa nascer debaixo da mão. O clique que vinha na série não pode sair do jogo, nem se
+/// o Espaço entrou com o botão do mouse ainda embaixo.
+#[test]
+fn clique_dado_no_mar_nao_aperta_a_pausa_que_abriu_embaixo() {
+    let (mut a, m) = (Mao::nova(), Mundo::novo(Partida::nova(3)));
+    let segura = Rato { segura: true, ..Default::default() };
+    for (nome, preso) in ["Voltar ao jogo", "Opções", "Ir para o título", "Sair do jogo"].into_iter().flat_map(|n| [(n, false), (n, true)]) {
+        a.p = Painel { aberto: Aberto::Pausa, ..Painel::default() };
+        a.espera(0.6, Some(&m));
+        a.aponta(nome);
+        a.p = Painel::default();
+        a.espera(0.6, Some(&m));
+        if preso {
+            a.quadro(Rato { apertou: true, ..segura }, Some(&m));
+            (0..24).for_each(|_| drop(a.quadro(segura, Some(&m))));
+            a.p.pausa();
+            a.quadro(segura, Some(&m));
+            a.quadro(Rato { soltou: true, ..Default::default() }, Some(&m));
+        } else {
+            a.clica(Some(&m));
+            a.p.pausa();
+        }
+        a.espera(0.25, Some(&m));
+        let v = a.clica(Some(&m));
+        assert!(a.p.aberto == Aberto::Pausa && so_sons(&v), "o clique da manivela caiu em {nome} (botão preso: {preso}): {v:?}");
+        a.espera(0.4, Some(&m));
+        let v = a.clica(Some(&m));
+        assert!(a.p.aberto != Aberto::Pausa || !so_sons(&v), "{nome} não obedece a quem já viu a pausa");
+    }
+}
+
+#[test]
+fn seta_para_o_lado_chega_a_quem_divide_so_um_pedaco_da_altura() {
+    let mut a = Mao::nova();
+    // Uma fita no alto de um livro e o X no canto dele, quase todo abaixo dela.
+    for anda in [Vec2::ZERO, Vec2::X, Vec2::X] {
+        a.t.comecar(1920, 1080, 1.0, DT, Rato { p: a.px, anda, ..Default::default() });
+        a.t.toque(1, ret(600.0, 100.0, 160.0, 54.0), true);
+        a.t.toque(2, ret(790.0, 139.0, 46.0, 46.0), true);
+    }
+    assert!(a.t.em_foco(2));
+}
+
+#[test]
 fn o_numero_mostrado_chega_ao_de_verdade() {
     let mut a = Mao::nova();
     for (de, ate) in [(0, 9999), (9999, 9949), (50, 0), (3, 4)] {
@@ -540,7 +601,7 @@ fn cada_tela_cabe_nas_janelas_apertadas_e_as_setas_chegam_a_tudo() {
         }
         // À noite nada se aperta: só a letra é conferida.
         (a.p, m.manivela) = (Painel::default(), 1.4);
-        for s in ["O jogo não foi salvo: o disco está cheio", "A última gravação não abriu. Esta é a anterior.", "Mande sair de novo para fechar sem guardar."] {
+        for s in ["O jogo não foi salvo: Acesso negado. Mova o partida.json para outra pasta.", "A última gravação não abriu. Esta é a anterior. Tente de novo pelo título.", "Mande sair de novo para fechar sem guardar."] {
             a.p.avisar(s, 2);
         }
         a.espera(1.0, Some(&m));

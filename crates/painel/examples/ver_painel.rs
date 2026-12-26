@@ -250,7 +250,7 @@ fn main() {
 
     fn nada(_: &mut Painel) {}
     fn avisos(q: &mut Painel) {
-        for (s, tom) in [("O jogo não foi salvo: o disco está cheio", 2), ("A última gravação não abriu. Esta é a anterior.", 2), ("Mande sair de novo para fechar sem guardar.", 0)] {
+        for (s, tom) in [("O jogo não foi salvo: Acesso negado. Mova o partida.json para outra pasta.", 2), ("A última gravação não abriu. Esta é a anterior. Tente de novo pelo título.", 2), ("Mande sair de novo para fechar sem guardar.", 0)] {
             q.avisar(s, tom);
         }
     }

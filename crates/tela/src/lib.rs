@@ -274,7 +274,7 @@ pub struct Tela {
     tapado: Vec<Ret>,
     /// Onde o mouse estava, em pixels, na última vez em que o teclado mandou.
     parado: Vec2,
-    /// O último clique do mouse: em quem, quando e em que pixel.
+    /// O último clique do mouse: em quem (0 = em nenhum botão), quando e em que pixel.
     clique: (u64, f32, Vec2),
     figuras: HashMap<String, [u32; 4]>,
     livres: Vec<[u32; 2]>,
@@ -381,7 +381,16 @@ impl Tela {
         self.t += dt;
         (self.passou, self.clicou, self.ouve) = (false, false, Ouve::Tudo);
         let p = rato.p / self.k;
+        // O que a interface tapava no quadro anterior ainda vale: em 16 ms ela não saiu do lugar. O mouse é o de agora.
         self.livre = !self.tapado.drain(..).any(|r| r.tem(p));
+        // O segundo clique de um botão da interface não conta como do mundo para quem lê `livre` no quadro do aperto (no Farol, ninguém), e o
+        // do mundo não vale para o que acabou de abrir em cima dele. Apertado no mundo, o botão do mouse marca a hora a cada quadro: a pausa
+        // pode abrir antes de ele soltar.
+        if self.livre && rato.apertou && self.clique.0 != 0 && self.t - self.clique.1 < 0.5 && rato.p.distance(self.clique.2) < 8.0 {
+            self.livre = false;
+        } else if self.livre && (rato.segura || rato.soltou) {
+            self.clique = (0, self.t, rato.p);
+        }
         // Quem manda é a última mão que se mexeu: o mouse tira o foco do teclado, mas o tremor da mesa não.
         if rato.apertou || rato.p.distance(self.parado) > 3.0 || self.focaveis.is_empty() {
             self.foco = None;

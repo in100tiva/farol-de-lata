@@ -25,8 +25,9 @@ struct Abrindo {
     cfg: wgpu::SurfaceConfiguration,
     gpu: Gpu,
     op: Opcoes,
-    /// Onde o mouse está, para o primeiro clique valer.
+    /// Onde o mouse está, para o primeiro clique valer. Fora da janela até ele dizer.
     px: Vec2,
+    dentro: bool,
     fio: JoinHandle<(Motor, Tela)>,
 }
 
@@ -50,13 +51,14 @@ impl Abrindo {
         let op = guarda::opcoes().filter(|_| !prova);
         let cheia = op.as_ref().is_some_and(|o| o.tela_cheia);
         // Quase a tela toda, em qualquer monitor. No Linux a posição conta do canto de todos eles juntos, e não do principal.
-        let (canto, tela) = el.primary_monitor().map_or((PhysicalPosition::new(0, 0), PhysicalSize::new(1920, 1080)), |m| (m.position(), m.size()));
+        let principal = el.primary_monitor();
+        let (canto, tela) = principal.as_ref().map_or((PhysicalPosition::new(0, 0), PhysicalSize::new(1920, 1080)), |m| (m.position(), m.size()));
         let at = sistema::vestir(Window::default_attributes())
             .with_title(sistema::NOME)
             .with_inner_size(PhysicalSize::new(tela.width * 5 / 6, tela.height * 5 / 6))
             .with_position(PhysicalPosition::new(canto.x + tela.width as i32 / 12, canto.y + tela.height as i32 / 24))
             .with_min_inner_size(PhysicalSize::new(960, 540))
-            .with_fullscreen(cheia.then_some(Fullscreen::Borderless(None)))
+            .with_fullscreen(cheia.then_some(Fullscreen::Borderless(principal)))
             // Aparece já pintada, para não piscar branca.
             .with_visible(cheia);
         let janela = Arc::new(el.create_window(at).map_err(|e| e.to_string())?);
@@ -82,7 +84,7 @@ impl Abrindo {
         let op = op.unwrap_or_else(|| Opcoes { qualidade: if gpu.dedicada() { 2 } else { 1 }, ..Opcoes::default() });
         let (g, o, w, h) = (gpu.clone(), op.clone(), cfg.width, cfg.height);
         let fio = std::thread::spawn(move || montar(g, formato, w, h, &o));
-        let a = Abrindo { janela, sup, cfg, gpu, op, px: Vec2::ZERO, fio };
+        let a = Abrindo { janela, sup, cfg, gpu, op, px: Vec2::NEG_ONE, dentro: false, fio };
         a.pintar();
         // A janela de teste fica escondida: quem está usando o computador não tem nada com isso.
         a.janela.set_visible(!prova);
@@ -96,12 +98,12 @@ impl Abrindo {
         }
     }
     fn atender(&mut self, ev: WindowEvent) {
+        mouse(&ev, &mut self.px, &mut self.dentro, self.cfg.width, self.cfg.height);
         match ev {
             WindowEvent::Resized(t) if t.width > 0 && t.height > 0 => {
                 (self.cfg.width, self.cfg.height) = (t.width, t.height);
                 self.sup.configure(&self.gpu.dev, &self.cfg);
             }
-            WindowEvent::CursorMoved { position, .. } => self.px = vec2(position.x as f32, position.y as f32),
             WindowEvent::RedrawRequested => self.pintar(),
             _ => {}
         }
@@ -110,7 +112,7 @@ impl Abrindo {
         let mut jogo = Jogo::novo(self.fio.join().map_err(|_| "o motor não se montou")?, self.op, !prova, !prova);
         // A janela pode ter mudado de tamanho na espera.
         jogo.redimensionar(self.cfg.width, self.cfg.height);
-        jogo.e.px = self.px;
+        (jogo.e.px, jogo.dentro) = (self.px, self.dentro);
         Ok(Aberta { cheia: jogo.op.tela_cheia, janela: self.janela, sup: self.sup, cfg: self.cfg, jogo, antes: Instant::now(), dedo: None, pousou: false, calada: false })
     }
 }
@@ -169,6 +171,20 @@ impl Aberta {
     }
 }
 
+/// Onde o mouse está e se é dentro da janela, que mede `w` por `h`.
+fn mouse(ev: &WindowEvent, px: &mut Vec2, dentro: &mut bool, w: u32, h: u32) {
+    match ev {
+        // Com o botão apertado ele continua avisando de fora dela.
+        WindowEvent::CursorMoved { position, .. } => {
+            *px = vec2(position.x as f32, position.y as f32);
+            *dentro = px.cmpge(Vec2::ZERO).all() && px.cmplt(vec2(w as f32, h as f32)).all();
+        }
+        // Quem vai a outra janela e volta com o mouse parado só avisa a saída e a entrada, no Windows. O lugar é o de antes.
+        WindowEvent::CursorEntered { .. } => *dentro = true,
+        WindowEvent::CursorLeft { .. } => *dentro = false,
+        _ => {}
+    }
+}
 fn apertar(b: &mut Botao, s: ElementState) {
     let desce = s == ElementState::Pressed;
     (b.apertou, b.soltou, b.segura) = (b.apertou || desce, b.soltou || !desce, desce);
@@ -259,20 +275,19 @@ impl ApplicationHandler for App {
         }
         let Some(a) = &mut self.aberta else { return };
         let j = &mut a.jogo;
+        mouse(&ev, &mut j.e.px, &mut j.dentro, a.cfg.width, a.cfg.height);
         match ev {
             WindowEvent::CloseRequested => {
                 j.fechar();
                 if j.sair {
                     el.exit();
+                } else {
+                    // Mandaram fechar pela barra de tarefas, com a janela minimizada ou atrás de outra: sem vir à frente, ninguém leria o aviso.
+                    a.janela.set_minimized(false);
+                    a.janela.focus_window();
                 }
             }
             WindowEvent::Resized(t) => a.redimensionar(t.width, t.height),
-            WindowEvent::CursorMoved { position, .. } => {
-                j.e.px = vec2(position.x as f32, position.y as f32);
-                // Com o botão apertado o mouse continua avisando de fora da janela.
-                j.dentro = j.e.px.cmpge(Vec2::ZERO).all() && j.e.px.cmplt(vec2(a.cfg.width as f32, a.cfg.height as f32)).all();
-            }
-            WindowEvent::CursorLeft { .. } => j.dentro = false,
             WindowEvent::Touch(t) if a.dedo.is_none_or(|d| d == t.id) => {
                 (j.e.px, j.dentro) = (vec2(t.location.x as f32, t.location.y as f32), true);
                 let solta = matches!(t.phase, TouchPhase::Ended | TouchPhase::Cancelled);
@@ -378,4 +393,25 @@ pub fn rodar(passeio: Option<Passeio>) -> Result<(), String> {
     }
     app.passeio.iter_mut().for_each(Passeio::conta);
     Ok(())
+}
+
+#[cfg(test)]
+mod testes {
+    use super::*;
+    use winit::event::DeviceId;
+
+    #[test]
+    fn o_mouse_que_volta_sem_se_mexer_vale_onde_estava() {
+        let (device_id, mut px, mut dentro) = (DeviceId::dummy(), Vec2::NEG_ONE, false);
+        let mut chega = |ev| {
+            mouse(&ev, &mut px, &mut dentro, 1600, 900);
+            (px.x, dentro)
+        };
+        let anda = |x| WindowEvent::CursorMoved { device_id, position: PhysicalPosition::new(x, 30.0) };
+        assert_eq!(chega(anda(700.0)), (700.0, true));
+        assert_eq!(chega(WindowEvent::CursorLeft { device_id }), (700.0, false));
+        assert_eq!(chega(WindowEvent::CursorEntered { device_id }), (700.0, true));
+        // A régua arrastada para fora da janela.
+        assert_eq!(chega(anda(1640.0)), (1640.0, false));
+    }
 }

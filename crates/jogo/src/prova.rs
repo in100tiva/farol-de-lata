@@ -8,7 +8,7 @@ use crate::filme::Filme;
 use crate::janela::{self, Passeio};
 use crate::jogo::{Fase, Jogo, montar};
 use crate::sons::Sons;
-use crate::{figuras, guarda, icone};
+use crate::{figuras, guarda, icone, sistema};
 use glam::{Vec2, vec2};
 use motor::gpu::Alvo;
 use motor::{Cena, Gpu, Id, Motor, salvar_png};
@@ -16,6 +16,7 @@ use painel::Opcoes;
 use simula::{Barco, Jeito, Mundo, Partida, Robo, Tipo, graus, rumo};
 use std::collections::HashMap;
 use std::path::{Path, PathBuf};
+use std::sync::atomic::Ordering::Relaxed;
 use std::time::{Duration, Instant};
 use winit::keyboard::KeyCode;
 
@@ -566,6 +567,20 @@ impl Jogador {
         self.foto("opcoes");
         let op = &self.j.op;
         self.confere((op.volumes[1] - 0.5).abs() < 0.06 && op.qualidade == 2 && op.tela_cheia, "régua, escolha e chave mudam as opções");
+        if let Some(p) = painel::onde(&mut self.j.tela, "Música") {
+            self.leva(p * self.j.tela.k, 0.15);
+            self.j.dentro = false;
+            self.quadro(DT);
+            self.confere(self.j.tela.livre, "fora da janela o mouse não está em cima de nada");
+            self.j.e.esq = Botao { apertou: true, segura: true, soltou: false };
+            self.quadro(DT);
+            self.j.e.px.x = self.alvo.w as f32 + 40.0;
+            self.quadro(DT);
+            self.j.e.esq = Botao { soltou: true, ..Default::default() };
+            self.quadro(DT);
+            self.confere(self.j.op.volumes[1] == 1.0, "a régua segue a mão que saiu da janela com o botão apertado");
+            self.j.dentro = true;
+        }
         self.aperta("Pronto");
         self.confere(self.j.m.t == t, "a pausa para o tempo");
         // O teclado faz o mesmo que o mouse: o primeiro botão da lista volta ao jogo.
@@ -625,10 +640,20 @@ impl Jogador {
         self.tecla(KeyCode::Space, 0.4);
         self.aperta("Sair do jogo");
         self.foto("disco_recusa");
-        self.confere(!self.j.sair && !self.j.painel.parado(), "partida que não grava segura a saída e mostra o aviso");
+        self.confere(!self.j.sair && !self.j.painel.parado() && self.j.painel.avisa("não foi salvo"), "partida que não grava segura a saída e mostra o aviso");
         self.j.fechar();
         let saiu = std::mem::take(&mut self.j.sair);
         self.confere(saiu, "quem manda sair de novo sai");
+        // O disco volta, e ir para outra janela grava. Depois ele falha de novo.
+        let _ = std::fs::remove_dir(&muro);
+        self.j.largar();
+        while !self.j.discos.is_empty() {
+            self.anda(DT);
+        }
+        let _ = std::fs::create_dir(&muro);
+        self.j.fechar();
+        let saiu = std::mem::take(&mut self.j.sair);
+        self.confere(!saiu, "disco que volta e falha de novo segura a saída de novo");
         // Já são dois avisos na fila, o de sair e o da gravação que falha ao amanhecer: a manhã só abre depois deles.
         self.j.m.t = self.j.m.noite.dura - 0.1;
         self.anda(9.5);
@@ -636,7 +661,7 @@ impl Jogador {
         self.anda(0.5);
         self.foto("disco_recusa_no_fim");
         let livre = painel::onde(&mut self.j.tela, "Ir para o título").is_none();
-        self.confere(livre && matches!(self.j.fase, Fase::Partida), "de manhã a recusa do disco também se lê");
+        self.confere(livre && matches!(self.j.fase, Fase::Partida) && self.j.painel.avisa("não foi salvo"), "de manhã a recusa do disco também se lê");
         let _ = std::fs::remove_dir(muro);
 
         // Mais uma manhã gravada, e o arquivo dela cortado ao meio.
@@ -647,7 +672,45 @@ impl Jogador {
         let _ = std::fs::write(&partida, &hoje[..hoje.len() / 2]);
         self.aperta("Continuar");
         self.foto("volta_da_anterior");
-        self.confere(self.j.partida.noite == 1 && self.j.partida.lanternas == 9, "arquivo cortado abre a manhã anterior");
+        self.confere(self.j.partida.noite == 1 && self.j.partida.lanternas == 9 && self.j.painel.avisa("não abriu"), "arquivo cortado abre a manhã anterior, e o jogo diz que é ela");
         let _ = std::fs::write(&partida, &hoje);
+
+        // Inteira de novo, é ela que volta: sair não grava por cima, porque nela se jogou mais do que na manhã anterior. O aviso se lê antes de
+        // a manhã abrir.
+        self.anda(10.0);
+        self.aperta("Ir para o título");
+        self.anda(0.8);
+        let ficou = std::fs::read(&partida).is_ok_and(|t| t == hoje);
+        self.confere(ficou && self.j.resumo.is_some_and(|r| r.noite == 3), "a manhã mais adiante fica no disco, e é ela que o título mostra");
+        // Com o título aberto ela se prende (há uma pasta no lugar dela, e nenhuma cópia): o botão continua lá e serve quando ela se solta.
+        let _ = std::fs::remove_file(partida.with_file_name("partida-ontem.json"));
+        let _ = std::fs::remove_file(&partida);
+        let _ = std::fs::create_dir(&partida);
+        let avisos = sistema::AVISOS.load(Relaxed);
+        self.aperta("Continuar");
+        let avisou = sistema::AVISOS.load(Relaxed) == avisos + 1;
+        self.confere(avisou && matches!(self.j.fase, Fase::Titulo), "partida que não se deixa ler diz por que não abre");
+        let avisou = guarda::resumo().is_none() && sistema::AVISOS.load(Relaxed) == avisos + 2;
+        self.confere(avisou, "e quem abre o jogo com ela assim também fica sabendo");
+        // Prendeu logo depois de gravada: o título não acha partida nenhuma, e o botão fica do mesmo jeito.
+        self.j.ir_ao_titulo();
+        self.anda(0.8);
+        let _ = std::fs::remove_dir(&partida);
+        let _ = std::fs::write(&partida, &hoje);
+        self.aperta("Continuar");
+        self.confere(self.j.partida.noite == 2 && self.j.partida.lanternas == 12, "e abre quando se solta");
+        // Se o jogo abriu com ela presa, o título só oferece jogo novo. Ela já se soltou: o botão mostra ela, e não tira do caminho.
+        self.anda(4.6);
+        self.aperta("Ir para o título");
+        self.anda(0.8);
+        self.j.resumo = None;
+        self.anda(0.2);
+        self.aperta("Novo jogo");
+        let mostra = painel::onde(&mut self.j.tela, "Continuar").is_some() && matches!(self.j.fase, Fase::Titulo);
+        self.confere(mostra && guarda::abrir_partida().is_some_and(|r| r.is_ok_and(|(p, _)| p.noite == 2)), "partida que se soltou não sai do caminho sem perguntar");
+        guarda::aposentar_partida();
+        self.aperta("Continuar");
+        let some = painel::onde(&mut self.j.tela, "Continuar").is_none();
+        self.confere(some, "sem arquivo nenhum, o botão Continuar sai do título");
     }
 }
